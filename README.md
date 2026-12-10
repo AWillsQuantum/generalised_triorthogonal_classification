@@ -8,7 +8,7 @@
 | [`gt_54_arXiv_v2`](https://github.com/AWillsQuantum/magic-state-distillation-classification/tree/gt_54_arXiv_v2) | The same classification with compressed footprint added as a Pareto objective. | Companion to the second revision of the [same paper](https://arxiv.org/abs/2609.30860). [Code and data release](https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/tag/paper-v2) |
 | [`gt_distance_2`](https://github.com/AWillsQuantum/magic-state-distillation-classification/tree/gt_distance_2) | Generalised triorthogonal protocols at distance 2 through length 30, minimising input count, full footprint and compressed footprint. | Standalone classification by Adam Wills with no associated paper at present. [Software and data release](https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/tag/distance-2-v1) |
 
-Please cite the [distance-2 software and data release](https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/tag/distance-2-v1) when using a protocol from this classification.
+If you use a protocol from this branch, please cite Adam Wills, Shubham P. Jain and Shraddha Singh, [*Classification of Generalised Triorthogonal Codes through Length 54*](https://arxiv.org/abs/2609.30860).
 
 This branch contains the standalone **distance-two** classification. At fixed nonzero intrinsic output up to CNOT and S, it minimises input T count `n`, full footprint `N`, and compressed footprint `w`. The certified frontier has **59,345,665 Pareto triples for 59,345,523 output classes**. Every one of the 156,633 previously certified through-29 rows is retained with its original output ID and costs.
 
