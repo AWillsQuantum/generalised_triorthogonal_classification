@@ -5,7 +5,7 @@
     "MANIFEST.json"
   ],
   "file_count": 1438,
-  "payload_bytes": 13411800,
+  "payload_bytes": 13411821,
   "files": [
     {
       "path": ".gitattributes",
@@ -29,8 +29,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 648,
-      "sha256": "91f498b5fcf412cf6ca6d00d856855faa559c1e2f404ac4c482d23cc7d653639"
+      "bytes": 550,
+      "sha256": "9407ce31710c9296ebc055b6d74a5e845a04bbea659e378898b116db35bf8ce8"
     },
     {
       "path": "DELIVERY_AUDIT.json",
@@ -59,8 +59,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7389,
-      "sha256": "09e5ece47f2b7cd87d7feeea9452bd6874f15dc6420d6ea36983afd85d64b89f"
+      "bytes": 7372,
+      "sha256": "ff87249c5be354a95daefe3edafe5f27d9534f47ef3cf5db8e9a2729d0cf5941"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -1224,8 +1224,8 @@
     },
     {
       "path": "delivery_tests/test_delivery.py",
-      "bytes": 11974,
-      "sha256": "84b3238b616f5eb5d926825b7bddb702da43c2bb98396fab176a7e1061bf38b8"
+      "bytes": 12110,
+      "sha256": "18895906961bcba7d8560201c963fd6766cabdb0386d13b0ee9710b1716e06ab"
     },
     {
       "path": "delivery_tests/test_notation.py",
@@ -1245,7 +1245,7 @@
     {
       "path": "distance_two/PACKAGE.json",
       "bytes": 247907,
-      "sha256": "7d417e2309dc7f3d494c0a808cff645efe51b81cfd8f2e1508f6e459c409a3bd"
+      "sha256": "97e16ab3342829fa4121425cd1ff55b12227413fdbd71376d2e186cc6ff6363d"
     },
     {
       "path": "distance_two/REPRODUCE.md",

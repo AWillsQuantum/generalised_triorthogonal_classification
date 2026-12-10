@@ -194,7 +194,7 @@ class DeliveryTests(unittest.TestCase):
                         .verify()["every_original_file_preserved"])
 
     def test_authorship_and_ai_acknowledgement(self):
-        names = [("Adam", "Wills"), ("Shubham P.", "Jain"), ("Shraddha", "Singh")]
+        names = [("Adam", "Wills")]
         citation = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
         authors = re.search(r'^authors:\n((?:^[ \t]+[^\n]*\n)+)', citation, re.MULTILINE)
         self.assertIsNotNone(authors)
@@ -204,10 +204,12 @@ class DeliveryTests(unittest.TestCase):
             "Developed by Adam Wills with substantial assistance from ChatGPT (OpenAI) in\n"
             "implementation, testing and computational analysis. Adam Wills directed the\n"
             "research and takes responsibility for the released results.")
-        for name in ("README.md", "packaging/figshare_README.md"):
-            text = (ROOT / name).read_text(encoding="utf-8")
-            self.assertIn("Authors: **Adam Wills, Shubham P. Jain and Shraddha Singh**.", text)
-            self.assertIn(acknowledgement, text)
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn("Author: **Adam Wills**.", readme)
+        self.assertIn(acknowledgement.replace("ChatGPT (OpenAI)", "ChatGPT/Codex (OpenAI)"), readme)
+        figshare = (ROOT / "packaging/figshare_README.md").read_text(encoding="utf-8")
+        self.assertIn("Authors: **Adam Wills, Shubham P. Jain and Shraddha Singh**.", figshare)
+        self.assertIn(acknowledgement, figshare)
 
     def test_builder_preserves_factored_presentation_and_original(self):
         old = (ROOT / "provenance/pareto_frontier_before_factorisation.json").read_bytes()
