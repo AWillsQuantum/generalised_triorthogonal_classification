@@ -1,5 +1,5 @@
 cff-version: "1.2.0"
-message: "Please cite the classification paper when using a protocol. AI assistance is acknowledged in README.md."
+message: "If you use a protocol, please cite Wills, Jain and Singh (arXiv:2609.30860). AI assistance is acknowledged in README.md."
 type: software
 title: "Generalised triorthogonal protocols through length 54"
 authors:

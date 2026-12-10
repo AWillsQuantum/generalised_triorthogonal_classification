@@ -8,7 +8,7 @@
 | [`gt_54_arXiv_v2`](https://github.com/AWillsQuantum/magic-state-distillation-classification/tree/gt_54_arXiv_v2) | The same classification with compressed footprint added as a Pareto objective. | Companion to the second revision of the [same paper](https://arxiv.org/abs/2609.30860). [Code and data release](https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/tag/paper-v2) |
 | [`gt_distance_2`](https://github.com/AWillsQuantum/magic-state-distillation-classification/tree/gt_distance_2) | Generalised triorthogonal protocols at distance 2 through length 30, minimising input count, full footprint and compressed footprint. | Standalone classification by Adam Wills with no associated paper at present. [Software and data release](https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/tag/distance-2-v1) |
 
-Please cite Adam Wills, Shubham P. Jain and Shraddha Singh, [*Classification of Generalised Triorthogonal Codes through Length 54*](https://arxiv.org/abs/2609.30860), when using a protocol from this classification.
+If you use a protocol from this branch, please cite Adam Wills, Shubham P. Jain and Shraddha Singh, [*Classification of Generalised Triorthogonal Codes through Length 54*](https://arxiv.org/abs/2609.30860).
 
 Current resource notation is `N = k + r`: `N` matrix rows, `k` logical rows,
 and `r` stabiliser rows. See [NOTATION.md](NOTATION.md) for the exact mapping
