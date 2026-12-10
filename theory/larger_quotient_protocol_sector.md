@@ -31,7 +31,7 @@ inputs does not constitute a fresh enumeration of all origins.
 ## Removing zero columns
 
 At distance at least three, a zero stabiliser syndrome forces the whole
-matrix column to be zero. Deleting it preserves the output, exact distance,
+matrix column to be zero. Deleting it preserves the output, distance,
 leading error coefficient and row count, and reduces protocol length.
 Consequently zero-column matrices are Pareto-redundant. Deletion also
 identifies their distance-three label quotients and common-isotropy
@@ -104,12 +104,12 @@ these orbits; the separate primitive target check supplies its two
 exceptions. Together these are a complete five-dimensional census on the
 43 supports.
 
-All 431 matrices have exact distance three. Their complete output
+All 431 matrices have distance three. Their complete output
 profiles fail every necessary six-dimensional profile, and the primitive
 seven-dimensional restriction is absent. The hyperplane and primitive
 restriction theorems then exclude all logical dimensions at least six
 on these 43 supports. Their matrices are covered by the released frontier
-at the same output and exact distance, with no larger n or N.
+at the same output and distance, with no larger n or N.
 
 ```text
 python -B code/verify_large_quotient_domain.py --native build/utsp-native --work-directory work/large_domain --workers 4 --output work/large_domain.json
@@ -135,7 +135,7 @@ The successor tests retain 73 six-dimensional obligations. Their complete
 aggregate has 177 marked orbits, representing 12,906 nondegenerate logical
 subspaces, and one output key, `0x400a08a400`. Its sector frontier has one
 point. All eleven k=5 and k=6 frontier witnesses are independently checked
-and covered by the released Pareto frontier at their exact distance.
+and covered by the released Pareto frontier at their distance.
 The k=6 output profile excludes nonprimitive k=7 extensions; the separate
 primitive target census excludes primitive k=7. The restriction theorem
 then closes the higher logical dimensions on this finite domain.

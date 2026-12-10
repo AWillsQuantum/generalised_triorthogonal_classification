@@ -5,7 +5,7 @@
     "MANIFEST.json"
   ],
   "file_count": 1438,
-  "payload_bytes": 13410214,
+  "payload_bytes": 13409800,
   "files": [
     {
       "path": ".gitattributes",
@@ -19,8 +19,8 @@
     },
     {
       "path": "AUDIT_GUIDE.md",
-      "bytes": 7017,
-      "sha256": "989e42df8b1031978c0690636375c13f9340922a018bb93cc75afcace5a10413"
+      "bytes": 6994,
+      "sha256": "d83819e751280aa8740ee4bb7bf440eecaf071208da6e8cb6e318d76cea1dd3b"
     },
     {
       "path": "AUDIT_STATUS.json",
@@ -29,8 +29,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1001,
-      "sha256": "c190791c522d162728d34a4e14e4e0cbe9f8175bdd46400313a61a5a9d4dab09"
+      "bytes": 995,
+      "sha256": "6a0c188066261347129f444a14109217900bb67a66cfd0439b4f1c0895abd9a8"
     },
     {
       "path": "DELIVERY_AUDIT.json",
@@ -59,8 +59,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7094,
-      "sha256": "ffe0a3f1a9af4cc9e7db412a03e30081fb3ac22c49503f7fe88982b14325828a"
+      "bytes": 7052,
+      "sha256": "3c3f8bda87455c91fe95c61296d42743d8705425045e4ebef24a435f0142ecdc"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -1239,18 +1239,18 @@
     },
     {
       "path": "distance_two/DATA_FORMAT.md",
-      "bytes": 4446,
-      "sha256": "26fb145e368d1a208a27cc4b3b49724b2d2e0d4befa5a93e9bb6806a8dab6e35"
+      "bytes": 4426,
+      "sha256": "be08836d531581b589c84fdf4587bb75bae3902033f679d900abf5f9b64933a7"
     },
     {
       "path": "distance_two/PACKAGE.json",
-      "bytes": 247907,
-      "sha256": "2382d81bb4cb9c958f3165d0508c809d35da54ee0d458da3f47c704df5f7b35c"
+      "bytes": 247906,
+      "sha256": "b17a4c964744eceac4e222b5e6ea259977d2f222edd97ed9b63d786e3a601b4b"
     },
     {
       "path": "distance_two/REPRODUCE.md",
-      "bytes": 11746,
-      "sha256": "5f6047fcb386332e4e2c22f23149dfbbda64dfc648c7c603eeab7d358db0ce8d"
+      "bytes": 11740,
+      "sha256": "1ecbe8bbf19ad6fc0532fc69a6588e953d475fd8b74c5ae813b8171e1d28cfec"
     },
     {
       "path": "distance_two/VALIDATION.json",
@@ -1269,8 +1269,8 @@
     },
     {
       "path": "distance_two/model.py",
-      "bytes": 4796,
-      "sha256": "7873759de99b881c835180996c3222102d9c1b1edca672c2dc125fa5779b4d25"
+      "bytes": 4790,
+      "sha256": "bf9da40563dacd47637b3c0fb8c8ad0ff3801062c9c359c249e71ab76cf7a264"
     },
     {
       "path": "distance_two/provenance/certification.json",
@@ -6684,13 +6684,13 @@
     },
     {
       "path": "packaging/figshare_DATA_FORMAT.md",
-      "bytes": 5285,
-      "sha256": "33b9db255de0eb53e06fdad5695216c1250bad1c16ec504fa00399aa9c322c3b"
+      "bytes": 5271,
+      "sha256": "bc9a42448538ce91299803971a87e4fdfb8f62ae624289b19e9f093f9daeb40a"
     },
     {
       "path": "packaging/figshare_README.md",
-      "bytes": 6892,
-      "sha256": "ae8c2e86e71a64cf7bae90c190563dcb7ffa189c9a04998c8d82369d4f137682"
+      "bytes": 6874,
+      "sha256": "a568c1fc168c0348d6e8c4def91f962ddc1cdcf664184a8bd1ed59cdbed80a6c"
     },
     {
       "path": "provenance/ORIGINAL_MANIFEST.json",
@@ -7109,13 +7109,13 @@
     },
     {
       "path": "theory/high_dimensional_protocol_sector.md",
-      "bytes": 3531,
-      "sha256": "327878c43a0e365a1da9f6de434a38a03155901d6ce6a9aca24f5e4785342ac8"
+      "bytes": 3500,
+      "sha256": "af12b64a2ac7b44fc89136ef2c6ef955f9c12cf613ef77afc0cac435ccb013a6"
     },
     {
       "path": "theory/larger_quotient_protocol_sector.md",
-      "bytes": 9022,
-      "sha256": "052293eea567b20c646599c484c7adb66cf60600db6490e454ec8465b9a383e0"
+      "bytes": 8998,
+      "sha256": "1de2bd486038f5e67ac756b0732b8364b64da56c608f49c4e833f900af6d6d77"
     },
     {
       "path": "theory/length48_marked_contractions.md",
@@ -7144,33 +7144,33 @@
     },
     {
       "path": "theory/low_dimensional_protocol_blocks.md",
-      "bytes": 4126,
-      "sha256": "e1cce501a059bde418751916fb90be77cc79781503b39015b4162b3e81eca38d"
+      "bytes": 4101,
+      "sha256": "103bd1c5a0a62cc5e0d171ba8b09ab8f94ef1db976c4cfd55a31041d5a3e5453"
     },
     {
       "path": "theory/output_factorisation.md",
-      "bytes": 4038,
-      "sha256": "c91dfb3b2d4e17e2ccd8f448e0d1ae98a840940fad950c1dc036c57a696ca2d7"
+      "bytes": 4032,
+      "sha256": "9479507bd1e2d22f17612b9e5ce0e01eccc42c88a5781cbcdbdbc484e3b4c1e6"
     },
     {
       "path": "theory/output_profile_pruning.md",
-      "bytes": 7743,
-      "sha256": "9aef8bcbcdc41153e2de6df5321b3c3a443ab04ea6bfa2e3745e57029855d9ea"
+      "bytes": 7695,
+      "sha256": "a66ce5d50039533b159910527770a700c541795354b5928a3b146dd0bb645176"
     },
     {
       "path": "theory/protocol_cover_composition.md",
-      "bytes": 5206,
-      "sha256": "2a4683f15c6146bb966b45c1595b8ad48e6fb830e1f10d4c2b9d31c20351ea73"
+      "bytes": 5194,
+      "sha256": "9d3f8294848716407ca3c09911ba9dba1d818ca117ca714fd6887d01e80b0aec"
     },
     {
       "path": "theory/protocols_lengths49_to52.md",
-      "bytes": 14605,
-      "sha256": "88bb62b5c04378d938142427a5be5ff89db09bfdf9aa6d4c1302673b36fcd3af"
+      "bytes": 14557,
+      "sha256": "8ffb6eeb864e765f6cd70e51c5167fe253c89ed4079b6338cf09af9f888657b3"
     },
     {
       "path": "theory/protocols_through48.md",
-      "bytes": 7544,
-      "sha256": "52cec9dfea17bc0cf427a03682a6334d1a446db8ac35960c401d823d7a244307"
+      "bytes": 7520,
+      "sha256": "c9e11b5f9ac117b49ea766db23295733a8ab71ccf3607377505e62cabaf59b4a"
     },
     {
       "path": "theory/space_audit_composition.md",
@@ -7184,13 +7184,13 @@
     },
     {
       "path": "theory/support_correspondence.md",
-      "bytes": 10106,
-      "sha256": "acde2c261170be02f76b994986ffc8c5195d959c2f7198c03cce3e51ac702a00"
+      "bytes": 10064,
+      "sha256": "67672d9ad8762aaf6d78ac154e2ee814f8f586863cdfa02fa729f6f95a38c0ba"
     },
     {
       "path": "theory/witness_verification.md",
-      "bytes": 4390,
-      "sha256": "12e1ea81257551944929d95e969a88fcb66c5194ba64d4612b68362eabd0f9c3"
+      "bytes": 4372,
+      "sha256": "347c5047aa18e9c9c738378464d70bfdfd35c0e2db6710691718a9153dbd8735"
     },
     {
       "path": "theory/zero_fibre_space_certificates.md",

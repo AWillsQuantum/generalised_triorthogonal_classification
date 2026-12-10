@@ -14,7 +14,7 @@ is conditional on the completeness of its parent-space catalogue and
 on any explicitly separated logical sectors. It is not by itself a
 certificate for the entire length-54 classification.
 
-## Exact-distance and Pareto pruning
+## Distance and Pareto pruning
 
 For distance at least three, distinct full columns have distinct
 stabiliser syndromes: otherwise a weight-two vector would have zero
@@ -23,13 +23,12 @@ stabiliser has at most 2^r columns. At n >= 49 this gives r >= 6.
 
 For each of the 22 intrinsic outputs on at most four qubits, the release
 contains a distance-three protocol with n < 49 and N <= k+6. Consequently,
-every new exact-distance-three candidate with k <= 4 is Pareto dominated.
+every new distance-three candidate with k <= 4 is Pareto dominated.
 `verify_low_q_pruning.py` checks both the complete set of these outputs
-and their incumbents. This reduction does not exclude a higher exact
-distance: those candidates are enumerated with distance floor four.
+and their incumbents. This reduction does not exclude a higher distance: those candidates are enumerated with distance floor four.
 
 Logical branches with k >= 5 use distance floor three. Every intrinsic
-candidate contributing a finite Pareto point has its exact distance and
+candidate contributing a finite Pareto point has its distance and
 leading error coefficient evaluated, not merely a lower bound on distance.
 
 A zero stabiliser syndrome must also have zero logical entries at distance
@@ -142,12 +141,12 @@ these three logical dimensions has an intrinsic output.
 Dimension three is different: its nonzero alternating tensor is CCZ.
 The complete direct k=3 subspace censuses are supplied in
 `certificates/length52_cubic_blocks/`. Their intrinsic candidates all have
-n=52, N=11 and exact distance four. They are dominated by the released
+n=52, N=11 and distance four. They are dominated by the released
 n=48, N=10, distance-four CCZ protocol. This is a Pareto exclusion, not
 a claim that the intrinsic subspaces are absent.
 
 `verify_cubic_distance_four.py` checks the constant-row premise, the
-complete quotient distributions, the raw k=3 censuses, and the exact-distance
+complete quotient distributions, the raw k=3 censuses, and the distance
 dominators. It also independently enumerates the 16 alternating tensors in
 dimension four. `verify_length52_small_blocks.py` includes this check in
 its finite source-block verification.
@@ -166,7 +165,7 @@ only on 175 constant-stabiliser supports. Every distance-five quotient is
 zero. The alternating-tensor argument above therefore closes k=1,2,4,
 and every possible k=3 distance-four metric is dominated by the shorter
 CCZ incumbent. Each positive k=5 or k=6 output profile belongs to a support
-whose distance-four quotient is zero, so its exact distance is three.
+whose distance-four quotient is zero, so its distance is three.
 Its complete output keys then determine all possible metrics: n is the
 support length and N=r+k.
 
@@ -190,7 +189,7 @@ the complete quotient histograms of the small-block cover.
 
 There are 179 positive k=5 profiles and 654,868 weighted intrinsic
 subspaces. For every positive profile, the distance-four quotient has
-dimension less than five. This is enough to establish exact distance
+dimension less than five. This is enough to establish distance
 three for every k=5 candidate; the quotient need not be zero. In particular,
 case 385 has a one-dimensional distance-four quotient and a positive k=5
 profile. A fresh chain replay reproduces its four marked orbits and

@@ -22,7 +22,7 @@ The protocol source intervals partition precisely those catalogues.
 All logical successor obligations, including unrestricted logical dimension,
 have either a complete finite census or a stated exclusion. The proofs also
 justify removing zero complete columns and Clifford-trivial logical factors
-at fixed **exact distance**, not merely at a distance lower bound.
+while preserving the protocol’s distance.
 
 ## Short audit
 

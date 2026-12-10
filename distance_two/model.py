@@ -1,4 +1,4 @@
-"""Independent elementary checks for explicit exact-distance-two witnesses."""
+"""Independent elementary checks for explicit distance-two witnesses."""
 from collections import Counter
 from itertools import combinations_with_replacement
 

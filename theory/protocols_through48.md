@@ -68,9 +68,8 @@ complement, so the selected domain omits no larger quotient.
 The data retain exact raw counts where available and explicitly distinguish
 them from marked-orbit counts. They also contain 125 local frontier
 witnesses. Independent checks of every witness's overlap conditions,
-rank, projectivity, exact distance, leading error coefficient and output
-equivalence agree. Merging their `(n,N)` metrics at fixed output and exact
-distance gives precisely the 52 released frontier points with `n<=48`.
+rank, projectivity, distance, leading error coefficient and output
+equivalence agree. Merging their `(n,N)` metrics at fixed output and distance gives precisely the 52 released frontier points with `n<=48`.
 
 All dimension-seven outputs in the smaller-quotient sector are absent.
 The larger-quotient sector has two output types, with 118 and 124
@@ -85,7 +84,7 @@ validity alone.
 
 For each of the two separately listed sources, every origin is considered
 directly. There are 177 distinct pointed supports of protocol length at
-most 48 per source. Exact distance-three outputs with `k<=4` are strictly
+most 48 per source. Distance-three outputs with `k<=4` are strictly
 dominated: every such intrinsic output has a witness with `n<=47` and
 `N<=k+6`, while these source supports have `n>=47` and `N>=k+7`.
 The complete small-output orbit authority supplies all 22 intrinsic
@@ -113,7 +112,7 @@ restriction. Therefore all higher-distance outputs are excluded too.
 `certificates/through48_small_sources.json` records these full-origin and
 logical-census checks. Adding a zero column gives no further Pareto point:
 at distance at least three the complete added column is zero, and its
-deletion preserves the output, exact distance and footprint.
+deletion preserves the output, distance and footprint.
 
 ## Reproduction and evidence boundary
 

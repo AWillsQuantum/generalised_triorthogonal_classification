@@ -1,7 +1,7 @@
 cff-version: "1.2.0"
 message: "Please cite this software and the classification paper when using a protocol. AI assistance is acknowledged in README.md."
 type: software
-title: "Generalised triorthogonal protocols of exact distance 2 through length 30"
+title: "Generalised triorthogonal protocols of distance 2 through length 30"
 version: "distance-2-v1"
 authors:
   - given-names: "Adam"

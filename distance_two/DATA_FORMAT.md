@@ -6,14 +6,14 @@ The primary CSV has exactly these columns:
 | --- | --- |
 | `output_id` | Retained CNOT+S output-class identifier. |
 | `intrinsic_k` | Output tensor dimension after removing its radical. |
-| `d_Z` | Exact Z distance; always 2 in this release. |
+| `d_Z` | Distance, always 2 in this release. |
 | `n` | Number of input T states, at most 30. |
 | `N` | Total matrix rows, including every logical row. |
 | `w` | Minimum compressed live-row footprint. |
 | `r` | Number of check rows. |
 | `k` | Number of logical rows; `N = k + r`. |
 
-Several rows may share an output ID because their three costs are incomparable. The 59,345,665 rows describe Pareto points, not every physical protocol or every matrix basis. They represent 59,345,523 distinct outputs. Do not compare different exact distances, and do not treat `intrinsic_k` as a substitute for `k` in the full footprint.
+Several rows may share an output ID because their three costs are incomparable. The 59,345,665 rows describe Pareto points, not every physical protocol or every matrix basis. They represent 59,345,523 distinct outputs. Do not compare different distances, and do not treat `intrinsic_k` as a substitute for `k` in the full footprint.
 
 `frontier.csv.gz` is the original certified byte stream. Decompression recovers the original CSV, including its column order. The downloadable manifest records SHA256 and byte length for each asset. Its authoritative certificate pin is `9f54e7d002c41d4ded24c7a30d43c9e342c948650ddc876c1fe048fcab46d3f3`.
 
@@ -23,7 +23,7 @@ Several rows may share an output ID because their three costs are incomparable. 
 
 An integer physical row uses bit `j` for original column `j+1`. A `generator_matrix_rows` string lists bit zero first. Logical rows precede check rows. `schedule.order_1based` is a permutation of the original column numbers; `rows_in_execution_order` uses this permuted coordinate order. Its first `k` rows are output representatives, and its last `r` rows span the same check space. Outputs remain live through the last rotation. A check ends at its final nonzero column. Both endpoints are inclusive.
 
-The elementary sample checker derives the exact distance-two coefficient by summing `m(m-1)/2` over equal check-syndrome fibres. Nonzero check columns exclude weight-one errors, and pairwise distinct full columns make every equal-check pair logically nonzero. It checks the full mixed trilinear conditions, so this shortcut is applied only to a valid physical matrix.
+The elementary sample checker derives the distance-two coefficient by summing `m(m-1)/2` over equal check-syndrome fibres. Nonzero check columns exclude weight-one errors, and pairwise distinct full columns make every equal-check pair logically nonzero. It checks the full mixed trilinear conditions, so this shortcut is applied only to a valid physical matrix.
 
 The schedule check reconstructs the inclusive prefix/suffix rank formula and checks its attained maximum. If that maximum equals `intrinsic_k+1`, the universal lower bound also certifies optimality. Other optimality claims remain in the retained complete width evidence. The sample checker does not pretend that the printed output ID alone proves canonical equivalence.
 

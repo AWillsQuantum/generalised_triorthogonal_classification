@@ -1,16 +1,16 @@
-# Generalised triorthogonal protocols of exact distance 2 through length 30
+# Generalised triorthogonal protocols of distance 2 through length 30
 
 ## Choose a branch
 
 | Branch | Classification | Relationship to the paper |
 | --- | --- | --- |
-| [`arxiv-v1`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v1) | Exact distance at least 3 through length 54, minimising input count and full footprint. | Companion to [arXiv v1](https://arxiv.org/abs/2609.30860v1). The branch adds navigation and a citation note. The `paper-v1` tag preserves the original release. |
-| [`arxiv-v2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v2) | Exact distance at least 3 through length 54, adding compressed footprint as a Pareto objective. | Code and data for the second revision. See the [arXiv record](https://arxiv.org/abs/2609.30860) for posted versions. |
-| [`distance-2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/distance-2) | Exact distance 2 through length 30, minimising input count, full footprint and compressed footprint. | Standalone companion classification released in this repository. |
+| [`arxiv-v1`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v1) | Distance at least 3 through length 54, minimising input count and full footprint. | Companion to [arXiv v1](https://arxiv.org/abs/2609.30860v1). The branch adds navigation and a citation note. The `paper-v1` tag preserves the original release. |
+| [`arxiv-v2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v2) | Distance at least 3 through length 54, adding compressed footprint as a Pareto objective. | Code and data for the second revision. See the [arXiv record](https://arxiv.org/abs/2609.30860) for posted versions. |
+| [`distance-2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/distance-2) | Distance 2 through length 30, minimising input count, full footprint and compressed footprint. | Standalone companion classification released in this repository. |
 
 **Using a protocol from this repository?** Please cite Adam Wills, Shubham P. Jain and Shraddha Singh, [*Classification of Generalised Triorthogonal Codes through Length 54*](https://arxiv.org/abs/2609.30860).
 
-This branch contains the standalone **exact-distance-two** classification. At fixed nonzero intrinsic output up to CNOT and S, it minimises input T count `n`, full footprint `N`, and compressed footprint `w`. The certified frontier has **59,345,665 Pareto triples for 59,345,523 output classes**. Every one of the 156,633 previously certified through-29 rows is retained with its original output ID and costs.
+This branch contains the standalone **distance-two** classification. At fixed nonzero intrinsic output up to CNOT and S, it minimises input T count `n`, full footprint `N`, and compressed footprint `w`. The certified frontier has **59,345,665 Pareto triples for 59,345,523 output classes**. Every one of the 156,633 previously certified through-29 rows is retained with its original output ID and costs.
 
 `N = k + r`, where `k` counts every logical row and `r` counts check rows. `intrinsic_k` is the dimension after removing the output tensor radical; it need not equal `k`. Distance is exactly 2 throughout this branch. No result above length 30 is claimed here.
 
@@ -34,7 +34,7 @@ python -B distance_two/release.py sample
 python -B -m unittest discover -s distance_two/tests -v
 ```
 
-The sample consists of twelve unchanged rows from the certified frontier. The independent elementary checker verifies matrix rank, projectivity, all mixed trilinear constraints, exact distance two, the leading error coefficient, intrinsic dimension and a literal compressed schedule. It does not rerun output canonicalization or infer completeness from these examples. [Sample and data format](distance_two/DATA_FORMAT.md)
+The sample consists of twelve unchanged rows from the certified frontier. The independent elementary checker verifies matrix rank, projectivity, all mixed trilinear constraints, distance two, the leading error coefficient, intrinsic dimension and a literal compressed schedule. It does not rerun output canonicalization or infer completeness from these examples. [Sample and data format](distance_two/DATA_FORMAT.md)
 
 ## Use the full table
 
@@ -73,7 +73,7 @@ max_j (rank(R restricted to columns 1..j)
        + rank(H restricted to columns j..n) - r).
 ```
 
-Here `R` is the full row space and `H` the check space. Both sets include the current rotation. `w` is the minimum over column orders and allowed row presentations. It counts live protocol qubits under this circuit model; it is not a hardware-layout area estimate. At fixed output and exact distance, dominance compares all three costs `(n,N,w)` componentwise and requires at least one strict improvement.
+Here `R` is the full row space and `H` the check space. Both sets include the current rotation. `w` is the minimum over column orders and allowed row presentations. It counts live protocol qubits under this circuit model; it is not a hardware-layout area estimate. At fixed output and distance, dominance compares all three costs `(n,N,w)` componentwise and requires at least one strict improvement.
 
 The original [final certificate](distance_two/provenance/certification.json) is retained byte for byte. Its four source sectors are nonalternating outputs, alternating dimensions other than 10 and 11, alternating dimension 10, and alternating dimension 11. Their completeness evidence and independent union replay are distinct from table integrity and positive-witness checks. The release provides readers, source code and an explicit map of the packaged scientific evidence. Regeneration can require substantial computation; verification never silently substitutes a partial campaign for a complete result.
 

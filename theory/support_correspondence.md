@@ -127,7 +127,7 @@ for every nonempty subset `E` of `X` with `|E|<d_0` and `sum_{x in E}x=0`.
 These are exactly the conditions excluding lower-weight undetected logical
 errors. Linear stabiliser functions satisfy them, so they define a subspace
 of the same quotient. The common-isotropy construction within this filtered
-space is exact for `d_Z>=d_0`. Exact distance is evaluated separately.
+space is exact for `d_Z>=d_0`. Distance is evaluated separately.
 
 ## 6. Completeness and allowed pruning
 
@@ -147,7 +147,7 @@ Pareto-only intermediate list is not a complete list of logical subspaces:
 dominated intermediate protocols can have useful descendants with different
 outputs. The admissible-parent rule is stated in `canonical_augmentation.md`.
 
-### Intrinsic outputs at exact distance
+### Intrinsic outputs at distance
 
 Only nonzero magic outputs are Pareto keys; the zero tensor is
 Clifford-trivial. Let `R=rad(T|U)` and suppose the intrinsic output
@@ -167,14 +167,14 @@ Restrict the logical rows to this `W`, leaving all stabiliser rows
 unchanged. The output tensor is the nondegenerate quotient tensor on
 `U/R`, because all contractions with `R` vanish. No error of weight below
 the original distance becomes logical, while the selected minimum-weight
-error remains logical. The exact distance is therefore unchanged.
+error remains logical. The distance is therefore unchanged.
 Projectivity persists because the stabiliser columns were already
 distinct, and independence modulo `L_X` gives full row rank. The length
 is unchanged and `N` decreases by `dim(R)`.
 
 Consequently it is sufficient to enumerate radical-free logical outputs
 when forming this Pareto frontier. An arbitrary fixed complement need not
-preserve exact distance; the argument above proves existence of a suitable
+preserve distance; the argument above proves existence of a suitable
 one, which the complete nondegenerate logical-subspace enumeration includes.
 The leading error coefficient can change, but it is not a Pareto objective.
 
@@ -186,7 +186,7 @@ row dependencies and the output tensor are unchanged. A minimum-weight
 logical error never uses the deleted position: removing that position
 from an error leaves both its stabiliser syndrome and its logical action
 unchanged and decreases its weight. Conversely every error on the shorter
-matrix is an error on the original matrix. Thus the exact distance and
+matrix is an error on the original matrix. Thus the distance and
 its leading error coefficient are unchanged, as is `N`, while `n`
 decreases by one.
 
@@ -201,7 +201,7 @@ contribute to the final frontier.
 In particular, protocols at odd length `n` obtained from a parent of
 length `n-1` are dominated by shorter protocols in the same scope. Only
 parents of length `n+1`, with one point removed, can contribute a new
-Pareto point at that odd length. This statement fixes exact distance and
+Pareto point at that odd length. This statement fixes distance and
 does not rely on replacing it with a distance lower bound.
 
 ## 7. Kernel interfaces
@@ -210,4 +210,4 @@ does not rely on replacing it with a distance lower bound.
 `origin_orbits.hpp` treats the pointed cases.
 `marked_code_canonical.hpp` enumerates logical subspaces under coordinate
 automorphisms. `protocol_checks.py` independently verifies complete matrices,
-including exact distance and the intrinsic output.
+including distance and the intrinsic output.

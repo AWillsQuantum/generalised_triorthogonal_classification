@@ -97,7 +97,7 @@ The source tree has the following principal components. They retain their origin
 | Inclusive-rank compressed width | sibling `research/width/` and `research/verification/width.py` |
 | Final four-sector combination and independent retained-prior check | `verification/frontier30/union.py`, `union_contract.py`, `union_audit.py` |
 
-Some reusable implementation filenames mention a larger supported length. This release certifies only exact distance 2 and `n <= 30`. It includes no claim that those larger domains are complete.
+Some reusable implementation filenames mention a larger supported length. This release certifies only distance 2 and `n <= 30`. It includes no claim that those larger domains are complete.
 
 Regenerate in fresh output directories. Completed source receipts, exact parent intervals, canonical keys and output bases must all agree before a new completeness certificate is formed. An interrupted run is not complete, and a positive witness is not a missing-domain exclusion. Resource-dependent canonicalization fallbacks must retain unresolved records until an exact original canonical key or a fully evidenced finite class is established.
 
