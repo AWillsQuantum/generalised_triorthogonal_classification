@@ -1,5 +1,5 @@
 cff-version: "1.2.0"
-message: "If you use a protocol, please cite Wills, Jain and Singh (arXiv:2609.30860). Cite this software release when using its software or data. ChatGPT/Codex assistance is acknowledged in README.md."
+message: "The preferred protocol citation is Wills, Jain and Singh (arXiv:2609.30860). The paper covers the length-54 classification at distance at least 3. It does not contain the standalone distance-2 results. Cite this software release when using its software or data. ChatGPT/Codex assistance is acknowledged in README.md."
 type: software
 title: "Generalised triorthogonal protocols of distance 2 through length 30"
 version: "distance-2-v1"
@@ -8,3 +8,15 @@ authors:
     family-names: "Wills"
 repository-code: "https://github.com/AWillsQuantum/magic-state-distillation-classification/tree/gt_distance_2"
 url: "https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/tag/distance-2-v1"
+preferred-citation:
+  type: article
+  title: "Classification of Generalised Triorthogonal Codes through Length 54"
+  authors:
+    - given-names: "Adam"
+      family-names: "Wills"
+    - given-names: "Shubham P."
+      family-names: "Jain"
+    - given-names: "Shraddha"
+      family-names: "Singh"
+  year: 2026
+  url: "https://arxiv.org/abs/2609.30860"

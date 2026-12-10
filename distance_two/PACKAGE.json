@@ -1,14 +1,14 @@
 {
   "files": [
     {
-      "bytes": 618,
+      "bytes": 1095,
       "path": "CITATION.cff",
-      "sha256": "43f7beb97a1e92e62a5a0797fcadffa935a530ea070818dfb62536f366cbe003"
+      "sha256": "d45edd884576faa8f590e12e9052ab34f1bdc2a2f0ffe58f7253e1b0d73e123f"
     },
     {
-      "bytes": 7375,
+      "bytes": 7633,
       "path": "README.md",
-      "sha256": "8039f615857c433941b0659bbbbc8eed2d842304657435ef5b9f450a540f0959"
+      "sha256": "87073df3f0ee2988b04fff9fcd8fab4141f01bb5af50e91adb7d76dbb41b352d"
     },
     {
       "bytes": 4426,
