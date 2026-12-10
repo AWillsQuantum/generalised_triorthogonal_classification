@@ -5,7 +5,7 @@
     "MANIFEST.json"
   ],
   "file_count": 396,
-  "payload_bytes": 8994053,
+  "payload_bytes": 8994062,
   "files": [
     {
       "path": ".gitattributes",
@@ -29,8 +29,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1253,
-      "sha256": "3269c26862e3ff71a98fe250ef9238bf4b11d39fa496f673e25c9a056b0ca32a"
+      "bytes": 1270,
+      "sha256": "5d256a5fea444a519d0a516095c4ba30fe90d68139af81943d36e46d5f816ef2"
     },
     {
       "path": "DELIVERY_AUDIT.json",
@@ -59,8 +59,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4677,
-      "sha256": "64d7e42edfa8df7016c7616306aa1bc4302d9422a55b66b1e6e0990ad2bd9b5a"
+      "bytes": 4669,
+      "sha256": "519ee28ec552e7924d789ea2a99081dc2c7b04d6b50a4c3734309519e0a14203"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
