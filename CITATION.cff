@@ -1,5 +1,5 @@
 cff-version: "1.2.0"
-message: "For a protocol or software citation, see the guidance on its classification branch."
+message: "If you use a protocol, please cite Wills, Jain and Singh (arXiv:2609.30860). See the classification branch for software citation details."
 type: software
 title: "Magic State Distillation Classification"
 authors:

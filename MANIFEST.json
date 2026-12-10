@@ -5,7 +5,7 @@
     "MANIFEST.json"
   ],
   "file_count": 350,
-  "payload_bytes": 6715065,
+  "payload_bytes": 6714931,
   "files": [
     {
       "path": ".gitattributes",
@@ -29,8 +29,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 440,
-      "sha256": "73b168d05696c6645be0595aebaf0f71b9d3f174a9518647a27f818e322be53c"
+      "bytes": 494,
+      "sha256": "e51b359d4f405e044b9725e6dad8a40e3891cbe51c9b6253b4c326ef0120f8d0"
     },
     {
       "path": "code/affine_codeword_graph.py",
@@ -1384,8 +1384,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2430,
-      "sha256": "f60a9a331f34dbd222ea30ee2d3392ce7c66d8832529c478ecff17f4cebfaa41"
+      "bytes": 2242,
+      "sha256": "667e52106ade3c01ed265954106357887d9e17d87fea36cc6aa7242520e90a2e"
     },
     {
       "path": "requirements.txt",
