@@ -5,7 +5,7 @@
     "MANIFEST.json"
   ],
   "file_count": 396,
-  "payload_bytes": 8994039,
+  "payload_bytes": 8994053,
   "files": [
     {
       "path": ".gitattributes",
@@ -59,8 +59,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4663,
-      "sha256": "2e71fb348a0f084f4a7f33646c2dcfcd6a798ea9165cbcf392eb31e2ec3f428c"
+      "bytes": 4677,
+      "sha256": "64d7e42edfa8df7016c7616306aa1bc4302d9422a55b66b1e6e0990ad2bd9b5a"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
