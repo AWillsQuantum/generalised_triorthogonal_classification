@@ -5,7 +5,7 @@
     "MANIFEST.json"
   ],
   "file_count": 396,
-  "payload_bytes": 8993131,
+  "payload_bytes": 8994039,
   "files": [
     {
       "path": ".gitattributes",
@@ -29,8 +29,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 888,
-      "sha256": "375a0e723308805cb8eedcad807c2ef57e1419e55f739b7cf610f78cba1a5c6f"
+      "bytes": 1253,
+      "sha256": "3269c26862e3ff71a98fe250ef9238bf4b11d39fa496f673e25c9a056b0ca32a"
     },
     {
       "path": "DELIVERY_AUDIT.json",
@@ -39,8 +39,8 @@
     },
     {
       "path": "LICENSE_DATA.md",
-      "bytes": 1924,
-      "sha256": "ddfaf5a5a17fc596ee190f63a0acdfd24d48a81b57f24e402204358d0ddc3e64"
+      "bytes": 1922,
+      "sha256": "782f57a5e4e6a855c79a93c6ab86f18bbfbbf49f77a08c70e45d3d2fba4b2c38"
     },
     {
       "path": "NOTATION.md",
@@ -59,8 +59,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4274,
-      "sha256": "3bf60d3af1dfeb65f8f58a377d64452635b2da37f246b3f649b54deccc203159"
+      "bytes": 4663,
+      "sha256": "2e71fb348a0f084f4a7f33646c2dcfcd6a798ea9165cbcf392eb31e2ec3f428c"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -1199,8 +1199,8 @@
     },
     {
       "path": "compressed/ASSETS.json",
-      "bytes": 974122,
-      "sha256": "fe3d366d835d6993b68bb2c5112647f545701001bcb5f07601ff58a10c1296f2"
+      "bytes": 974121,
+      "sha256": "99958bc0e9cacb1b3b416c54f6dd2be5a64830dd76dc20ceba2d2e8c1683b92b"
     },
     {
       "path": "compressed/METHOD.md",
@@ -1209,8 +1209,8 @@
     },
     {
       "path": "compressed/REPRODUCE.md",
-      "bytes": 7477,
-      "sha256": "3b1d2a214187534f3737428f26bbf7dcad73d32baebbd06631c87a4a84d99e1e"
+      "bytes": 7483,
+      "sha256": "990123eabc86ea4ef41da70878f63928bdaa76140af86614b00ff7d260d2ce33"
     },
     {
       "path": "compressed/SOURCE_ORIGINS.json",
@@ -1219,8 +1219,8 @@
     },
     {
       "path": "compressed/build_asset.py",
-      "bytes": 3907,
-      "sha256": "923417ee3066300344cb930f9b6f336cfddedaaced61cb4549eea9aff2cc3753"
+      "bytes": 3906,
+      "sha256": "c43cab37d8fdbe7f668357a577a64abf289c86a34e3a4daaea79ad36fdce7436"
     },
     {
       "path": "compressed/code/audit_coverage.py",
@@ -1419,8 +1419,8 @@
     },
     {
       "path": "delivery_tests/test_delivery.py",
-      "bytes": 11852,
-      "sha256": "770954152cf90f20d7cdcd3195ada708a11b41413030a1968a6646afd099ac61"
+      "bytes": 11974,
+      "sha256": "84b3238b616f5eb5d926825b7bddb702da43c2bb98396fab176a7e1061bf38b8"
     },
     {
       "path": "delivery_tests/test_notation.py",
@@ -1444,8 +1444,8 @@
     },
     {
       "path": "packaging/figshare_README.md",
-      "bytes": 6874,
-      "sha256": "a568c1fc168c0348d6e8c4def91f962ddc1cdcf664184a8bd1ed59cdbed80a6c"
+      "bytes": 6904,
+      "sha256": "84b1aba71b64e03df17ce9adb41c01257bf15bce89747bf93b719e0498c66eb5"
     },
     {
       "path": "provenance/MANIFEST-arxiv-v1.json",

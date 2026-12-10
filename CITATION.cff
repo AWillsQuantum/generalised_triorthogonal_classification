@@ -1,5 +1,5 @@
 cff-version: "1.2.0"
-message: "Please cite this repository when using the software. AI assistance is acknowledged in README.md."
+message: "Please cite the classification paper when using a protocol. AI assistance is acknowledged in README.md."
 type: software
 title: "Generalised triorthogonal protocols through length 54"
 authors:
@@ -9,7 +9,7 @@ authors:
     family-names: "Jain"
   - given-names: "Shraddha"
     family-names: "Singh"
-repository-code: "https://github.com/AWillsQuantum/generalised_triorthogonal_classification"
+repository-code: "https://github.com/AWillsQuantum/magic-state-distillation-classification/tree/gt_54_arXiv_v2"
 references:
   - type: data
     title: "Generalised triorthogonal protocols through length 54: classification data and evidence"
@@ -22,3 +22,14 @@ references:
         family-names: "Jain"
       - given-names: "Shraddha"
         family-names: "Singh"
+preferred-citation:
+  type: article
+  title: "Classification of Generalised Triorthogonal Codes through Length 54"
+  authors:
+    - given-names: "Adam"
+      family-names: "Wills"
+    - given-names: "Shubham P."
+      family-names: "Jain"
+    - given-names: "Shraddha"
+      family-names: "Singh"
+  url: "https://arxiv.org/abs/2609.30860"

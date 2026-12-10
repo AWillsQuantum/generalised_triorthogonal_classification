@@ -2,7 +2,7 @@
 
 This branch prepares the code and data for the second arXiv revision. It does
 not assert that revision has already been posted. The version-1 paper release
-is preserved by `paper-v1` and the `arxiv-v1` branch.
+is preserved by `paper-v1` and the `gt_54_arXiv_v1` branch.
 
 The domain is unchanged: generalised triorthogonal protocols of input length
 at most 54 and distance at least 3, identified by intrinsic output under

@@ -7,7 +7,7 @@
     "filename": "compressed-evidence-v1.tar.gz",
     "bytes": 448146830,
     "sha256": "67d88a5596ccc59a98f6690cfd63b45b481c30cd1774b4a796f2923b1215404e",
-    "url": "https://github.com/AWillsQuantum/generalised_triorthogonal_classification/releases/download/paper-v2/compressed-evidence-v1.tar.gz"
+    "url": "https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/download/paper-v2/compressed-evidence-v1.tar.gz"
   },
   "omitted_optional_files": [
     "research/seeds/README.md",

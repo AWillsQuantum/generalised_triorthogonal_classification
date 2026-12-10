@@ -60,7 +60,7 @@ def main():
                   original_figshare_version=1, original_figshare_doi='10.6084/m9.figshare.33717319.v1',
                   asset=dict(filename=a.destination.name, bytes=a.destination.stat().st_size,
                              sha256=hashlib.file_digest(a.destination.open('rb'), 'sha256').hexdigest(),
-                             url='https://github.com/AWillsQuantum/generalised_triorthogonal_classification/releases/download/paper-v2/' + a.destination.name),
+                             url='https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/download/paper-v2/' + a.destination.name),
                   omitted_optional_files=['research/' + n for n in omitted],
                   omission_scope='Optional historical seed prose and network fetcher only; numerical seed inputs and all source/proof dependencies are retained.',
                   member_count=len(entries), extracted_bytes=sum(e['bytes'] for e in entries), members=entries)
