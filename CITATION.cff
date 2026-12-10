@@ -1,7 +1,7 @@
 cff-version: "1.2.0"
-message: "Please cite this repository when using the software. AI assistance is acknowledged in README.md."
+message: "For a protocol or software citation, see the guidance on its classification branch."
 type: software
-title: "Generalised triorthogonal protocols through length 54"
+title: "Magic State Distillation Classification"
 authors:
   - given-names: "Adam"
     family-names: "Wills"
@@ -9,16 +9,4 @@ authors:
     family-names: "Jain"
   - given-names: "Shraddha"
     family-names: "Singh"
-repository-code: "https://github.com/AWillsQuantum/generalised_triorthogonal_classification"
-references:
-  - type: data
-    title: "Generalised triorthogonal protocols through length 54: classification data and evidence"
-    doi: "10.6084/m9.figshare.33717319"
-    url: "https://doi.org/10.6084/m9.figshare.33717319"
-    authors:
-      - given-names: "Adam"
-        family-names: "Wills"
-      - given-names: "Shubham P."
-        family-names: "Jain"
-      - given-names: "Shraddha"
-        family-names: "Singh"
+repository-code: "https://github.com/AWillsQuantum/magic-state-distillation-classification"

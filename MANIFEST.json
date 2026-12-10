@@ -5,7 +5,7 @@
     "MANIFEST.json"
   ],
   "file_count": 350,
-  "payload_bytes": 6722457,
+  "payload_bytes": 6715018,
   "files": [
     {
       "path": ".gitattributes",
@@ -29,8 +29,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 888,
-      "sha256": "375a0e723308805cb8eedcad807c2ef57e1419e55f739b7cf610f78cba1a5c6f"
+      "bytes": 440,
+      "sha256": "73b168d05696c6645be0595aebaf0f71b9d3f174a9518647a27f818e322be53c"
     },
     {
       "path": "code/affine_codeword_graph.py",
@@ -1194,8 +1194,8 @@
     },
     {
       "path": "delivery_tests/test_delivery.py",
-      "bytes": 11852,
-      "sha256": "770954152cf90f20d7cdcd3195ada708a11b41413030a1968a6646afd099ac61"
+      "bytes": 11974,
+      "sha256": "84b3238b616f5eb5d926825b7bddb702da43c2bb98396fab176a7e1061bf38b8"
     },
     {
       "path": "delivery_tests/test_notation.py",
@@ -1209,8 +1209,8 @@
     },
     {
       "path": "LICENSE_DATA.md",
-      "bytes": 1924,
-      "sha256": "ddfaf5a5a17fc596ee190f63a0acdfd24d48a81b57f24e402204358d0ddc3e64"
+      "bytes": 1922,
+      "sha256": "782f57a5e4e6a855c79a93c6ab86f18bbfbbf49f77a08c70e45d3d2fba4b2c38"
     },
     {
       "path": "NOTATION.md",
@@ -1239,8 +1239,8 @@
     },
     {
       "path": "packaging/figshare_README.md",
-      "bytes": 6874,
-      "sha256": "a568c1fc168c0348d6e8c4def91f962ddc1cdcf664184a8bd1ed59cdbed80a6c"
+      "bytes": 6904,
+      "sha256": "84b1aba71b64e03df17ce9adb41c01257bf15bce89747bf93b719e0498c66eb5"
     },
     {
       "path": "provenance/ORIGINAL_MANIFEST.json",
@@ -1384,8 +1384,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9524,
-      "sha256": "f8f631507530e5f102598c377f16aff3e72549b572f74d17b974a52207676aad"
+      "bytes": 2383,
+      "sha256": "895d84058109d8619f50c3c98e98ffcbce8d044acad5e5b1614ea3c7af6211a3"
     },
     {
       "path": "requirements.txt",

@@ -196,8 +196,10 @@ class DeliveryTests(unittest.TestCase):
     def test_authorship_and_ai_acknowledgement(self):
         names = [("Adam", "Wills"), ("Shubham P.", "Jain"), ("Shraddha", "Singh")]
         citation = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
-        self.assertEqual(re.findall(r'given-names: "([^"]+)"\s+family-names: "([^"]+)"', citation),
-                         names + names)
+        authors = re.search(r'^authors:\n((?:^[ \t]+[^\n]*\n)+)', citation, re.MULTILINE)
+        self.assertIsNotNone(authors)
+        self.assertEqual(re.findall(r'given-names: "([^"]+)"\s+family-names: "([^"]+)"', authors[1]),
+                         names)
         acknowledgement = (
             "Developed by Adam Wills with substantial assistance from ChatGPT (OpenAI) in\n"
             "implementation, testing and computational analysis. Adam Wills directed the\n"
