@@ -24,7 +24,7 @@ research and takes responsibility for the released results.
 The citation authors of this dataset are Adam Wills, Shubham P. Jain and
 Shraddha Singh, in that order; ChatGPT is acknowledged here as an AI
 development assistant. The companion
-[GitHub repository](https://github.com/AWillsQuantum/generalised_triorthogonal_classification)
+[GitHub classification branch](https://github.com/AWillsQuantum/magic-state-distillation-classification/tree/gt_54_arXiv_v1)
 provides the software and its `CITATION.cff`.
 
 ## Licence

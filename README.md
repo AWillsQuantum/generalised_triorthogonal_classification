@@ -1,14 +1,14 @@
 # Generalised triorthogonal protocols through length 54
 
-## Choose a branch
+## Classifications
 
-| Branch | Classification | Relationship to the paper |
+| Branch | Scope | Paper or release |
 | --- | --- | --- |
-| [`arxiv-v1`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v1) | Distance at least 3 through length 54, minimising input count and full footprint. | Companion to [arXiv v1](https://arxiv.org/abs/2609.30860v1). The branch adds navigation and a citation note. The `paper-v1` tag preserves the original release. |
-| [`arxiv-v2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v2) | Distance at least 3 through length 54, adding compressed footprint as a Pareto objective. | Code and data for the second revision. See the [arXiv record](https://arxiv.org/abs/2609.30860) for posted versions. |
-| [`distance-2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/distance-2) | Distance 2 through length 30, minimising input count, full footprint and compressed footprint. | Standalone companion classification released in this repository. |
+| [`gt_54_arXiv_v1`](https://github.com/AWillsQuantum/magic-state-distillation-classification/tree/gt_54_arXiv_v1) | Generalised triorthogonal protocols through length 54 at distance at least 3, minimising input count and full footprint. | Companion to [Classification of Generalised Triorthogonal Codes through Length 54, arXiv v1](https://arxiv.org/abs/2609.30860v1). [Code and data release](https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/tag/paper-v1) |
+| [`gt_54_arXiv_v2`](https://github.com/AWillsQuantum/magic-state-distillation-classification/tree/gt_54_arXiv_v2) | The same classification with compressed footprint added as a Pareto objective. | Companion to the second revision of the [same paper](https://arxiv.org/abs/2609.30860). [Code and data release](https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/tag/paper-v2) |
+| [`gt_distance_2`](https://github.com/AWillsQuantum/magic-state-distillation-classification/tree/gt_distance_2) | Generalised triorthogonal protocols at distance 2 through length 30, minimising input count, full footprint and compressed footprint. | Standalone classification with no associated paper at present. [Software and data release](https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/tag/distance-2-v1) |
 
-**Using a protocol from this repository?** Please cite Adam Wills, Shubham P. Jain and Shraddha Singh, [*Classification of Generalised Triorthogonal Codes through Length 54*](https://arxiv.org/abs/2609.30860).
+Please cite Adam Wills, Shubham P. Jain and Shraddha Singh, [*Classification of Generalised Triorthogonal Codes through Length 54*](https://arxiv.org/abs/2609.30860), when using a protocol from this classification.
 
 Current resource notation is `N = k + r`: `N` matrix rows, `k` logical rows,
 and `r` stabiliser rows. See [NOTATION.md](NOTATION.md) for the exact mapping
