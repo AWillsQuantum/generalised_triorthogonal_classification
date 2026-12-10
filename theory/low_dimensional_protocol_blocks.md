@@ -11,7 +11,7 @@ these blocks. The higher-dimensional source partition is described in
 The auxiliary length-52 entries are not needed to produce a new Pareto
 point at length 53: both possible constructions append a zero column,
 and are therefore dominated by a length-52 protocol with the same output,
-exact distance and row footprint. See the zero-column lemma in
+distance and row footprint. See the zero-column lemma in
 `support_correspondence.md`. The finite block cover includes 186 of the
 188 length-52 cubic classes; the lemma applies to the entire length-52
 parent sector, including the other two entries.
@@ -54,9 +54,8 @@ obligation. They are not included in the small-quotient completeness claim.
 counts, both quotient histograms, every logical branch domain, and its
 binding to the complete k=5 output profiles. It independently checks all
 7,859 recorded finite-block Pareto witnesses, including their output
-equivalences, exact distances, error coefficients and frontier dominators.
-Every comparison fixes exact distance. The k=1 through k=4 exact-distance-
-three omissions are separately justified by `verify_low_q_pruning.py`.
+equivalences, distances, error coefficients and frontier dominators.
+Every comparison fixes distance. The k=1 through k=4 distance-three omissions are separately justified by `verify_low_q_pruning.py`.
 
 The k=5 output profiles feed the necessary-profile and refinement tests in
 `output_profile_pruning.md`. Those tests cover successors within the

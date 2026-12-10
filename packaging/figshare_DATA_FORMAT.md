@@ -28,10 +28,10 @@ Indices inside these factors are local to their separate output registers.
 unchanged matrix tensor. `factorisation_certificate` gives the change from the
 previous displayed gate and its full-phase diagonal Clifford correction.
 
-The exact Z distance is the minimum Hamming weight of a vector `v` with
+The distance is the minimum Hamming weight of a vector `v` with
 `G_0 v = 0` but `G_1 v != 0`, over the binary field. The error coefficient
 counts such vectors at the minimum weight. `N` counts every matrix row.
-Outputs and exact distances are separate Pareto comparisons in `(n,N)`.
+Outputs and distances are separate Pareto comparisons in `(n,N)`.
 
 ## Space catalogue
 

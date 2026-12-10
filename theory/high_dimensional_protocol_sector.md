@@ -20,9 +20,8 @@ space is enumerated precisely when it is common totally isotropic for the
 mixed-overlap forms on `W_d`.
 
 The finite census uses `d=4` for `k=1,...,4` and `d=3` for `k=5,...,8`.
-These thresholds suffice for the new protocol lengths: all exact-distance-
-three candidates with `k<=4` are strictly dominated, as established in
-`output_profile_pruning.md`. Candidates with larger exact distance are not
+These thresholds suffice for the new protocol lengths: all distance-three candidates with `k<=4` are strictly dominated, as established in
+`output_profile_pruning.md`. Candidates with larger distance are not
 discarded by that comparison.
 
 The census has no nondegenerate outputs for `k=2,...,6` at the stated
@@ -34,9 +33,9 @@ required for this sector.
 
 The one-dimensional branches produce 464 finite-block Pareto witnesses.
 For each, the verifier checks full rank, projectivity, all mixed overlaps,
-the nonzero one-dimensional output tensor, exact distance and its leading
+the nonzero one-dimensional output tensor, distance and its leading
 error coefficient. Each witness is weakly dominated by a distributed
-frontier point at the same exact distance. Weak dominance permits equality
+frontier point at the same distance. Weak dominance permits equality
 of both objectives: the purpose here is to show that no new metric point
 is needed. It is not a claim that the finite candidate matrices are all
 equivalent to the frontier matrices.
@@ -63,7 +62,7 @@ The function constructs the source manifest, computes the pointing cover,
 enumerates all eight branches and compares the exact counts and Pareto
 metric sets. The same function accepts every block index from 0 to 626.
 Different matrix witnesses at an identical metric point are permitted;
-their validity and exact distance are checked independently.
+their validity and distance are checked independently.
 
 The complete protocol theorem additionally requires all lower-dimensional
 source sectors and all shorter lengths. This finite sector is not a

@@ -1,8 +1,8 @@
 # Composition of the finite protocol cover
 
-The cover concerns full-projective matrices, exact distance at least three,
+The cover concerns full-projective matrices, distance at least three,
 arbitrary intrinsic logical dimension and CNOT+S output equivalence.
-At each fixed output and exact distance, the frontier minimises `(n,N)`.
+At each fixed output and distance, the frontier minimises `(n,N)`.
 Distance is part of the key, not a quantity on which dominance is applied.
 
 The terminal finite sectors give the following cumulative frontier sizes.

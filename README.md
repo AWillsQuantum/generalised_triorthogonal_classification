@@ -4,9 +4,9 @@
 
 | Branch | Classification | Relationship to the paper |
 | --- | --- | --- |
-| [`arxiv-v1`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v1) | Exact distance at least 3 through length 54, minimising input count and full footprint. | Companion to [arXiv v1](https://arxiv.org/abs/2609.30860v1). The branch adds navigation and a citation note. The `paper-v1` tag preserves the original release. |
-| [`arxiv-v2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v2) | Exact distance at least 3 through length 54, adding compressed footprint as a Pareto objective. | Code and data for the second revision. See the [arXiv record](https://arxiv.org/abs/2609.30860) for posted versions. |
-| [`distance-2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/distance-2) | Exact distance 2 through length 30, minimising input count, full footprint and compressed footprint. | Standalone companion classification released in this repository. |
+| [`arxiv-v1`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v1) | Distance at least 3 through length 54, minimising input count and full footprint. | Companion to [arXiv v1](https://arxiv.org/abs/2609.30860v1). The branch adds navigation and a citation note. The `paper-v1` tag preserves the original release. |
+| [`arxiv-v2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v2) | Distance at least 3 through length 54, adding compressed footprint as a Pareto objective. | Code and data for the second revision. See the [arXiv record](https://arxiv.org/abs/2609.30860) for posted versions. |
+| [`distance-2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/distance-2) | Distance 2 through length 30, minimising input count, full footprint and compressed footprint. | Standalone companion classification released in this repository. |
 
 **Using a protocol from this repository?** Please cite Adam Wills, Shubham P. Jain and Shraddha Singh, [*Classification of Generalised Triorthogonal Codes through Length 54*](https://arxiv.org/abs/2609.30860).
 
@@ -47,10 +47,10 @@ third-party terms.
 
 The protocol matrices have full row rank and pairwise distinct complete columns;
 one zero column is permitted in the enumerated domain. The classification covers
-`n <= 54` and exact distance `d_Z >= 3`, including non-completable matrices.
+`n <= 54` and distance `d_Z >= 3`, including non-completable matrices.
 Outputs are identified under **CNOT+S equivalence**, not full Clifford equivalence.
 Logical dimension is unrestricted; only nonzero intrinsic magic outputs are
-keys. At fixed output and **exact distance**, the frontier minimises `(n,N)`,
+keys. At fixed output and **distance**, the frontier minimises `(n,N)`,
 where `N` is the total number of matrix rows, including every logical row.
 Compressed footprint is not an objective.
 
@@ -59,7 +59,7 @@ five at distance four and two at distance five. The largest undominated length
 is 53. These are frontier counts, not counts of all protocol matrices.
 
 The complete catalogue is `data/protocols/pareto_frontier.json`. It contains
-matrices, exact distances, leading error coefficients, representative gates and
+matrices, distances, leading error coefficients, representative gates and
 output-basis certificates. `factorised_representative_gate` displays independent
 output factors, for example `T^(tensor 6)` or `CS tensor CCZ`.
 `factorised_representative_latex` gives the typeset form. Indices within each
