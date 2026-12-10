@@ -67,7 +67,7 @@ The original hash-bound catalogue is retained in
 `data/protocols/pareto_frontier.json`. `code/verify_output_factorisation.py` checks
 the exact phase identities, indecomposability, component ordering and that
 every other field is unchanged. `code/verify_protocols.py` independently checks
-the current labels against all 74 original matrices, their exact distances
+the current labels against all 74 original matrices, their distances
 and error coefficients. Delivery assembly retains the original catalogue bytes
 for replay of the original classification evidence; the presentation verifier
 connects that result to the current labels without rewriting historical hashes.

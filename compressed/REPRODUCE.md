@@ -5,8 +5,8 @@ not assert that revision has already been posted. The version-1 paper release
 is preserved by `paper-v1` and the `arxiv-v1` branch.
 
 The domain is unchanged: generalised triorthogonal protocols of input length
-at most 54 and exact distance at least 3, identified by intrinsic output under
-CNOT+S. At each fixed output and **exact** distance, all three costs `(n,N,w)`
+at most 54 and distance at least 3, identified by intrinsic output under
+CNOT+S. At each fixed output and distance, all three costs `(n,N,w)`
 are minimised simultaneously. `N=k+r` counts every matrix row. `w` is the
 minimum number of simultaneously live rows over allowed row-basis changes
 and permutations of the input rotations; outputs remain live through the last
@@ -37,7 +37,7 @@ python -B compressed/code/verify.py --output ../compressed-witness-audit.json
 
 The first command checks this branch's file manifest. The two original protocol
 commands check the unchanged version-1 namespace and witnesses. The compressed
-verifier checks every matrix, exact distance and leading coefficient, explicit
+verifier checks every matrix, distance and leading coefficient, explicit
 output basis, literal row lifetimes and slot occupancy, Pareto dominance and
 the original projection. It independently exhausts the threshold `w-1` using
 the reverse flat search. These checks establish validity and exact width of
@@ -109,7 +109,7 @@ byte-identical public catalogue. Its output is a fresh audit directory;
 it does not overwrite the frozen evidence.
 
 The distinction between this audit and re-enumeration matters. The original
-space-classification and output/exact-distance exhaustion are inherited
+space-classification and output/distance exhaustion are inherited
 finite-census premises. Retained native enumeration results are authenticated
 and composed here, not all recomputed. Checksums or valid witnesses alone
 are not completeness proofs. See the original [AUDIT_GUIDE.md](../AUDIT_GUIDE.md),

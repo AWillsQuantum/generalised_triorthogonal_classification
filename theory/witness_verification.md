@@ -10,7 +10,7 @@ Repeated row indices add no new conditions, since squaring a binary entry
 does not change it. The overlaps involving only logical rows specify a
 symmetric trilinear tensor `tau` obeying `tau(x,x,y)=tau(x,y,y)`.
 
-## Exact distance and error coefficient
+## Distance and error coefficient
 
 The distance is the smallest weight of a binary vector `v` satisfying
 `G_0 v=0` and `G_1 v != 0`. The leading error coefficient counts all such
@@ -39,7 +39,7 @@ for every nonzero `u`; it must have nonzero rank.
 
 Degenerate logical outputs with nonzero intrinsic quotient do not produce
 additional Pareto points. `support_correspondence.md` proves that an
-appropriate complement to their radical preserves the exact distance and
+appropriate complement to their radical preserves the distance and
 output, keeps the same length, and strictly decreases `N`.
 
 Two outputs are identified when an invertible binary change of logical basis
@@ -75,7 +75,7 @@ canonicaliser.
 ## What this verifies
 
 `code/verify_protocols.py` checks every witness's matrix conditions, intrinsic
-output, displayed gate, exact distance, error coefficient and footprint.
+output, displayed gate, distance, error coefficient and footprint.
 It also checks pairwise output inequivalence and Pareto nondominance within
 the supplied list. These checks alone do not prove that the list is complete.
 That further claim requires the support enumeration, logical-subspace

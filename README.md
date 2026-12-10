@@ -4,16 +4,16 @@
 
 | Branch | Classification | Relationship to the paper |
 | --- | --- | --- |
-| [`arxiv-v1`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v1) | Exact distance at least 3 through length 54, minimising input count and full footprint. | Companion to [arXiv v1](https://arxiv.org/abs/2609.30860v1). The branch adds navigation and a citation note. The `paper-v1` tag preserves the original release. |
-| [`arxiv-v2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v2) | Exact distance at least 3 through length 54, adding compressed footprint as a Pareto objective. | Code and data for the second revision. See the [arXiv record](https://arxiv.org/abs/2609.30860) for posted versions. |
-| [`distance-2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/distance-2) | Exact distance 2 through length 30, minimising input count, full footprint and compressed footprint. | Standalone companion classification released in this repository. |
+| [`arxiv-v1`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v1) | Distance at least 3 through length 54, minimising input count and full footprint. | Companion to [arXiv v1](https://arxiv.org/abs/2609.30860v1). The branch adds navigation and a citation note. The `paper-v1` tag preserves the original release. |
+| [`arxiv-v2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v2) | Distance at least 3 through length 54, adding compressed footprint as a Pareto objective. | Code and data for the second revision. See the [arXiv record](https://arxiv.org/abs/2609.30860) for posted versions. |
+| [`distance-2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/distance-2) | Distance 2 through length 30, minimising input count, full footprint and compressed footprint. | Standalone companion classification released in this repository. |
 
 **Using a protocol from this repository?** Please cite Adam Wills, Shubham P. Jain and Shraddha Singh, [*Classification of Generalised Triorthogonal Codes through Length 54*](https://arxiv.org/abs/2609.30860).
 
 This branch contains the compressed-footprint extension prepared for the second
 arXiv revision. It uses the same protocol domain as v1 and adds compressed
 footprint `w` to the Pareto costs `(n,N,w)`, at fixed CNOT+S output class and
-**exact** distance. Here `n` is input T count and `N=k+r` is the full row count.
+distance. Here `n` is input T count and `N=k+r` is the full row count.
 The resource model and exhaustive reductions are in [compressed/METHOD.md](compressed/METHOD.md).
 
 There are **120 Pareto triples across 62 output classes**: 107 at distance 3,

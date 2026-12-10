@@ -67,7 +67,7 @@ restriction profiles. Nor does the finite tensor test alone certify that
 a protocol enumeration has supplied every available output profile.
 Both obligations must be bound in the global coverage certificate.
 
-## Typed Keys and Exact Distance
+## Typed Keys and Distance
 
 An output key is a tuple of unsigned 64-bit words. Hexadecimal text is a
 serialization, not a different mathematical type. Both sides of every
@@ -75,10 +75,9 @@ profile comparison are normalised to integer-word tuples before subset
 tests. Empty keys and words outside the unsigned range are rejected.
 
 The profiles use a distance floor. The final Pareto frontier instead fixes
-the exact distance. When a branch is removed by Pareto dominance, the
-incumbent must have the same intrinsic output and the same exact distance,
-with no greater length or row footprint. Any possible larger exact
-distance remains a separate obligation; it cannot be removed merely by
+the distance. When a branch is removed by Pareto dominance, the
+incumbent must have the same intrinsic output and the same distance,
+with no greater length or row footprint. Any possible larger distance remains a separate obligation; it cannot be removed merely by
 the existence of a shorter distance-three incumbent.
 
 To recompute the finite gates:
@@ -117,7 +116,7 @@ branches. `verify_finite_sector_closure.py` combines this with the anchored
 k=7 gate, complete k=6 censuses, the distance-four label equations and explicit
 catalogue dominators. It checks 178 finite supports, including three
 larger-quotient cases at shorter lengths. Every dominance comparison fixes
-exact distance three; the zero distance-four quotient excludes a missed
+distance three; the zero distance-four quotient excludes a missed
 higher-distance metric on those supports.
 
 These are coverage statements for the stated finite domains. The global
@@ -125,7 +124,7 @@ certificate must additionally show that its source partition covers all
 pointed supports, including the blocks handled by other enumerations and
 the theoretically excluded branches.
 
-## Small Outputs at Exact Distance Three
+## Small Outputs at Distance Three
 
 There are 22 intrinsic nonzero output classes on at most four qubits:
 one, two, six and thirteen in dimensions one through four, respectively.
@@ -139,9 +138,8 @@ Every projective protocol of distance at least three has distinct
 stabiliser syndromes, hence `n<=2^r`. At lengths 49 through 54 this gives
 `r>=6` and therefore `N=k+r>=k+6`. For each of the 22 outputs the distributed
 frontier contains a distance-three protocol with `n<49` and `N<=k+6`.
-These witnesses strictly dominate every exact-distance-three candidate in
-that length interval. This does not exclude candidates of larger exact
-distance, which require the corresponding filtered enumeration.
+These witnesses strictly dominate every distance-three candidate in
+that length interval. This does not exclude candidates of larger distance, which require the corresponding filtered enumeration.
 
 `verify_low_q_pruning.py` derives the radical complements, records explicit
 equivalences with the frontier outputs, and checks all 22 metric

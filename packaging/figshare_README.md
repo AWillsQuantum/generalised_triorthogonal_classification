@@ -60,9 +60,9 @@ leaves the large mathematical streams compressed.
 
 ## Scope and results
 
-Protocols have `n <= 54`, exact `d_Z >= 3`, full row rank and pairwise distinct
+Protocols have `n <= 54`, `d_Z >= 3`, full row rank and pairwise distinct
 complete columns. One zero column is permitted in the enumerated scope.
-The frontier is partitioned by nonzero intrinsic output and **exact distance**;
+The frontier is partitioned by nonzero intrinsic output and **distance**;
 within each partition it minimises length `n` and total matrix rows `N`.
 Every logical row counts towards `N`. Compressed footprint is not considered.
 Output equivalence is **CNOT+S**, not full Clifford equivalence. Logical
@@ -70,7 +70,7 @@ dimension is unrestricted, and the reductions include non-completable matrices.
 
 There are **74 points for 62 output classes**: 67 at distance three, five at
 distance four and two at distance five. Each JSON witness includes its full
-matrix, exact distance, leading error coefficient and output information;
+matrix, distance, leading error coefficient and output information;
 the `outputs` array provides the representative gates and their basis
 certificates. The largest undominated protocol has 53 inputs.
 
