@@ -1,0 +1,14 @@
+{
+  "schema": "d2-projective-distributed-independent-review-manifest-v1",
+  "status": "PASS",
+  "files": {
+    "audit.cpp": "3d76138df5dcb4499383008a44b6347312b84df6697f612418158473431abb2e",
+    "physical_pinned.cpp": "0cc976678e6817552593755ec504b9d7a26b58698475f34cc9d8c13012dba6bb",
+    "build.py": "8838690d6af3f8a7b4a5fbce7b91f88838670d3386990a1ed1162aba3b8bbe37",
+    "test.py": "7b89fdd211daed8b6fcf47ece923b078cace2c39ca648a32fad6ea6c3663d31c",
+    "PROOF.md": "36d3369cba41e00964482a32c09dd47d9c62ce9702f3dbdee4002c2b2fd0e6cd",
+    "validation-final/audit.json": "a0350c86a765fe8b9a5fead42d34b033b586c146b4c335175168d78e60a27889",
+    "build-final/audit.build.json": "d8fe812d38574d73c0629135a31d9444a420cd25b650a796b7d1fd8bc2a99241"
+  },
+  "scope": "Independent exact sorted-union and optional full physical replay; original domain/source coverage is external."
+}

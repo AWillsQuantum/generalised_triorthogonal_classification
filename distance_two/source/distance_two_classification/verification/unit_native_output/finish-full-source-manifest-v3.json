@@ -1,0 +1,24 @@
+{
+  "schema": "d2-unit11-final-controller-source-v1",
+  "sources": {
+    "verification/unit_native_output/finish_full_sector.py": "d0b79afbd5f8bd3094c46e90def200a971fcb57c3a8d8bc79b2b0bf1e45937a4",
+    "verification/unit_native_output/collect_multiplatform.py": "2c167977ade22a58b482a64ca189b931191c1f0ec321a60a470474a401df0cf6",
+    "verification/unit_native_output/collect_audit.py": "8e5d619773a7e0b0d618581801528551781ef9ee59ca223f308fec576b002c0b",
+    "verification/unit_native_output/collect.cpp": "26054288d4723a38b399e55628ab19e140b572dd0ab973d8fca05df5dccb0edd",
+    "verification/unit_native_output/build_collect.py": "a6a80cb2009a031b8fb4fe446532cd5d93c60159640f209020d10e99087ba6be",
+    "verification/unit_native_output/collect-build/collect": "2e71ba8332c38d258de6abdadf11efc62d6ddef6057a38f8c6c799226945ea52",
+    "verification/unit_native_output/collect-build/collect.build.json": "bfb154c0dbe91f2f6349e1725dfa2adb0ee558ac5d0a5f3a013ddae1bfc818b3",
+    "verification/unit_native_output/export_multiplatform_frontier_v2.py": "77eb22f61bef15c3577bbcaf90f21e1800f0e5c4df4d8e9440ebd4c13fa7461b",
+    "verification/unit_native_output/run.py": "2f3460c5876b4146b26acc5da3176f627185fab111939f6ec0418a646ebd65c4",
+    "verification/unit_native_output/resource_exec.py": "7a5bd8bf8719ca21f1594b3d098614623bbdbf21781d9dd90bcdbe8600705616",
+    "verification/unit_native_output/process_control.py": "742ae8204d7d41ee656dff57cbccae25f9282a15ccf5d271ae14bb5ddabc8cc5",
+    "verification/unit_native_output/worker.cpp": "6bc1d93e7c5aae1e158c16caddd85370131161564f0bc1889126c71808cb0e34",
+    "verification/unit_native_output/normalize_pinned.cpp": "79cc6b73aeb3b8e8194804b53b9453667a879b4528eb457f2ccca4b02b1910dc",
+    "verification/unit_native_output/build.py": "0c20017c5bfe1d343ec5d856b68f77f085ef9dfbe9b3b3de61216474f5d0c772",
+    "verification/unit_native_output/audit.cpp": "087f5e00557e788963dbafb8995cc2e0f8390d95c2514ab90659d75ea2194377",
+    "verification/unit_native_output/build_audit.py": "bebfcbd138c27bd11d17ee18733f38047c5c2a4aaa240195fc9fe79ac2ba9949",
+    "verification/unit_native_output/parallel-sector-source-manifest-v2.json": "3696bd067706737576da2da35b88bf6f8392011388077c86fc1eacf6bb7573e1"
+  },
+  "scope": "Orchestration only. Uses independently reviewed frozen collection/export/gate; final routing15Engaging lanes plusMac15. Complete proof remains mandatory.",
+  "preceding_draft_manifest_sha256": "7419fe3be03910951099a39b495583b8670eeda2cc63f99ef5bf6649e547500b"
+}

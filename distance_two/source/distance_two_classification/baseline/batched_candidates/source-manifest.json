@@ -1,0 +1,22 @@
+{
+  "schema": "d2-batched-candidates-source-v1",
+  "sources": {
+    "run.py": "0cf024f8bba1e948d0e3e3f1543a3521f6a36dcf4d0baa89195076db5cf0cdb9",
+    "chunk.py": "5fa215b51b1c7e7aa6786e18b1b5341f08bb2836009eec66b9e6a1e5aefd23ac",
+    "common.py": "dc845db33edbfa2fd5d39d2e8918153927095835b7c577799c791ee496b6a8c7",
+    "cluster.sbatch": "ab75cb4dcfa7590c4052a22ce0a06fc5ac6e61a110c60683da9fb9494e28b9c7",
+    "README.md": "2ed8ce9dd2a6665936a1b100de43debea88030f2db020b7280deb634c8b5be53",
+    "regression16.json": "4662203fbf3165ef8831617cba41c14b2d8a4dd57d6e5ecefb1fe6e5a051f276",
+    "resource-regression.json": "702e5bdb54082c2afa3a7b4b2e5538146b7f375b877b1911649172a0a0d8cac3",
+    "real-sample-regression.json": "3863ed9e27f0ee86870537b8e20b3f2f41d0c956af901648b67df011e7ba3d7b",
+    "real-level-parser-benchmark.json": "f793afb7b5bd116c5522e4b3d6d2632ded30d9abb9604897effe8d4fc3bec9dd"
+  },
+  "frozen_scientific_sources": {
+    "candidate.py": "10219d81df5215f28371526d8fd3863176245d3180de68fb6f8ab8b95e037d23",
+    "pipeline.py": "fada8b627a35543bb45b14f045ac4c0b272dd35350976bb05be18e3a6bfc3c25",
+    "raw_stage.py": "d13eb12c1165793484084f175db6195d023701bfcc5ea98e0a96233448a3bbf9",
+    "process_control.py": "742ae8204d7d41ee656dff57cbccae25f9282a15ccf5d271ae14bb5ddabc8cc5"
+  },
+  "independent_audit_sha256": "c0c034789e04f079a9233604f41dfd91762f4dd531e13c13aa44f794f1e2b137",
+  "production_jobs_submitted": false
+}

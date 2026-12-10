@@ -1,0 +1,18 @@
+{
+  "actual_partial_rejection_sha256": "832bbf7105a5881e6e47a52ae0e285bbfce98fb6d66b6358443bb07b11b6a150",
+  "controls_sha256": "49e3958e4e65da820c91531e873958434363630ff97b2699f4aceb016360fae7",
+  "files": {
+    "verification/alternating_catalog10/audit_partition.py": "c24d9ec6ff3abda828931af8c992e947cdae7892747c63c23088d3149610e3d4",
+    "verification/alternating_catalog10/check_arrays.py": "00332c2c36e76707f1976662627bcec9a6d90baa65faf96efc8ceebb7eb41f78",
+    "verification/alternating_catalog10/collect_partition.py": "12f3bbd8974e5e666ace80c83ba92cf9447a4c529430d8f9593d829af1ee839f",
+    "verification/alternating_catalog10/partition_compact.py": "8b6cc673c42c51742a07bc00bf02735231784140154602448e6499bc0e7c4e88",
+    "verification/frontier30/TEN_SCAN_CHAIN.md": "608128d64a0d8d6f451c607cd80c2ab27042316b4add57de9b3ef3a484ad9799",
+    "verification/frontier30/seal_ten.py": "cd6575f3d54ce3ee22fae7399855329bd7210accbdebcf8f5252c91979eec605",
+    "verification/frontier30/seal_ten_chain.py": "f3b951a207b0e3ec17ead721e6845d709653a29120428c0db636f46533a7c1cc",
+    "verification/frontier30/ten_scan_chain.py": "09a14a782d6a8108493a0e491b77eee3db30f46dfeefc6571263a2dee9ae1118",
+    "verification/frontier30/test_ten_scan_chain.py": "63dcee3c6c501958f76c202565889201c427586d61d6f8bb63b7ef2cbf61dc96"
+  },
+  "schema": "d2-ten-nested-scan-gate-source-release-v1",
+  "scope": "New separately typed nested physical scan closure; old official q10 certificate schema and frozen scientific scans/witness/minima checks retained. No complete sector certificate has been fabricated for controls.",
+  "status": "PASS"
+}

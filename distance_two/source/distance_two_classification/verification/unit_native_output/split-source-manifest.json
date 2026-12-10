@@ -1,0 +1,10 @@
+{
+  "schema": "d2-unit-native-split-release-v1",
+  "files": {
+    "split_interval.py": "9131f2c97c5b81a68c21b876f639d9c3d9c37fd33f2db0774d8647c8fc96d2de",
+    "test_split_interval.py": "d6e29ea80d3a75f66c252938dab5c96aa0b0d1fbb23dd0cfda8776d1ea7f5450",
+    "split-controls-v1/audit.json": "797a9a176303f961d67aa4af3bf0c2d963c70e06603edf713ba24d63b1f66f96"
+  },
+  "status": "PASS",
+  "scope": "Exact recovery of a single original native interval; unchanged worker/checker, original identity and explicit split provenance. No complete shard or output classification claim."
+}

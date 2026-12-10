@@ -1,0 +1,248 @@
+{
+  "authoritative_certificate_sha256": "9f54e7d002c41d4ded24c7a30d43c9e342c948650ddc876c1fe048fcab46d3f3",
+  "authoritative_publication_sha256": "94468b2f47e792d2f0ebf3daf6ebf64f24ff16ba73a033831531d8025efdf399",
+  "classification": {
+    "exact_distance": 2,
+    "max_input_length": 30,
+    "objectives": [
+      "n",
+      "N",
+      "w"
+    ],
+    "output_classes": 59345523,
+    "output_equivalence": "CNOT and S",
+    "pareto_triples": 59345665
+  },
+  "download_prefix": "https://github.com/AWillsQuantum/generalised_triorthogonal_classification/releases/download/distance-2-v1/",
+  "files": [
+    {
+      "bytes": 1596049875,
+      "format": "csv+gzip",
+      "path": "distance-2-frontier-through30.csv.gz",
+      "required_for": [
+        "table"
+      ],
+      "role": "frontier_table",
+      "sha256": "f40841972b1ca04413358fd7686f8debd68f2efcc627278be02c7ce98efbce68"
+    },
+    {
+      "bytes": 12755,
+      "format": "json+gzip",
+      "path": "distance-2-canonical72.members.json.gz",
+      "required_for": [
+        "witnesses",
+        "proof"
+      ],
+      "role": "member_inventory",
+      "sha256": "f37fd44c39c9c3c091eb9119ed451b3643dbf2f68fa2c60990469aa5baeded61"
+    },
+    {
+      "bytes": 1700000000,
+      "format": "concatenate-parts-then-tar",
+      "path": "distance-2-canonical72.tar.part-000",
+      "required_for": [
+        "witnesses",
+        "proof"
+      ],
+      "role": "evidence_package_part",
+      "sha256": "a2d44117bb9d0ec5b17212bb0507aded28883bdc549e1b7575de312ff5633812"
+    },
+    {
+      "bytes": 1135466240,
+      "format": "concatenate-parts-then-tar",
+      "path": "distance-2-canonical72.tar.part-001",
+      "required_for": [
+        "witnesses",
+        "proof"
+      ],
+      "role": "evidence_package_part",
+      "sha256": "99a464988f9299316177e644bebbad1ec6945d2c38378c785d6a4b9859d77e87"
+    },
+    {
+      "bytes": 485462,
+      "format": "json+gzip",
+      "path": "distance-2-q11-grouped.members.json.gz",
+      "required_for": [
+        "witnesses",
+        "proof"
+      ],
+      "role": "member_inventory",
+      "sha256": "7d1135777d9275b9078179d894ea9cc8bd452c8db66f26a1e08543e3a3acc3e6"
+    },
+    {
+      "bytes": 1323417237,
+      "format": "concatenate-parts-then-zstd-tar",
+      "path": "distance-2-q11-grouped.tar.zst.part-000",
+      "required_for": [
+        "witnesses",
+        "proof"
+      ],
+      "role": "evidence_package_part",
+      "sha256": "27cd8cce58bd310ff9d5a7b5f9891cfbcd0f6d595cea5c240425734380fa3e7d"
+    },
+    {
+      "bytes": 8310,
+      "format": "json+gzip",
+      "path": "distance-2-physical-inputs.members.json.gz",
+      "required_for": [
+        "witnesses",
+        "proof"
+      ],
+      "role": "member_inventory",
+      "sha256": "8e9a5bf602be11acea389360190bb59648ddfcabf094592370ee0923c4ba66a5"
+    },
+    {
+      "bytes": 506899785,
+      "format": "concatenate-parts-then-zstd-tar",
+      "path": "distance-2-physical-inputs.tar.zst.part-000",
+      "required_for": [
+        "witnesses",
+        "proof"
+      ],
+      "role": "evidence_package_part",
+      "sha256": "c535c9372955bffab3005f6f5affd20b32ede5b8d33ce39a771d11ffa0d66fdd"
+    },
+    {
+      "bytes": 3384595,
+      "format": "json+gzip",
+      "path": "distance-2-proof-and-sector-inputs.members.json.gz",
+      "required_for": [
+        "witnesses",
+        "proof"
+      ],
+      "role": "member_inventory",
+      "sha256": "61f5ab39ef1ac769d66110accd515a57eca577520d43665feca61fb3e03fa3b4"
+    },
+    {
+      "bytes": 1385847791,
+      "format": "concatenate-parts-then-zstd-tar",
+      "path": "distance-2-proof-and-sector-inputs.tar.zst.part-000",
+      "required_for": [
+        "witnesses",
+        "proof"
+      ],
+      "role": "evidence_package_part",
+      "sha256": "579528e77dd0e511f7f34915b3a870ba7d8603385c0c6bc83437c31ccf718357"
+    }
+  ],
+  "maximum_part_bytes": 1700000000,
+  "packages": [
+    {
+      "embedded_inventory": "D2-ASSET-MEMBERS.json",
+      "encoding": "concatenate-parts-then-tar",
+      "inventory": {
+        "bytes": 12755,
+        "path": "distance-2-canonical72.members.json.gz",
+        "sha256": "f37fd44c39c9c3c091eb9119ed451b3643dbf2f68fa2c60990469aa5baeded61"
+      },
+      "member_count": 204,
+      "name": "distance-2-canonical72",
+      "parts": [
+        {
+          "bytes": 1700000000,
+          "path": "distance-2-canonical72.tar.part-000",
+          "sha256": "a2d44117bb9d0ec5b17212bb0507aded28883bdc549e1b7575de312ff5633812"
+        },
+        {
+          "bytes": 1135466240,
+          "path": "distance-2-canonical72.tar.part-001",
+          "sha256": "99a464988f9299316177e644bebbad1ec6945d2c38378c785d6a4b9859d77e87"
+        }
+      ],
+      "required_for": [
+        "witnesses",
+        "proof"
+      ],
+      "unpacked_bytes": 2835188604
+    },
+    {
+      "embedded_inventory": "D2-ASSET-MEMBERS.json",
+      "encoding": "concatenate-parts-then-zstd-tar",
+      "inventory": {
+        "bytes": 485462,
+        "path": "distance-2-q11-grouped.members.json.gz",
+        "sha256": "7d1135777d9275b9078179d894ea9cc8bd452c8db66f26a1e08543e3a3acc3e6"
+      },
+      "member_count": 14061,
+      "name": "distance-2-q11-grouped",
+      "parts": [
+        {
+          "bytes": 1323417237,
+          "path": "distance-2-q11-grouped.tar.zst.part-000",
+          "sha256": "27cd8cce58bd310ff9d5a7b5f9891cfbcd0f6d595cea5c240425734380fa3e7d"
+        }
+      ],
+      "required_for": [
+        "witnesses",
+        "proof"
+      ],
+      "unpacked_bytes": 2148022121
+    },
+    {
+      "embedded_inventory": "D2-ASSET-MEMBERS.json",
+      "encoding": "concatenate-parts-then-zstd-tar",
+      "inventory": {
+        "bytes": 8310,
+        "path": "distance-2-physical-inputs.members.json.gz",
+        "sha256": "8e9a5bf602be11acea389360190bb59648ddfcabf094592370ee0923c4ba66a5"
+      },
+      "member_count": 138,
+      "name": "distance-2-physical-inputs",
+      "parts": [
+        {
+          "bytes": 506899785,
+          "path": "distance-2-physical-inputs.tar.zst.part-000",
+          "sha256": "c535c9372955bffab3005f6f5affd20b32ede5b8d33ce39a771d11ffa0d66fdd"
+        }
+      ],
+      "required_for": [
+        "witnesses",
+        "proof"
+      ],
+      "unpacked_bytes": 3199859983
+    },
+    {
+      "embedded_inventory": "D2-ASSET-MEMBERS.json",
+      "encoding": "concatenate-parts-then-zstd-tar",
+      "inventory": {
+        "bytes": 3384595,
+        "path": "distance-2-proof-and-sector-inputs.members.json.gz",
+        "sha256": "61f5ab39ef1ac769d66110accd515a57eca577520d43665feca61fb3e03fa3b4"
+      },
+      "member_count": 60930,
+      "name": "distance-2-proof-and-sector-inputs",
+      "parts": [
+        {
+          "bytes": 1385847791,
+          "path": "distance-2-proof-and-sector-inputs.tar.zst.part-000",
+          "sha256": "579528e77dd0e511f7f34915b3a870ba7d8603385c0c6bc83437c31ccf718357"
+        }
+      ],
+      "required_for": [
+        "witnesses",
+        "proof"
+      ],
+      "unpacked_bytes": 4043907772
+    }
+  ],
+  "release_tag": "distance-2-v1",
+  "schema": "d2-public-data-release-v1",
+  "scope": {
+    "metadata_projection": "Some JSON receipts contained machine-specific absolute paths. Their delivered versions have explicit path-only substitutions. Every member inventory distinguishes original SHA256 from public SHA256 and records each substitution by the digest of the private path, without publishing that private path. No projected receipt is represented as byte-identical to its original.",
+    "proof": "Includes retained finite-census proof receipts, compact physical parent censuses, output maps, range authorities and seed/catalogue evidence. Byte verification and deterministic table/witness assembly are distinct from re-executing the mathematical census and every historical audit.",
+    "recomputation_required": [
+      "Original multiplied native occurrence streams and derived partition/union spools are not distributed; regenerate from supplied parent censuses and pinned source/range definitions.",
+      "Per-candidate normalization caches and derived presentation SQLite databases are omitted; re-run the supplied source on exact physical inputs when an audit requires them.",
+      "The q11 raw44 and rank sidecars are derived from the supplied exact canonical72 transport, rather than duplicated.",
+      "The final q11 sector JSONL and final combined JSONL are reconstructed from the grouped corpus and other sector inputs; the CSV is provided directly."
+    ],
+    "table": "The directly downloadable CSV is the exact original certified 59,345,665-row table.",
+    "witnesses": "Compact exact canonical physical matrices, q10 binary witnesses, grouped q11 keys/ordinals, prior identities and explicit sector witness streams permit reconstruction of individual witnesses and the four-sector JSONL export."
+  },
+  "shared_sources": {
+    "release_tag": "paper-v1",
+    "repository": "https://github.com/AWillsQuantum/generalised_triorthogonal_classification",
+    "selection": "Use the exact shared-source and Figshare input pins in the tracked distance_two source/assembly manifest."
+  },
+  "total_asset_bytes": 7651572050
+}

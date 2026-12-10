@@ -1,0 +1,12 @@
+{
+  "producer_manifest_sha256": "6dd9531222dd5d1c2428bbe5bc3d3488a2d462495c49825badc8ca65d822b388",
+  "schema": "d2-projective-disk-source-v1",
+  "sources": {
+    "distance_two_classification/baseline/projective_disk/build.py": "3069525490b6befa0fb6bd010d83e646e896e4be7ed4e96f3a038f47d9cfb845",
+    "distance_two_classification/baseline/projective_disk/cluster.sbatch": "9104d6c1615b5fd2626879ae2c01226b17bfd669f967119c81004396fff10459",
+    "distance_two_classification/baseline/projective_disk/continue.py": "12008ccc692995774e78f980df4982df117042217ae224086adcd8a3e50557d1",
+    "distance_two_classification/baseline/projective_disk/physical.cpp": "b4a3a9cefaf78af647cf835d70d1b5f47a8988fb2582c3a1acf212f773ef0ce2",
+    "distance_two_classification/baseline/projective_disk/regression.py": "2521fee5654673d4b0e6367face7ba5749df7b15fb8a5cedb19c175e3747381d",
+    "distance_two_classification/baseline/projective_disk/validation/final-v1/audit.json": "3dcbe54dccb708238f8f23bdceec9becd98fa8d1bd3caecd608d8076b2f9ff7e"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "controls": {
+    "distributed-plan-kernel-review.json": "cf71fd873169855313d8a9416dbf6ee9e8e7ac9e6733d9a5de1c60e918a37019",
+    "distributed-validation-final/audit.json": "ecdbf95b13f1905474451d70bf5ec46c1b2d155421e2df33c78c4ab2b39c3d47",
+    "faults-final/audit.json": "46aaf1137336d2e2d94c41a598192864a5efcb1097e8b8fbd1dc7102ecd918cc",
+    "refine-plan-control/audit.json": "61ffe2ff36d1846c3dc6d7cc4e482115d9f41e0f8ef441ff37a53723ba99e14d",
+    "runtime-final/audit.json": "1209da10c885a245483e07fb51262c95f2238d4e298b854b60753c12291b89a1",
+    "validation-final/audit.json": "72b870313eff9cba43e54ce5a52a648cb6a986be1fe0452dac68606e9b06d378"
+  },
+  "parent_manifest_sha256": "0d86defaaa681d066c34331cf6dcd2760183f12ebc25c1b093cbabfdddd2a43f",
+  "schema": "d2-unit11-distributed-normalization-source-v2",
+  "scope": "Length30 physical unit-check dimension11 only; complete/cohort authority preserved. Final262144 records split at1024 to bound high-symmetry retries; native keys and physical replay unchanged.",
+  "sources": {
+    "PROOF.md": "a54ebf117ee5e8a3fa9b6b7a6ef5daa85174bbe5726c8cf94c4d1e7cabd13b94",
+    "README.md": "efac6967d38d58e1120ff1e1713e2575358b8078fe34d302d8814cd3e610b223",
+    "audit.cpp": "087f5e00557e788963dbafb8995cc2e0f8390d95c2514ab90659d75ea2194377",
+    "build.py": "0c20017c5bfe1d343ec5d856b68f77f085ef9dfbe9b3b3de61216474f5d0c772",
+    "build_audit.py": "bebfcbd138c27bd11d17ee18733f38047c5c2a4aaa240195fc9fe79ac2ba9949",
+    "cluster_run.py": "89ced4323ae2207418e100118ad9adc81967ccf5cf3bba1232310a15e10c1ee7",
+    "codec.py": "392509bf6ee52c17c0f174c53c0d99118d95a3ac0523d63378d31a8f9851cb61",
+    "distributed_plan.py": "ef33886ae4eeb977d066a3750fb69761d9ff438b7b041ab690e8480960ed9242",
+    "faults.py": "2c7e0ebac516deeae21a3dffec45226e0205422f40968d2aeebbdc96b4d5e778",
+    "gl_controls.py": "826a0341bde7fa4696ba979472cce094ee8f21562bdd5c784608bd8afae9f996",
+    "normalize_pinned.cpp": "79cc6b73aeb3b8e8194804b53b9453667a879b4528eb457f2ccca4b02b1910dc",
+    "plan.py": "68df9b9fac1e72b76d7bfde6d3c09bf24f8ed53299795d00fdeec6cb26306ce0",
+    "process_control.py": "742ae8204d7d41ee656dff57cbccae25f9282a15ccf5d271ae14bb5ddabc8cc5",
+    "production.sbatch": "b6adc20963d21d2ea848d891bf51adcceaa7102da01123692c96d9cc24ac0c45",
+    "refine_plan.py": "7a82b68436986c498a2c37959630641e3d722abb1896dc434ae6abfb83b7cd56",
+    "resource_exec.py": "7a5bd8bf8719ca21f1594b3d098614623bbdbf21781d9dd90bcdbe8600705616",
+    "run.py": "2f3460c5876b4146b26acc5da3176f627185fab111939f6ec0418a646ebd65c4",
+    "runtime.py": "db25f5f708a8b8a3b2b6d428aa6d7572653e01a0773124f324bacaeff8946f59",
+    "test.py": "0b3bd941d6e327d74db0969c61d201ff46c8d903b41e0913dd40d2202da17be4",
+    "worker.cpp": "6bc1d93e7c5aae1e158c16caddd85370131161564f0bc1889126c71808cb0e34"
+  }
+}

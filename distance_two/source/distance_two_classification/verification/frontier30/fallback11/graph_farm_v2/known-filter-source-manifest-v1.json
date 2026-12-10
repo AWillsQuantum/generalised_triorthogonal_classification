@@ -1,0 +1,17 @@
+{
+  "schema": "d2-q11-known-basis-worklist-filter-release-v1",
+  "status": "PASS",
+  "files": {
+    "filter_known.py": "0f5897cf21cdbeefaec1384cadb65007d39f5c42f88cfceb56a2060f30d54c2f",
+    "test_filter_known.py": "8d938504ab37b940d5934687af45b106c4c3eef1dbe5c68b396bfad34d0a6908",
+    "known-filter-controls-v1/audit.json": "71ae8ddba1de93574c8fe8e73e21375c6a9c913cecc08e8e17fbac7316345845",
+    "official-wave5-queries.json": "9ad6e6293882991b61df80338ec8941684397be06fc5ee46688794d23a4c5086",
+    "official-wave5-residual-queries.json": "86b3e2f2291ac9a6a48021506996c5e865e4843540bd6bc680db125040a63c3a",
+    "fast-wave5-physical-audit.json": "b59a2bdd4d2e750873ecbfb3b482bbf69b2c765a9e3bfd571e726d7c7994b135"
+  },
+  "actual_original_queries": 441,
+  "exact_known_maps": 360,
+  "residual_graph_queries": 81,
+  "independent_source_review": "d2_math: exact packet authorization, pinned known-output registry, invertible coefficient replay, exact partition and retained physical rows passed.",
+  "scope": "Only positive graph worklist changed; complete physical and output gates unchanged."
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "d2-through30-four-sector-certification-v1",
+  "status": "PASS",
+  "complete_within_scope": true,
+  "maximum_input_length": 30,
+  "exact_distance": 2,
+  "output_equivalence": "Nonzero intrinsic output tensor up to CNOT and S",
+  "pareto_objectives": [
+    "n",
+    "N",
+    "w"
+  ],
+  "output_classes": 59345523,
+  "pareto_triples": 59345665,
+  "exact_prior_rows_retained": 156633,
+  "plan": {
+    "path": "verification/frontier30/final-union-run/plan.json",
+    "sha256": "32eddaa96ab15612bd086ff4d03169be3d9ec5ccaedeb9d579261f3e26c5a01a"
+  },
+  "source_sector_certificates": {
+    "nonalternating": {
+      "path": "results/nonalternating-through30/certification.json",
+      "sha256": "29a14da0bbbe061a8e69fb4ace18dd8d3de0e571abc8249ebad74c8fa50fc783"
+    },
+    "alternating_closed": {
+      "path": "results/alternating30-closed-sectors/certification.json",
+      "sha256": "f17c79f07ee5d56ead05c0efbf1c95fffa74a011c485f1392dad02cfd8d56c20"
+    },
+    "alternating10": {
+      "path": "results/alternating10-through30/certification.json",
+      "sha256": "e377634144367dfcc8db2f005772eca548b43e8b87d42fee4e1b6dd2de26c2ec"
+    },
+    "alternating11": {
+      "path": "results/unit30-q11-v1/certification.json",
+      "sha256": "c1627d079dab3f34a08b301d4b157b88d0dbd41b59c2eb1af5263723c65ef3f6"
+    }
+  },
+  "publication_sha256": "94468b2f47e792d2f0ebf3daf6ebf64f24ff16ba73a033831531d8025efdf399",
+  "files": {
+    "frontier.jsonl.gz": "f32c6d150d0869e37bb8e1cec2e5f8b6b63f7f0b6b1cfcaa6a146c508d2f1251",
+    "frontier.csv": "afb07a4cff36c0c780b25155ed9ef9e5cf243172e49bc33932de70bfd8b10f89",
+    "frontier.csv.gz": "f40841972b1ca04413358fd7686f8debd68f2efcc627278be02c7ce98efbce68",
+    "index.sqlite": "e51902252be3b82ee7fce8ae5425b4d93a75b95f931047ada23919c236468a6e"
+  },
+  "independent_audit": {
+    "path": "verification/frontier30/final-union-run/attempt-000-independent-1796856564874524000.json",
+    "sha256": "300be6a69e8caa6fdd99b39da50310d63e7f91204e821395a7ee9a2bda934708"
+  },
+  "domain_preflight": {
+    "path": "verification/frontier30/domain-preflight.json",
+    "sha256": "99a0d166133aefd0ad41175b945a21917a3dad3b97bb5c4df882900622d379a0"
+  },
+  "finite_id_scope": "All source finite-sector aliases/scopes are retained; no finite output ID is promoted to a universal normal form.",
+  "witness_contract": "Full source rows are preserved. Compact witnesses resolve through their pinned sector certificates, physical-corpus ordinals/basis records or certified earlier frontier; no witness above length30 is admitted."
+}

@@ -1,7 +1,8 @@
 cff-version: "1.2.0"
-message: "Please cite this repository when using the software. AI assistance is acknowledged in README.md."
+message: "Please cite this software and the classification paper when using a protocol. AI assistance is acknowledged in README.md."
 type: software
-title: "Generalised triorthogonal protocols through length 54"
+title: "Generalised triorthogonal protocols of exact distance 2 through length 30"
+version: "distance-2-v1"
 authors:
   - given-names: "Adam"
     family-names: "Wills"
@@ -9,16 +10,16 @@ authors:
     family-names: "Jain"
   - given-names: "Shraddha"
     family-names: "Singh"
-repository-code: "https://github.com/AWillsQuantum/generalised_triorthogonal_classification"
-references:
-  - type: data
-    title: "Generalised triorthogonal protocols through length 54: classification data and evidence"
-    doi: "10.6084/m9.figshare.33717319"
-    url: "https://doi.org/10.6084/m9.figshare.33717319"
-    authors:
-      - given-names: "Adam"
-        family-names: "Wills"
-      - given-names: "Shubham P."
-        family-names: "Jain"
-      - given-names: "Shraddha"
-        family-names: "Singh"
+repository-code: "https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/distance-2"
+url: "https://github.com/AWillsQuantum/generalised_triorthogonal_classification/releases/tag/distance-2-v1"
+preferred-citation:
+  type: article
+  title: "Classification of Generalised Triorthogonal Codes through Length 54"
+  authors:
+    - given-names: "Adam"
+      family-names: "Wills"
+    - given-names: "Shubham P."
+      family-names: "Jain"
+    - given-names: "Shraddha"
+      family-names: "Singh"
+  url: "https://arxiv.org/abs/2609.30860"

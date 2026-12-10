@@ -1,0 +1,12 @@
+{
+  "schema": "d2-final-union-watcher-source-v1",
+  "sources": {
+    "verification/frontier30/finish_union.py": "d402ad67608de71a246c9d65a83acf19cf333702b2f3fafab8f3379cf3cb3eba",
+    "verification/frontier30/union.py": "a0536359b051cb5b8d5851811073a601afeae1b65517c506ae9f723b8ac90f21",
+    "verification/frontier30/union_contract.py": "0d1587b2303ea4c8dd6b69e71fd03ed667a57799ed373a238119b43f9e93f682",
+    "verification/frontier30/union_audit_v2.py": "1cdb013802c34be19c7f54da583e0b0482ac6a9ef68ff8c513a4322afd5b631c",
+    "baseline/indexed_domain/json_stream.py": "ae81c70f4513eca6d1855b082a0a8eee8e85b9594058a78705b0c6a0cec0c8a0",
+    "baseline/staged_production/process_control.py": "742ae8204d7d41ee656dff57cbccae25f9282a15ccf5d271ae14bb5ddabc8cc5"
+  },
+  "scope": "Phase-checkpointed orchestration only; original scientific producer and independent auditor unchanged. Incomplete writes are preserved and restarted, never resumed as if complete."
+}

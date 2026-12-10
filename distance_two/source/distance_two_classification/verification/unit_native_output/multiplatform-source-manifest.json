@@ -1,0 +1,18 @@
+{
+  "schema": "d2-unit11-multiplatform-output-source-manifest-v1",
+  "scope": "Join disjoint platform normalization ranges for one exact physical corpus; output scope remains inherited and fallback/complete-sector admission separate.",
+  "sources": {
+    "collect_multiplatform.py": "2c167977ade22a58b482a64ca189b931191c1f0ec321a60a470474a401df0cf6",
+    "collect.cpp": "26054288d4723a38b399e55628ab19e140b572dd0ab973d8fca05df5dccb0edd",
+    "collect_audit.py": "8e5d619773a7e0b0d618581801528551781ef9ee59ca223f308fec576b002c0b",
+    "build_collect.py": "a6a80cb2009a031b8fb4fe446532cd5d93c60159640f209020d10e99087ba6be",
+    "test_collect_multiplatform.py": "622fe75e3295b8291864dd77ae294218f687c955624e14df3ec6b3e96ae69c3f",
+    "collect-multiplatform-controls/audit.json": "aa118da29bdd0cc920c0651c158ee15eeedc10535a34b5a755789e3e135de069",
+    "collect-multiplatform-data-review.json": "a5cb73cacd40b7f30019fda4cb61c509e9f5b737657097114dae758a4e6813d4",
+    "export_multiplatform_frontier.py": "44f38045e7368f7744f32ace49ffddce2109f87333a1d064c047e98aa4037553",
+    "extract_multiplatform_witness.py": "98984296b2c661088c7b5f6424ee545ce98fd917b78922e7c3ebaac036abf36b",
+    "multiplatform-export-controls/audit.json": "2a93a0268fa1cd92c09c62e225694b3eb38f28fdb0672233726254bbcf97d7a7",
+    "codec.py": "392509bf6ee52c17c0f174c53c0d99118d95a3ac0523d63378d31a8f9851cb61"
+  },
+  "normalizer_source_manifest_sha256": "0d86defaaa681d066c34331cf6dcd2760183f12ebc25c1b093cbabfdddd2a43f"
+}

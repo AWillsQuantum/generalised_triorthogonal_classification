@@ -1,0 +1,109 @@
+{
+  "data_manifest_sha256": "3d26859de136234e593413f1660472295c942461d82ba08cbe0bcffbd4076b9e",
+  "deterministic_q11_export": {
+    "expected_sha256": "951d49daa6b4d33cefdbace67f41ab03bffa041c7038413af9cca76cc4188198",
+    "not_included_in_this_PASS": true,
+    "status": "RUNNING_SEPARATELY"
+  },
+  "fresh_native_shared_build": {
+    "original_receipt_identity_reused": false,
+    "source": "code/native/build.py",
+    "status": "PASS",
+    "test_suite_requested": true
+  },
+  "fresh_native_width_control": {
+    "attained_width": 11,
+    "intrinsic_k": 10,
+    "lower_bound": 11,
+    "n": 28,
+    "status": "PASS",
+    "threshold10_native_search": "UNKNOWN at configured state cap; not used as a negative proof"
+  },
+  "full_csv": {
+    "all_cost_fields_checked": true,
+    "bytes": 1596049875,
+    "elapsed_seconds": 114.07,
+    "rows": 59345665,
+    "sha256": "f40841972b1ca04413358fd7686f8debd68f2efcc627278be02c7ce98efbce68"
+  },
+  "full_local_sqlite": {
+    "classification_certificate_sha256": "9f54e7d002c41d4ded24c7a30d43c9e342c948650ddc876c1fe048fcab46d3f3",
+    "csv_sha256": "f40841972b1ca04413358fd7686f8debd68f2efcc627278be02c7ce98efbce68",
+    "database_bytes": 5627990016,
+    "elapsed_seconds": 210.897,
+    "output_classes": 59345523,
+    "rows": 59345665,
+    "schema": "d2-public-local-table-index-v1",
+    "scope": "Derived local cost lookup only; not a new proof or the original development database.",
+    "status": "complete"
+  },
+  "public_asset_assembly": {
+    "complete_classification_recomputed": false,
+    "operation": "authenticated-data-assembly",
+    "packages": [
+      {
+        "bytes": 2835188604,
+        "files": 204,
+        "installed": 204,
+        "inventory_sha256": "f37fd44c39c9c3c091eb9119ed451b3643dbf2f68fa2c60990469aa5baeded61",
+        "name": "distance-2-canonical72",
+        "original_metadata_hashes_preserved_in_inventory": true,
+        "reused": 0
+      },
+      {
+        "bytes": 2148022121,
+        "files": 14061,
+        "installed": 14060,
+        "inventory_sha256": "7d1135777d9275b9078179d894ea9cc8bd452c8db66f26a1e08543e3a3acc3e6",
+        "name": "distance-2-q11-grouped",
+        "original_metadata_hashes_preserved_in_inventory": true,
+        "reused": 1
+      },
+      {
+        "bytes": 3199859983,
+        "files": 138,
+        "installed": 138,
+        "inventory_sha256": "8e9a5bf602be11acea389360190bb59648ddfcabf094592370ee0923c4ba66a5",
+        "name": "distance-2-physical-inputs",
+        "original_metadata_hashes_preserved_in_inventory": true,
+        "reused": 0
+      },
+      {
+        "bytes": 4043907772,
+        "files": 60930,
+        "installed": 60928,
+        "inventory_sha256": "61f5ab39ef1ac769d66110accd515a57eca577520d43665feca61fb3e03fa3b4",
+        "name": "distance-2-proof-and-sector-inputs",
+        "original_metadata_hashes_preserved_in_inventory": true,
+        "reused": 2
+      }
+    ],
+    "status": "PASS"
+  },
+  "sample": {
+    "original_rows": 12,
+    "output_canonicalization_recomputed": false,
+    "physical_and_schedule_checks": "PASS"
+  },
+  "schema": "d2-public-release-validation-v1",
+  "scope": "Public source/data packaging, physical sample checks, portable table checks and local index reconstruction. This does not claim a fresh full mathematical enumeration.",
+  "source_manifest_sha256": "80a5e9c3695457111a9be8633f8e4cd0860434f3cde293ecad0265ed775f252d",
+  "source_privacy_screen": {
+    "credential_pattern_matches": 0,
+    "historical_literals_scope": "Original pinned code bytes; no private folder material or credentials.",
+    "historical_operational_path_files": 14,
+    "private_directory_members": 0
+  },
+  "status": "PASS",
+  "unit_tests": {
+    "includes": [
+      "altered physical constraints, coefficient, intrinsic dimension and schedules",
+      "asset traversal, symlink, repeated member, truncated archive and changed embedded inventory",
+      "changed existing unpacked file and exact resume",
+      "coherently replaced CSV versus retained original certificate",
+      "changed inherited foundation source before assembly",
+      "SQLite source counts, queries and immutable completed output"
+    ],
+    "passed": 11
+  }
+}

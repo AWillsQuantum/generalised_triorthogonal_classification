@@ -1,0 +1,16 @@
+{
+  "controls_sha256": "2949b1c8c8354412a486c41d78470c26511a4b02e326f68e1529acfdd5ca5412",
+  "files": {
+    "TAR_FETCH.md": "077cc2f3d8548631e3dcc0b76a783c0bb74ea1ebe36c5a8c70a38a0ccaffcb20",
+    "fetch_partition_tar.py": "feb72c99308fe7f77a8a81ff2106ea7300c3b07a31489b06ac039bd71fed3230",
+    "test_fetch_partition_tar.py": "32fc369812c2c2949d160a2fa91a5288d1545c2cf526bff9675a65ca70cc5874"
+  },
+  "peer_review": {
+    "result": "No blocker: selected original seals and source bytes preserved, strict regular paths/members, gzip trailer and reconstructed seal checks, external registration/plan pins and separate downstream collector authority.",
+    "reviewer": "d2_math",
+    "scope": "Read-only transport/provenance review"
+  },
+  "schema": "d2-q10-partition-tar-source-release-v1",
+  "scope": "Transport only; no scientific census or completeness claim.",
+  "status": "PASS"
+}

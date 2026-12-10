@@ -1,16 +1,18 @@
-# Generalised triorthogonal protocols through length 54
+# Generalised triorthogonal protocols of exact distance 2 through length 30
 
-Current resource notation is `N = k + r`: `N` matrix rows, `k` logical rows,
-and `r` stabiliser rows. See [NOTATION.md](NOTATION.md) for the exact mapping
-to preserved historical evidence and legacy interfaces. Current public
-witnesses use schema `triorthogonal-protocol-witnesses-v2`.
+## Choose a branch
 
-This is the **code and theory delivery** of the classification. The companion
-Figshare data delivery supplies the compressed space catalogues, finite censuses and
-certificates. Neither delivery needs the original development repository.
+| Branch | Classification | Relationship to the paper |
+| --- | --- | --- |
+| [`arxiv-v1`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v1) | Exact distance at least 3 through length 54, minimising input count and full footprint. | Companion to [arXiv v1](https://arxiv.org/abs/2609.30860v1). The branch adds navigation and a citation note. The `paper-v1` tag preserves the original release. |
+| [`arxiv-v2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v2) | Exact distance at least 3 through length 54, adding compressed footprint as a Pareto objective. | Code and data for the second revision. See the [arXiv record](https://arxiv.org/abs/2609.30860) for posted versions. |
+| [`distance-2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/distance-2) | Exact distance 2 through length 30, minimising input count, full footprint and compressed footprint. | Standalone companion classification released in this repository. |
 
-The companion [Figshare dataset](https://doi.org/10.6084/m9.figshare.33717319)
-has DOI `10.6084/m9.figshare.33717319`.
+**Using a protocol from this repository?** Please cite Adam Wills, Shubham P. Jain and Shraddha Singh, [*Classification of Generalised Triorthogonal Codes through Length 54*](https://arxiv.org/abs/2609.30860).
+
+This branch contains the standalone **exact-distance-two** classification. At fixed nonzero intrinsic output up to CNOT and S, it minimises input T count `n`, full footprint `N`, and compressed footprint `w`. The certified frontier has **59,345,665 Pareto triples for 59,345,523 output classes**. Every one of the 156,633 previously certified through-29 rows is retained with its original output ID and costs.
+
+`N = k + r`, where `k` counts every logical row and `r` counts check rows. `intrinsic_k` is the dimension after removing the output tensor radical; it need not equal `k`. Distance is exactly 2 throughout this branch. No result above length 30 is claimed here.
 
 ## Authorship and AI assistance
 
@@ -20,141 +22,59 @@ Developed by Adam Wills with substantial assistance from ChatGPT (OpenAI) in
 implementation, testing and computational analysis. Adam Wills directed the
 research and takes responsibility for the released results.
 
-Please use [CITATION.cff](CITATION.cff) to cite the software. The citation
-authors are Adam Wills, Shubham P. Jain and Shraddha Singh, in that order;
-ChatGPT is acknowledged here as an AI development assistant.
+Please use [CITATION.cff](CITATION.cff) for software citation and the protocol citation above when using a protocol. The inherited v1 implementation and theory remain available as shared foundations; the branch-specific interface is in `distance_two/`.
 
-## Licence
+## Try the small self-contained example
 
-The original data and documentation in both deliveries are licensed under
-[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
-See [LICENSE_DATA.md](LICENSE_DATA.md) for scope, including the data inside
-the Figshare archives and this repository's copy of the protocol catalogue.
-This does not assign a licence to the project's software or change any
-third-party terms.
-
-## Mathematical scope
-
-The protocol matrices have full row rank and pairwise distinct complete columns;
-one zero column is permitted in the enumerated domain. The classification covers
-`n <= 54` and exact distance `d_Z >= 3`, including non-completable matrices.
-Outputs are identified under **CNOT+S equivalence**, not full Clifford equivalence.
-Logical dimension is unrestricted; only nonzero intrinsic magic outputs are
-keys. At fixed output and **exact distance**, the frontier minimises `(n,N)`,
-where `N` is the total number of matrix rows, including every logical row.
-Compressed footprint is not an objective.
-
-There are **74 Pareto points for 62 output classes**: 67 at distance three,
-five at distance four and two at distance five. The largest undominated length
-is 53. These are frontier counts, not counts of all protocol matrices.
-
-The complete catalogue is `data/protocols/pareto_frontier.json`. It contains
-matrices, exact distances, leading error coefficients, representative gates and
-output-basis certificates. `factorised_representative_gate` displays independent
-output factors, for example `T^(tensor 6)` or `CS tensor CCZ`.
-`factorised_representative_latex` gives the typeset form. Indices within each
-tensor factor are local; `representative_gate` is the expanded, machine-readable
-gate in consecutive disjoint qubit blocks. Factorisation is exact; the fixed
-short representatives inside factors are not certified minimal. The Figshare
-file `pareto_frontier.json` is byte-identical.
-
-The space data comprise 301,029,259 affine-equivalence classes through length
-54, including decomposable spaces; 293,172,583 have length 54. The small
-`data/spaces/index.json` describes the complete dataset, **not** files all present
-in this checkout. Only a length-16 example is included here. Obtain the other
-shards from the Figshare data delivery.
-
-## Use GitHub alone
-
-Use Python 3.11 or later. The following checks use only the standard library:
+Python 3.11 or later is sufficient for these checks; no third-party Python packages or cluster access are needed.
 
 ```sh
-python -B code/verify_release_integrity.py --allow-extra
-python -B code/verify_protocols.py
-python -B code/verify_output_factorisation.py
-python -B -m unittest discover -s delivery_tests -v
+python -B distance_two/release.py package-check
+python -B distance_two/release.py sample
+python -B -m unittest discover -s distance_two/tests -v
 ```
 
-`--allow-extra` permits Git's `.git` directory and local build files; it still
-checks every distributed file. Do not recreate the manifest to hide a mismatch.
-The protocol check independently verifies all 74 witnesses and their output
-equivalence separation; it does not establish exhaustion of the search domain.
+The sample consists of twelve unchanged rows from the certified frontier. The independent elementary checker verifies matrix rank, projectivity, all mixed trilinear constraints, exact distance two, the leading error coefficient, intrinsic dimension and a literal compressed schedule. It does not rerun output canonicalization or infer completeness from these examples. [Sample and data format](distance_two/DATA_FORMAT.md)
 
-For the small space example, first install `requirements.txt` in a virtual
-environment (`python -m pip install -r requirements.txt`), then run:
+## Use the full table
+
+The [distance-2-v1 release](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/releases/tag/distance-2-v1) supplies the data assets described by [the pinned data manifest](distance_two/data-release.json). Download the files required for the `table` profile into a separate directory, without renaming them. The table is the original certified gzip CSV, with eight columns:
+
+```text
+output_id,intrinsic_k,d_Z,n,N,w,r,k
+```
 
 ```sh
-python -B code/read_spaces.py data/spaces/c16/m04/spaces_000000000.utspace.zst --limit 1 --matrix --polynomial --validate
+python -B distance_two/release.py download --data ../distance-2-data --profile table
+python -B distance_two/release.py verify --data ../distance-2-data --profile table
+python -B distance_two/release.py read --data ../distance-2-data --limit 20
+python -B distance_two/release.py read --data ../distance-2-data --output-id GQ10_0000000000000000000000000000000000005d2000e627fc
 ```
 
-## Full audit using both deliveries
+Readers stream the table with bounded memory. The compressed CSV is about 1.60 GB; full scans take longer than the sample checks. `verify --scan-table` additionally checks every row's dimensions/resource constraints and the exact row count. Hash verification checks the table against the authoritative certificate; it does not repeat the mathematical enumeration or establish output equivalence anew.
 
-Download **all files** in the matching Figshare record to an otherwise empty
-directory, here called `../figshare-download`. Keep both ZIP files intact. From
-the GitHub checkout, run:
+For repeated output-ID lookups, build a local SQLite database from the authenticated CSV:
 
 ```sh
-python -B code/delivery.py verify --data ../figshare-download
-python -B code/delivery.py assemble --data ../figshare-download --destination ../classification-audit
-cd ../classification-audit
-python -B code/verify_release_integrity.py
-python -B -m unittest discover -s tests -v
-python -B code/verify_classification.py --output ../classification_check.json
+python -B distance_two/release.py index --data ../distance-2-data --output ../distance-2-index.sqlite
+python -B distance_two/release.py query --index ../distance-2-index.sqlite --output-id GQ10_0000000000000000000000000000000000005d2000e627fc
 ```
 
-The destination must not exist and must be outside both deliveries. Assembly
-recovers the **exact original release**, including its original manifest and
-README. It extracts the ZIP envelopes but leaves `.zst` streams compressed;
-it does not expand millions of matrices. Allow about 5.6 GB of additional disk
-space for assembly. Regenerating the full classification can require much more
-temporary storage and computation.
+This database is a derived lookup cache with a documented local schema; it does not replace the original proof database. The builder checks all rows, duplicate Pareto triples and the final class/row totals before publishing the completed index. Downloads resume using `.partial` files, and only files passing their complete SHA256 checks receive the final filename.
 
-The original catalogue, retained as `provenance/pareto_frontier_before_factorisation.json`,
-has the older output labels because its exact bytes are bound into historical
-certificates. Assembly restores those bytes. The current catalogue above has
-the same 74 protocols and 62 output IDs, with factored labels and exact basis
-certificates. The delivery verifier also checks that this update changes no
-scientific fields. See `OUTPUT_FACTORISATION.json` and
-`theory/output_factorisation.md`; neither large archive has changed.
+Witness and proof assets have separate manifest profiles. Compact witnesses retain their source sector, physical ordinal, basis record and earlier-class alias when appropriate. An output name is an identifier, not a gate decomposition; finite-sector identifiers retain their stated scope. [Evidence and reproduction guide](distance_two/REPRODUCE.md)
 
-The composition verifier joins the finite space induction, protocol source
-partitions, logical successor closure and independently checked frontier.
-It verifies the retained census bindings, **not** a fresh execution of every
-large enumeration. Read `AUDIT_GUIDE.md` and the assembled README for the full
-audit and native reproduction commands. Checksums and valid witnesses alone
-are not completeness proofs. `AUDIT_STATUS.json` describes the original
-classification audit; `DELIVERY_AUDIT.json` describes this packaging check.
+## Resource definition and evidence
 
-## Organisation
+For a column order, the optimum live-row width is
 
-- `theory/`: definitions, proofs and complete finite-domain specifications.
-- `code/`: all original mathematical algorithms, readers and verifiers.
-- `code/native/`, `code/space_native/`: accelerated C++20 implementations.
-- `tests/`: original mathematical tests; run these after full assembly.
-- `delivery_tests/`: standalone packaging and corruption-rejection tests.
-- `resource_estimates/`: the conditional `10^8` core-hour length-56 forecast.
-- `provenance/`: original README and original file manifest, retained unchanged.
-- `delivery_layout.json`: every original path and its location in the deliveries.
-- `packaging/`: reproducible delivery builder and Figshare documentation templates.
-
-Start the theory with `theory/support_correspondence.md` and
-`theory/space_classification.md`. The native build requires a POSIX environment,
-`g++` with C++20/OpenMP, `ar`, and GMP development files. Python algorithms use
-NumPy and `zstandard`. Bundled Bliss source retains its own notices; see
-`THIRD_PARTY_NOTICES.md`. A distribution licence for the project's original
-software has not yet been assigned; data and documentation are covered by
-`LICENSE_DATA.md`, and third-party components retain their own terms.
-
-## Rebuild the delivery layout
-
-After reconstructing the original release, the builder can reproduce its split
-without modifying it. From this checkout:
-
-```sh
-python -B packaging/build_deliveries.py --source ../classification-audit --destination ../rebuilt-deliveries --templates .
+```text
+max_j (rank(R restricted to columns 1..j)
+       + rank(H restricted to columns j..n) - r).
 ```
 
-The builder generates new package manifests. It does not copy the later audit
-receipt, which must be regenerated by testing the new deliveries. Inner data
-streams and original files are preserved byte-for-byte; ZIP bytes may depend
-on the Python/zlib version. No command here uploads anything.
+Here `R` is the full row space and `H` the check space. Both sets include the current rotation. `w` is the minimum over column orders and allowed row presentations. It counts live protocol qubits under this circuit model; it is not a hardware-layout area estimate. At fixed output and exact distance, dominance compares all three costs `(n,N,w)` componentwise and requires at least one strict improvement.
+
+The original [final certificate](distance_two/provenance/certification.json) is retained byte for byte. Its four source sectors are nonalternating outputs, alternating dimensions other than 10 and 11, alternating dimension 10, and alternating dimension 11. Their completeness evidence and independent union replay are distinct from table integrity and positive-witness checks. The release provides readers, source code and an explicit map of the packaged scientific evidence. Regeneration can require substantial computation; verification never silently substitutes a partial campaign for a complete result.
+
+The data and documentation licensing scope remains described in [LICENSE_DATA.md](LICENSE_DATA.md); third-party notices remain in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The original software has no newly assigned license in this branch.

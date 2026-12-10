@@ -1,0 +1,12 @@
+{
+  "schema": "d2-q11-positive-graph-incremental-source-v2",
+  "status": "SOURCE_REVIEWED",
+  "base_release_sha256": "8ea86303b8c62bdeed2e6701df9eda8f6fa5b783acc88161714458359a948f1f",
+  "files": {
+    "extract_ranges.py": "12b4f4c9dda61f8925fafb5602c734325035c5b1f2d08243b1ab8960b18e0450",
+    "harvest.py": "949ef228c4f2aeccb8558cb6328e36119315c534e140219c0e96c8de4c8fd7ac",
+    "harvest-kernel-source-review.json": "1c43567191e93813b4b5c68e065e763b0d417fffcc0501ffcf582f0b2beeacee",
+    "range-controls-v1/audit.json": "0d005edb2f7c23c9b2b77765aa0d5f09c05f08d56effe45553055ab524f06b17"
+  },
+  "scope": "Incremental positive query extraction and immutable handoff only. First official completed interval remains a required runtime control; all final independent checks are unchanged."
+}

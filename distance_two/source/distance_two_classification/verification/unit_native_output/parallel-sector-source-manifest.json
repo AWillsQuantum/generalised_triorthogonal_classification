@@ -1,0 +1,24 @@
+{
+  "accepted_validation_publisher_manifest_sha256": "21a5b392695c7c1735caee75e5fe1a912b697783b28b2e46dee33451f8bd783f",
+  "independent_admission_source_review_sha256": "12d7241a1abf998448b9b7fb14d906a6ad428e09245221e18fa6df92540d9600",
+  "original_gate_sha256": "2fc7ff2de062ce5824159c7788a87ca029c63d87fbc73e179a73b0f54eb51231",
+  "schema": "d2-unit11-explicit-parallel-sector-gate-source-v1",
+  "scope": "Separately reviewed optional parallel fallback publisher admission. Original final gate/source identity remains unchanged. All physical/output/prior/witness/Pareto checks retained; actual full admission waits for genuine complete artifacts.",
+  "sources": {
+    "baseline/staged_production/process_control.py": "742ae8204d7d41ee656dff57cbccae25f9282a15ccf5d271ae14bb5ddabc8cc5",
+    "verification/frontier30/fallback11/anchor_resource.py": "38b85dead37da4bb6a246601f6129e63574dae91f09a61e9ff8103c6845df090",
+    "verification/frontier30/fallback11/parallel-publish-controls-v1/audit.json": "77681b793398833e880e552b7e5d53a3f9cca7141928e47b3cd0527301e5cc70",
+    "verification/frontier30/fallback11/parallel-publisher-source-manifest.json": "21a5b392695c7c1735caee75e5fe1a912b697783b28b2e46dee33451f8bd783f",
+    "verification/frontier30/fallback11/publish.py": "d65b19e656285aef25010f2834fdfa099fdea1d911317cfc3923224cdaebe0b5",
+    "verification/frontier30/fallback11/publish_parallel.py": "3f64fc46556df361d105d2ed74827801798c2d542b1078e54bcabd23af2ae6c0",
+    "verification/frontier30/fallback11/resolve.py": "806cef99f9eec96b1a1f3b60bcf03a0297a24a038e0259d9e2aebdd9c05f2647",
+    "verification/unit_mid/output/algebra.py": "b1f43eea8ce20ea973665ee887ce6a435578c5068fd3608722779f12cf47354a",
+    "verification/unit_native_output/certify_sector.py": "2fc7ff2de062ce5824159c7788a87ca029c63d87fbc73e179a73b0f54eb51231",
+    "verification/unit_native_output/certify_sector_parallel.py": "4a6ee854549e9d37c0ae4eb1be9ea261268503db489d04a9806149e7e4a60132",
+    "verification/unit_native_output/fallback_publisher_admission.py": "1d60a44a42472a88e228fc170a7825ed359d9dc8f3e324fea7bfe60b61334ad5",
+    "verification/unit_native_output/final-sector-source-manifest.json": "2e20786c517ebaeb94671099317035a2abe4c23136fe0b9209fd5ded8743b59f",
+    "verification/unit_native_output/parallel-publisher-gate-controls-v1/audit.json": "72d5342fef5ea5372ef7c5c89db1c405ecda22e8cb0f739e5e0d6ceda36b364f",
+    "verification/unit_native_output/parallel-publisher-gate-data-review.json": "12d7241a1abf998448b9b7fb14d906a6ad428e09245221e18fa6df92540d9600",
+    "verification/unit_native_output/test_parallel_publisher_gate.py": "c0aa02faf59b8d5112ef211db0ca3cb51194d20ab82b73bafbf28aeb9bb6cd6b"
+  }
+}

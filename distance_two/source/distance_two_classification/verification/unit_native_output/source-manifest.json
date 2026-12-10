@@ -1,0 +1,32 @@
+{
+  "schema": "d2-unit-native-output-source-manifest-v1",
+  "scope": "Source-reviewed fixed-record native normalization and independent replay; not a completed output classification.",
+  "sources": {
+    "worker.cpp": "6bc1d93e7c5aae1e158c16caddd85370131161564f0bc1889126c71808cb0e34",
+    "normalize_pinned.cpp": "79cc6b73aeb3b8e8194804b53b9453667a879b4528eb457f2ccca4b02b1910dc",
+    "build.py": "0c20017c5bfe1d343ec5d856b68f77f085ef9dfbe9b3b3de61216474f5d0c772",
+    "audit.cpp": "087f5e00557e788963dbafb8995cc2e0f8390d95c2514ab90659d75ea2194377",
+    "build_audit.py": "bebfcbd138c27bd11d17ee18733f38047c5c2a4aaa240195fc9fe79ac2ba9949",
+    "codec.py": "392509bf6ee52c17c0f174c53c0d99118d95a3ac0523d63378d31a8f9851cb61",
+    "plan.py": "68df9b9fac1e72b76d7bfde6d3c09bf24f8ed53299795d00fdeec6cb26306ce0",
+    "run.py": "2f3460c5876b4146b26acc5da3176f627185fab111939f6ec0418a646ebd65c4",
+    "resource_exec.py": "7a5bd8bf8719ca21f1594b3d098614623bbdbf21781d9dd90bcdbe8600705616",
+    "process_control.py": "742ae8204d7d41ee656dff57cbccae25f9282a15ccf5d271ae14bb5ddabc8cc5",
+    "test.py": "0b3bd941d6e327d74db0969c61d201ff46c8d903b41e0913dd40d2202da17be4",
+    "faults.py": "2c7e0ebac516deeae21a3dffec45226e0205422f40968d2aeebbdc96b4d5e778",
+    "runtime.py": "db25f5f708a8b8a3b2b6d428aa6d7572653e01a0773124f324bacaeff8946f59",
+    "gl_controls.py": "826a0341bde7fa4696ba979472cce094ee8f21562bdd5c784608bd8afae9f996",
+    "PROOF.md": "a54ebf117ee5e8a3fa9b6b7a6ef5daa85174bbe5726c8cf94c4d1e7cabd13b94",
+    "README.md": "efac6967d38d58e1120ff1e1713e2575358b8078fe34d302d8814cd3e610b223"
+  },
+  "controls": {
+    "validation-final/audit.json": "72b870313eff9cba43e54ce5a52a648cb6a986be1fe0452dac68606e9b06d378",
+    "gl-final/audit.json": "48c9d17af4c1460095f52ebc65ff58d97d95484d090b8d2d262780ec0d4e3e48",
+    "faults-final/audit.json": "46aaf1137336d2e2d94c41a598192864a5efcb1097e8b8fbd1dc7102ecd918cc",
+    "runtime-final/audit.json": "1209da10c885a245483e07fb51262c95f2238d4e298b854b60753c12291b89a1"
+  },
+  "builds": {
+    "build-v2/worker.build.json": "b8bcad256889e17de44d14113c2f4d9dd3861cbae25d780ecbb8df98b1fc6ebb",
+    "build-v2/audit.build.json": "24618732e0882b552e640acae0695379b84221b19ba8a73d45b67e9815d5667a"
+  }
+}

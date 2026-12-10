@@ -1,0 +1,22 @@
+{
+  "schema": "d2-unit-distributed-production-source-v1",
+  "initial_producer_snapshot": "unit-distributed-c151e6a449572a65",
+  "files": {
+    "distance_two_classification/baseline/unit_distributed/worker.cpp": "e76cd21dd3c510f4b5567bfe027dcff324ca91fa3c0e2315b3324e21a620b34b",
+    "distance_two_classification/baseline/unit_distributed/label_space.hpp": "be2f4e65750f23da52c5e5d75c8196a77c35a72d50f4fff269f1ed8e9a7bb05a",
+    "distance_two_classification/baseline/unit_distributed/build.py": "b5d849df4a524de90c48a6e2fb6b3873aca9af1055fda771c5f6214025341498",
+    "distance_two_classification/baseline/unit_distributed/driver.py": "cbb0123e7070542df40391893f7d62df92bb63c6bb1edeb83ce9919e587a6a88",
+    "distance_two_classification/baseline/unit_distributed/indexed.py": "4da51433c4cb96fa2a332c120b1a26d5134ef6824373a6c8a3170868feb85d60",
+    "distance_two_classification/baseline/unit_distributed/batch.py": "475f6bd17cd34d2265e0ac1d07e5d817c671aaed4125e283608e63332d201b59",
+    "distance_two_classification/baseline/unit_distributed/cluster.sbatch": "9290192556a669863f0732997177290b7fae7c51d03e69190d794938598e7a47",
+    "distance_two_classification/baseline/unit_distributed/portable_batch.sbatch": "5b290450dc83ce295f082be08fd137bb2e2005f7d7ae502ab561c10ff5f585a7",
+    "distance_two_classification/baseline/unit_distributed/finalize.py": "135c69c59cb5a6d6039123eaee4c946efd5a5fa4f954303bb2a4b39738418ca0",
+    "distance_two_classification/baseline/unit_distributed/finalize.sbatch": "ddecb376f7837f292cc4b74760fdc8c4776683a6c0e9099ce521f7cd35c0822e",
+    "distance_two_classification/baseline/unit_distributed/deploy_seed.py": "a9ca8685c284cb93f1c54f93bf4a339543f43dacf5e128517cdc8781e552b147",
+    "distance_two_classification/baseline/unit_distributed/launch_q6.py": "f34f59ccb14808fefa0030ce582ebcd93a5146d4ae3e17444e0ad43bf108ddb3",
+    "distance_two_classification/baseline/unit_distributed/launch_q7.py": "8e86817e3c2bd4407433a12cf42947399de01fbe2fc62015e7aa6948049982bd",
+    "distance_two_classification/baseline/unit_distributed/import_level.py": "6e49bebfbff932605ad99b2c88a8f396352f9657aa3ea7bcc39183615a4cc6e0",
+    "distance_two_classification/baseline/unit_distributed/IMPORT.md": "b6b9e353d7a15a4c2d55526cd1b67bed77bb91c85675f7a87c75fe8255247dbd",
+    "distance_two_classification/baseline/unit_distributed/README.md": "5b79f94b8b16d14dd820997dfabdb811a57aea9cde59e366dd7aa7aac7c00487"
+  }
+}

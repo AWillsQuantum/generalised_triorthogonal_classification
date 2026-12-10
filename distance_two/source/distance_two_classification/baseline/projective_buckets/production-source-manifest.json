@@ -1,0 +1,15 @@
+{
+  "index_sha256": "3bb94222e5b7027c6a22afc9c7e443876ed5ba35853b947b2849d9ebe7195838",
+  "native_range_snapshot": "projective-ranges-9ff980ec315f544b",
+  "native_source_snapshot": "projective-descent-6dd9531222dd5d1c",
+  "schema": "d2-projective-external-bucket-source-v1",
+  "sources": {
+    "distance_two_classification/baseline/projective_buckets/README.md": "6bb4f0f65d8d598946a3f48c705eea2110fb74acd0bb3bdb6ad74b5d7d393231",
+    "distance_two_classification/baseline/projective_buckets/fault-audit.json": "7a712033c0dfde970ec88c22163db80774b87f9cb6e07661c2f0210034051004",
+    "distance_two_classification/baseline/projective_buckets/faults.py": "92680a6687e27661d8165bed8f412fbe4fa30c2bac87cf0b91def7ff01c8c2f4",
+    "distance_two_classification/baseline/projective_buckets/partition.sbatch": "168f4e15a16803824ccc631a5ad041a82d0546e652fea982378635b8817e678a",
+    "distance_two_classification/baseline/projective_buckets/pipeline.py": "391425156f63c84d0bd5732fc5ce986cf965ff4e60682fa4d59e3d9870073342",
+    "distance_two_classification/baseline/projective_buckets/validate.py": "d46e98cd23f1e934eb66c8ccf1033ba4c8fe05323be0cd9333714cdf6bf33c6f",
+    "distance_two_classification/baseline/projective_buckets/validation-391425156f63/audit.json": "5d685c0f5ce0c47d8173c4e6143ed8aad40e7110df23b35ef568537b4c2d1d41"
+  }
+}

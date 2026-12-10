@@ -1,0 +1,15 @@
+{
+  "schema": "d2-check-sweep-source-manifest-v1",
+  "files": {
+    "check_domain_fast.cpp": "d742fa6b10de3b4558281cf85d84b08187d3a10f0122f80b6b8bf3012af7d81f",
+    "check_domain_step.cpp": "16488bd05694b6ea49dc46843048199b851a6afe834cb207785f8a59f2880548",
+    "build_check_sweep.py": "878de7c6b12835c3be2f18bf07d5791c0f6869e5f1c5eeec433910be7aeee96b",
+    "check_sweep.py": "736e1f2d6d117bd1399d4225c7ed16bfa3c8703f9e509d480eb8dd78baff8a4b",
+    "check-sweep.sbatch": "f30e7c422b2ced83be857d4110ebd32b3ac0c7726daa05204a26c213662db6a3",
+    "check-sweep-plan.json": "a531667f477bf9ef55ebd22d16fc8a9e237eb136218df229123e88fcf9033e8d",
+    "check-sweep-validation.json": "09bd230ddac4240536dc434b97ea91595047d447cb911e41f30391838eaae9a8",
+    "check-sweep.txt": "ccf42c61bff59b80fa48b48c1652523a640706113fb3bd6f4f70c4d94e68ccb8",
+    "check-sweep-n29-seed.txt": "bbc3340161d4cb134c618ec72373e563b9db418ac6b86b8c10691df0f61d102e",
+    "check-sweep-n30-seed.txt": "3285e204a6f8407a3d09839438360ceb21bd3008fbf2525a38cfdcd5a8cb674d"
+  }
+}

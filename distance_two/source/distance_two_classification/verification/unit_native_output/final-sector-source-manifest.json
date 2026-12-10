@@ -1,0 +1,24 @@
+{
+  "frozen_normalizer_source_manifest_sha256": "0d86defaaa681d066c34331cf6dcd2760183f12ebc25c1b093cbabfdddd2a43f",
+  "independent_source_review_sha256": "57aa7b5504f5b3e27d528ca7f5029bd9b4fedc28b1f021c23f53baa7c7d3e6a7",
+  "previous_multiplatform_source_manifest_sha256": "a0e1f40becdce48a06186b7b556dfd288f5028cf2391b9aef61b109d463fee8e",
+  "schema": "d2-unit11-final-sector-source-manifest-v1",
+  "scope": "Exact complete alternating intrinsic11, distance2 Pareto classification through length30. Complete physical ancestry, every platform normalization range, exact fallback resolution, and all44707 prior identities must pass the sealed gate before publication. No complete sector is claimed by this source seal.",
+  "sources": {
+    "build_collect.py": "a6a80cb2009a031b8fb4fe446532cd5d93c60159640f209020d10e99087ba6be",
+    "certify_sector.py": "2fc7ff2de062ce5824159c7788a87ca029c63d87fbc73e179a73b0f54eb51231",
+    "codec.py": "392509bf6ee52c17c0f174c53c0d99118d95a3ac0523d63378d31a8f9851cb61",
+    "collect.cpp": "26054288d4723a38b399e55628ab19e140b572dd0ab973d8fca05df5dccb0edd",
+    "collect.py": "06fedb4c1fc3469d41525a5e4d937be3d72b16625804d8c2127e2409f1fa3354",
+    "collect_audit.py": "8e5d619773a7e0b0d618581801528551781ef9ee59ca223f308fec576b002c0b",
+    "collect_multiplatform.py": "2c167977ade22a58b482a64ca189b931191c1f0ec321a60a470474a401df0cf6",
+    "export_multiplatform_frontier_v2.py": "77eb22f61bef15c3577bbcaf90f21e1800f0e5c4df4d8e9440ebd4c13fa7461b",
+    "extract_multiplatform_witness.py": "98984296b2c661088c7b5f6424ee545ce98fd917b78922e7c3ebaac036abf36b",
+    "multiplatform-export-v2-controls/audit.json": "16cd828c4b3b883aa925492f1b33599f85235f020ef1b757a8fc5e260b7a194c",
+    "prior_registry/audit.json": "3e694c071001fb4fd04400c2a09a5e65fc3a3d0cd4fb5b71ac614fea5a329052",
+    "prior_registry/retained/manifest.json": "29fd8d040e94b279d513cec886041dc5ecbf4fc55c18b19074de58175350db44",
+    "sector-gate-data-review.json": "57aa7b5504f5b3e27d528ca7f5029bd9b4fedc28b1f021c23f53baa7c7d3e6a7",
+    "sector-gate-final-controls/audit.json": "7495e7687fa9e04e5b96ad813cb79f93216a252b588886a9543f4dc583cc046d",
+    "sector-witness-gate-controls/audit.json": "18f4750b61a4b43345885b4293a4b6094b3883a74f063f7ab871d6361c8f0f55"
+  }
+}

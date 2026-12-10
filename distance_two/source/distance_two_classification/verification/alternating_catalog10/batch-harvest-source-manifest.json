@@ -1,0 +1,15 @@
+{
+  "controls_sha256": "67e1f4ebb1b59eef345bd177ee5db8b6e3bc7e8e98217211c67c718448d52c5b",
+  "files": {
+    "verification/alternating_catalog10/BATCH_HARVEST.md": "af3e9cb421eb6acbfddbb6332fb5ae99b5356aa100f81de9956ddbc51ac4a297",
+    "verification/alternating_catalog10/fetch_partition_batches.py": "95771ab3560448a75b899097d4e7c04e898f94efb291f9ec73ff6c03f94b7331",
+    "verification/alternating_catalog10/fetch_partition_tar.py": "feb72c99308fe7f77a8a81ff2106ea7300c3b07a31489b06ac039bd71fed3230",
+    "verification/alternating_catalog10/test_fetch_partition_batches.py": "7869cf31b0e7f72267fa1b7e62debf39791b314ad6bdcd6ce3d20f7fb521a5e1",
+    "verification/frontier30/finish_ten.py": "e931aa6e19ecd2ba5aa70033d3e47b121e3aaafb8fa2cc2faae681c40c1010d6"
+  },
+  "frozen_tar_release_sha256": "0e2797af2b640663c6965b008d1e6794ff7836df0248e0d6a7f3daa5afa5cc43",
+  "integration_controls_sha256": "31f04711a84b391824197f66de78e72242a27ed2e41c484aca65b2906c10b1de",
+  "schema": "d2-q10-checkpointed-harvest-source-release-v1",
+  "scope": "Transport/checkpoint orchestration only. Original restriction producer and scientific collector are unchanged; registered-job completeness is separate from global classification.",
+  "status": "PASS"
+}

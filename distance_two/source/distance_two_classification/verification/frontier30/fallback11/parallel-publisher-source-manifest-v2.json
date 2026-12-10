@@ -1,0 +1,15 @@
+{
+  "schema": "d2-unit11-parallel-fallback-publisher-source-v1",
+  "original_publisher_sha256": "d65b19e656285aef25010f2834fdfa099fdea1d911317cfc3923224cdaebe0b5",
+  "source_sha256": {
+    "verification/frontier30/fallback11/publish.py": "d65b19e656285aef25010f2834fdfa099fdea1d911317cfc3923224cdaebe0b5",
+    "verification/frontier30/fallback11/anchor_resource.py": "38b85dead37da4bb6a246601f6129e63574dae91f09a61e9ff8103c6845df090",
+    "verification/frontier30/fallback11/resolve.py": "806cef99f9eec96b1a1f3b60bcf03a0297a24a038e0259d9e2aebdd9c05f2647",
+    "verification/unit_mid/output/algebra.py": "b1f43eea8ce20ea973665ee887ce6a435578c5068fd3608722779f12cf47354a",
+    "baseline/staged_production/process_control.py": "742ae8204d7d41ee656dff57cbccae25f9282a15ccf5d271ae14bb5ddabc8cc5",
+    "verification/frontier30/fallback11/publish_parallel_v2.py": "d8cb359719af9bc9911225cfb026fbbc41391b3ad63c3ab3512bf74a5ec05fe0"
+  },
+  "scope": "Exact original scientific checks; only fresh independent legacy graph anchor calls run concurrently under a fixed memory budget.",
+  "preceding_parallel_manifest_sha256": "21a5b392695c7c1735caee75e5fe1a912b697783b28b2e46dee33451f8bd783f",
+  "runtime_hardening": "Unconditionally kill the owned subprocess group before untracking a successful or failed graph leader."
+}

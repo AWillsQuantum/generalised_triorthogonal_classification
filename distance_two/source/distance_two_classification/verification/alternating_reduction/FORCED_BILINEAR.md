@@ -1,0 +1,9 @@
+# Forced alternation from the mixed check constraints
+
+Let $H$ have basis $h_i$, let $*$ denote coordinatewise multiplication, and let $V$ be the orthogonal complement of the span of all $h_i*h_j$, including the squares. Every permitted logical row belongs to $V$. Write $B_z(x,y)=\sum_j z_jx_jy_j$ over the binary field. A valid logical space is totally isotropic for each $B_{h_i}$ by the mixed cubic constraints.
+
+A sufficient condition for every output at $H$ to be alternating is that there exists $h\in H$ such that $B_{1+h}(x,y)=0$ for all $x,y\in V$. Indeed $T(x,x,y)=B_1(x,y)=B_h(x,y)=0$ on every admissible logical space. The case $h=1$ recovers the unit-containing check-space certificate. More generally the identity can hold even when the unit lies outside $H$.
+
+At even length and check rank at least two the strict shortening theorem then constructs an exact-distance-two realization of every nonzero output on at most $n-2$ inputs, with full and compressed footprints equal to $q+1$ for intrinsic output dimension $q$. These costs dominate the original triple. [Strict shortening](STRICT_EVEN.md).
+
+For each retained length-32 check space we computed a basis of $V$, formed all pairwise coordinate products of basis vectors and solved for the coefficients of $h$. A second check verifies $(1+h)*v\in V^\perp$ for every basis vector $v$. These certificates cover **5,082 retained tasks on 892 check spaces**. The unit lies outside $H$ in 406 of those spaces, accounting for 1,932 additional tasks. Across the 131 additional tasks with positive streams, all 322 independently stored physical flags have vanishing ordinary pair products on their logical basis. The 1,932 additional tasks already had physical census receipts. The new certificates establish their strict Pareto dominance. [Check coefficients, task IDs and physical evidence](../../results/n32-forced-alternating-nonunit-dominance.json).

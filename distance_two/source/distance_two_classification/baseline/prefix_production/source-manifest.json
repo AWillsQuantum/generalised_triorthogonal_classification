@@ -1,0 +1,10 @@
+{
+  "schema": "d2-prefix-adapter-source-manifest-v1",
+  "files": {
+    "run_prefix.py": "d1e381b51e05ff73215ab00d7f0768b64aa34feb30fe6e803b9141b4b248c975",
+    "batch_prefix.py": "56cf0c1fe457e88cbff2cd2b093ba0e5a54fd3ff5f20e2910f166b87928bbd3b",
+    "README.md": "010f2b40caf0d5bd1af3ce4ee172a08b5c32fc0e18c9c9f393a46850df457056",
+    "test_cache.py": "5766e46bfc0ab46baca187eb7d91765254d928342fbd49ed9fbb32b6cee58a12",
+    "cache-regression.json": "44b1f2c1e464008a056af3129c7870c7460cf308705f2e306a7141024fdd1787"
+  }
+}

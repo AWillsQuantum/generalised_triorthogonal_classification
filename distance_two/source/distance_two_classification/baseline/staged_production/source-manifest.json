@@ -1,0 +1,13 @@
+{
+  "schema": "d2-staged-adapter-source-manifest-v1",
+  "files": {
+    "raw_stage.py": "d13eb12c1165793484084f175db6195d023701bfcc5ea98e0a96233448a3bbf9",
+    "candidate.py": "10219d81df5215f28371526d8fd3863176245d3180de68fb6f8ab8b95e037d23",
+    "pipeline.py": "fada8b627a35543bb45b14f045ac4c0b272dd35350976bb05be18e3a6bfc3c25",
+    "process_control.py": "742ae8204d7d41ee656dff57cbccae25f9282a15ccf5d271ae14bb5ddabc8cc5",
+    "test_stages.py": "40386297249aaeefc933e8eecefad3c813132619e96669f3e0981f95e88b360e",
+    "README.md": "ed3ffc2511377fdabb23356da7fcd625cbdd13149451b9768c51a00b8487d41f",
+    "regression.json": "ee0f4af7156352dbbd34a7e95762722d06ddd48c4ec3de2a34156cff2657c586",
+    "regression-level-profile.json": "07d24c1c58578efd32f08529f1f2265e6e42cf4eb21eee460e759e3a87842f96"
+  }
+}

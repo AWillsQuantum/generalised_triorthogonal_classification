@@ -1,0 +1,22 @@
+{
+  "schema": "d2-projective-group-only-source-v1",
+  "sources": {
+    "code/code/protocol_checks.py": "942ef73b48b1573bb7aa533c9ed875c9f1d37e090fc8b93dd183ee5602e21f54",
+    "code/code/space_codec.py": "f5cedd7ff38718009385db1b185b2661471a7d9cc04626eca5038eeed65748dc",
+    "distance_two_classification/baseline/grouped_levels/common.py": "02073e5c0c6216f6be4bc1f9f6996a6ff12835645adbf0d569cae27bd3c9bc49",
+    "distance_two_classification/baseline/projective_processing/adapter.py": "eb76266e02ec5a1df2898b0e0f4bd36377ca834871b3236ebea1d57dd71b98f0",
+    "distance_two_classification/baseline/projective_processing/group.sbatch": "83e0854167ae7cba06a5e5b3a4e9653e7bec6d74f523f6745cc68cb961319dab",
+    "distance_two_classification/baseline/projective_processing/verify.py": "ac085cb0b45db5305ea4fdc61ad98a1d5a5dabe03fea6302dd94e4f5cbe92cdf",
+    "distance_two_classification/baseline/run.py": "d00f10ff886e2b1bb7871a4dfd68470f66e489d1b81d6445ca0cbf167a0f3502",
+    "distance_two_classification/baseline/selfdual_descent/grouped_unit.py": "35fce16b3a11a1c12c0ff28aa6705c173b68882aa2c256c37b349d248b989031",
+    "distance_two_classification/baseline/selfdual_descent/unit_level.py": "f9890ca2be9a356f73df49a98fa13bc96de1d336afe6041a891fa9c070ab8ba5",
+    "distance_two_classification/baseline/selfdual_descent/unit_tensor.py": "a4c5f3afcf9cad8ac21bd85174ced8e988e88045598c25087cea615282c196d4",
+    "distance_two_classification/baseline/staged_production/candidate.py": "10219d81df5215f28371526d8fd3863176245d3180de68fb6f8ab8b95e037d23",
+    "distance_two_classification/baseline/staged_production/process_control.py": "742ae8204d7d41ee656dff57cbccae25f9282a15ccf5d271ae14bb5ddabc8cc5",
+    "distance_two_classification/baseline/staged_production/raw_stage.py": "d13eb12c1165793484084f175db6195d023701bfcc5ea98e0a96233448a3bbf9",
+    "distance_two_classification/verification/selfdual_descent/audit_projective_chain_v2.py": "bbefde881c40378e38c680e3373aa33dfad4999862dc81f0c7abeb798c913d62",
+    "distance_two_classification/verification/spanning_tensor/prove_groups.py": "8760cab14749bc6cb30300356b69d6445003dd048af645b6a800afc5a0c9228e",
+    "research/verification/width.py": "345c54fe5588ea284fdc3d8ff127eee66df650b47bbed250a13b2a9c0cdf08d5",
+    "tasks/n28-q11.json": "533284eab8c9497177c70f8ce240abebf29cabfe749105f1492f07c976aaeca1"
+  }
+}

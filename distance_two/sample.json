@@ -1,0 +1,23 @@
+{
+  "schema": "d2-certified-frontier-excerpt-v1",
+  "records": 12,
+  "source_ordinals": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "source_file": "frontier.jsonl.gz",
+  "source_sha256": "f32c6d150d0869e37bb8e1cec2e5f8b6b63f7f0b6b1cfcaa6a146c508d2f1251",
+  "authoritative_certificate_sha256": "9f54e7d002c41d4ded24c7a30d43c9e342c948650ddc876c1fe048fcab46d3f3",
+  "sha256": "6b7a6c3611db9c4990d30d2b81d70f1d7c27503781874b4c1132b259ccb8fbbe",
+  "scope": "Positive witnesses only; not a complete classification."
+}

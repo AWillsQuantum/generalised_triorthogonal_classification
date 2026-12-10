@@ -1,0 +1,20 @@
+{
+  "schema": "d2-canonical72-transfer-source-release-v1",
+  "status": "PASS",
+  "sources": {
+    "shuffle.cpp": "372a331eef5ae189e6d3287fe3b84cbdbc8769d70557a7702a23ed058fd334d2",
+    "build.py": "59f80c4167c83e00469dad82b872dc31813ac73ec76521dc912448412f15c244",
+    "codec.py": "1233356d82c0e2220e4b6fe2d26f730685f326701b7c913b2ff624b82f2dd297",
+    "README.md": "af5d299d349b268518838630108aba8a653ebaf004b7f9d2c171b689c204fcf7"
+  },
+  "benchmarks": {
+    "benchmark.py": "551339263855ede64988eaab5016a533c25b9e8aa49d704b07aba1448ef4a5c7",
+    "benchmark.json": "7163ec4d6bec34757febd0b650ee09d4de8903dd03310a293c87f0f9856e528f"
+  },
+  "controls": {
+    "controls.py": "38464a142f3347f2b8099f1b90691574f8691bd99651ee5683085c6bbda1eebe",
+    "controls/audit.json": "c8a4da6a45e61025f304d03188840a8199b7381cf2e4bada1d8efa7bfeceda9f"
+  },
+  "semantic_format": "Opaque72-byte records, byte transpose within1,048,576-record chunks, zstd1, exact original-byte SHA256 after ordered unshuffle",
+  "no_scientific_data_changes": true
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "d2-pm-final-supplementary-verifier-release-v1",
+  "status": "PASS",
+  "files": {
+    "compare_pm_final.py": "b367a6961724867cb99b402a0e27c85caac2964d55e042c99e47e811d823d373",
+    "test_compare_pm_final_v2.py": "b08e74fde7a381afc6bb4da2569e38c79f3979fa49824cd081d75cfbcb7f44b2",
+    "pm-final-cohort-control-v2/audit.json": "f2659f82d87c4eb5783caa921dcbc872d641cac0f25ab817e32fbfe5b986f656",
+    "pm-final-cohort-farm-control-v2/audit.json": "854d5390bb640b84aa9233d5291721f0993cbe07cc0ef94ac555e6f71a72c30c",
+    "pm-final-comparison-controls-v2/audit.json": "58eff1341165a7a5246c91900eeb964c5fbd88602af70520d2baa33345b1157c"
+  },
+  "scope": "Supplementary read-only exact-key and bidirectional explicit-basis comparison. No pending-job wait or official final-gate dependency."
+}

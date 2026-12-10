@@ -1,0 +1,20 @@
+{
+  "schema": "d2-alternating11-prior-retention-v1",
+  "status": "PASS",
+  "maximum_prior_length": 29,
+  "classes": 44707,
+  "costs_by_input_length": {
+    "24": 24,
+    "26": 333,
+    "28": 44350
+  },
+  "N": 12,
+  "w": 12,
+  "prior_jsonl_sha256": "7386e8423d9e1f95f3dea797b500f0f0fdc1bca4125374511a2e03cd4a4ea454",
+  "prior_frontier_sha256": "dcfddb724394f0806483771a8940fcf5cc7bac8e3c6b1ab90ea8705be412cf55",
+  "identity_sha256": "14af9562fc476da6ec7d3d555d80a807b4bb9216a02fdf1451465f87e227f08d",
+  "registry_audit_sha256": "3e694c071001fb4fd04400c2a09a5e65fc3a3d0cd4fb5b71ac614fea5a329052",
+  "source_sha256": "02dac1804a3284ad4a7074cf3308a85cf4ff5d4a56311529cb2b4488306efbed",
+  "parser_sha256": "ae81c70f4513eca6d1855b082a0a8eee8e85b9594058a78705b0c6a0cec0c8a0",
+  "scope": "All previously certified alternating intrinsic11 primary IDs survive, including classes absent from the selected or complete length30 physical corpus. Witness ordinals refer to the original pinned through29 frontier;50 nonalternating classes are disjoint and are not part of this sector."
+}

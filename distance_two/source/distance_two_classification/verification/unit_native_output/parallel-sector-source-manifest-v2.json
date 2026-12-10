@@ -1,0 +1,26 @@
+{
+  "accepted_validation_publisher_manifest_sha256": "1db3ef5e3cfda520e7986f176064d5ce518ca029caf0e2aa183dad16d7a1966c",
+  "independent_admission_source_review_sha256": "a2b69f167b4f751621203bc08f8ab7d8ab453e691f3953dc6bbc676c92041058",
+  "original_gate_sha256": "2fc7ff2de062ce5824159c7788a87ca029c63d87fbc73e179a73b0f54eb51231",
+  "schema": "d2-unit11-explicit-parallel-sector-gate-source-v2",
+  "scope": "Separate runtime-cleanup-fixed publisher v2 admission; every original scientific gate check retained. All previous sources and gate releases preserved. Genuine full-domain authority remains required.",
+  "sources": {
+    "baseline/staged_production/process_control.py": "742ae8204d7d41ee656dff57cbccae25f9282a15ccf5d271ae14bb5ddabc8cc5",
+    "verification/frontier30/fallback11/anchor_resource.py": "38b85dead37da4bb6a246601f6129e63574dae91f09a61e9ff8103c6845df090",
+    "verification/frontier30/fallback11/parallel-publish-controls-v2-final/audit.json": "85722c91abbdbf91fa6b411322ee0dda05ac3d38427b92772ce7ce00b083dfdf",
+    "verification/frontier30/fallback11/parallel-publisher-source-manifest-v2.json": "1db3ef5e3cfda520e7986f176064d5ce518ca029caf0e2aa183dad16d7a1966c",
+    "verification/frontier30/fallback11/parallel-publisher-source-manifest.json": "21a5b392695c7c1735caee75e5fe1a912b697783b28b2e46dee33451f8bd783f",
+    "verification/frontier30/fallback11/publish.py": "d65b19e656285aef25010f2834fdfa099fdea1d911317cfc3923224cdaebe0b5",
+    "verification/frontier30/fallback11/publish_parallel_v2.py": "d8cb359719af9bc9911225cfb026fbbc41391b3ad63c3ab3512bf74a5ec05fe0",
+    "verification/frontier30/fallback11/resolve.py": "806cef99f9eec96b1a1f3b60bcf03a0297a24a038e0259d9e2aebdd9c05f2647",
+    "verification/unit_mid/output/algebra.py": "b1f43eea8ce20ea973665ee887ce6a435578c5068fd3608722779f12cf47354a",
+    "verification/unit_native_output/certify_sector.py": "2fc7ff2de062ce5824159c7788a87ca029c63d87fbc73e179a73b0f54eb51231",
+    "verification/unit_native_output/certify_sector_parallel_v2.py": "9dce1ef4370c0759a941637914912ca8e6d228eb93cd05d1ed6eba761a8989bb",
+    "verification/unit_native_output/fallback_publisher_admission_v2.py": "ee809e76fa2ed9144defbeef8293b337996f5fde6d5a9cd5ad0346ab3d3f25c1",
+    "verification/unit_native_output/final-sector-source-manifest.json": "2e20786c517ebaeb94671099317035a2abe4c23136fe0b9209fd5ded8743b59f",
+    "verification/unit_native_output/parallel-publisher-gate-controls-v2/audit.json": "6c4d3ce764478587e497c01c75534e3f630e424c0affd3eb5842aa60e64497d0",
+    "verification/unit_native_output/parallel-publisher-gate-v2-data-review.json": "a2b69f167b4f751621203bc08f8ab7d8ab453e691f3953dc6bbc676c92041058",
+    "verification/unit_native_output/parallel-sector-source-manifest.json": "82359423976c485480579e725217b97ef325c4f3c832ec1649bec9dd812388ff",
+    "verification/unit_native_output/test_parallel_publisher_gate_v2.py": "ccfddf4243d5bc9a05325d9a9e21d27bca651318d0dedc2b97e9b31a54316deb"
+  }
+}

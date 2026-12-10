@@ -1,0 +1,13 @@
+{
+  "producer_manifest_sha256": "6dd9531222dd5d1c2428bbe5bc3d3488a2d462495c49825badc8ca65d822b388",
+  "schema": "d2-projective-native-ranges-source-v1",
+  "sources": {
+    "distance_two_classification/baseline/projective_ranges/README.md": "feca755dd820eda87b27f306d9664606a7ef164eb5d5b16cddfd8a01fcb0b7e4",
+    "distance_two_classification/baseline/projective_ranges/cluster.sbatch": "b7658b69db9e02700760e6fdc01ad9d8405477cc602b945752aab91b9bc72fc0",
+    "distance_two_classification/baseline/projective_ranges/common.py": "80e3ab3363d18cbe976a7bdfabd8b689b995a1120569741d3dd94abfe7b1b864",
+    "distance_two_classification/baseline/projective_ranges/index.py": "2c5a16186d823619a37af722de58b4a5f5206e9c80e94eea2f7f66ffe8cd777a",
+    "distance_two_classification/baseline/projective_ranges/run.py": "5af9f92381577ccdd9425021a063b06b3b959ed3215776c8d42e993e22bccacf",
+    "distance_two_classification/baseline/projective_ranges/validate.py": "28868d1adc86496c28161f56fc0764af1884e6e37c26a2e8f31bb5cc6699f106",
+    "distance_two_classification/baseline/projective_ranges/validation/final-v1/audit.json": "ec2f9e07d63356e3ea54104af2b55b079b4102288f92d7c7aa4c8fc511badd63"
+  }
+}
