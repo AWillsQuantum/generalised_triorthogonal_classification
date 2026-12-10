@@ -1,0 +1,72 @@
+{
+  "schema": "compressed-v2-source-origins-v1",
+  "research_commit": "f0553f3ef72c06fea69ecfcbeb84f6aecbb6c38e",
+  "original_github_commit": "cff733756c7bdf4e60e542e85af4142384a05e60",
+  "byte_identical": [
+    {
+      "release_path": "compressed/data/frontier-through54.json",
+      "original_path": "research/results/frontier-through54.json",
+      "sha256": "15f6b2a81a8928d34c88b9b1cec5d9a210f58061b6897c7864e9fec08b93aafd"
+    },
+    {
+      "release_path": "compressed/code/width.py",
+      "original_path": "research/verification/width.py",
+      "sha256": "345c54fe5588ea284fdc3d8ff127eee66df650b47bbed250a13b2a9c0cdf08d5"
+    },
+    {
+      "release_path": "compressed/METHOD.md",
+      "original_path": "research/METHOD.md",
+      "sha256": "80bdb9da8bd426e59beac0b8b4556b006db7bb0d85d5b21aeb9b2ae7fda851e2"
+    },
+    {
+      "release_path": "compressed/width/width.cpp",
+      "original_path": "research/width/width.cpp",
+      "sha256": "ad49b1e4032e53e012e6ca2344a7476949b3ec65a73e02ec83cae310c69947c2"
+    },
+    {
+      "release_path": "compressed/width/width.hpp",
+      "original_path": "research/width/width.hpp",
+      "sha256": "ba4166fda6b16d3b684302dd3166a9dc86347e86dccd7d41bc70792d2da5572d"
+    },
+    {
+      "release_path": "compressed/width/reverse.cpp",
+      "original_path": "research/width/reverse.cpp",
+      "sha256": "d22a2f84270e3f870d572fda3500bfcd3dea74f7687fcc6a491d8157cdfbf733"
+    },
+    {
+      "release_path": "compressed/width/reverse.hpp",
+      "original_path": "research/width/reverse.hpp",
+      "sha256": "f0c2f881762b0c8c8a713fac3e5a8cb5598ae3ed9bc977c31dbfa25290482fd7"
+    },
+    {
+      "release_path": "compressed/width/reverse.replay.py",
+      "original_path": "research/width/reverse.replay.py",
+      "sha256": "06b47df0520ed03c084f8cd580d6c8994b577334ffc988246ea379e06f5aaccb"
+    },
+    {
+      "release_path": "compressed/width/test_reverse_profile.cpp",
+      "original_path": "research/width/test_reverse_profile.cpp",
+      "sha256": "93515845c286bdd20effc054bcffc60c6122430ca4cf8673ba46fa475c27bd84"
+    },
+    {
+      "release_path": "compressed/width/test_width.py",
+      "original_path": "research/width/test_width.py",
+      "sha256": "d58861c535914d94fff48c16f5239659bd45363cdb9b0ab298a6e74671ee1b66"
+    },
+    {
+      "release_path": "compressed/proofs/through54_audit.json",
+      "original_path": "research/coverage/through54_audit.json",
+      "sha256": "7cbf7ca7e9f114c492831c32d36678408cf5932f1463c468f949db710b732cc9"
+    },
+    {
+      "release_path": "compressed/proofs/through54_witnesses.json",
+      "original_path": "research/coverage/through54_witnesses.json",
+      "sha256": "59598b87cff1f09d0c0fcb0afcf4d331602ba5ac56429809c177429aad5950a2"
+    }
+  ],
+  "adaptations": {
+    "compressed/width/test_reverse.py": "Only sibling import path changed from verification to code.",
+    "compressed/width/README.md": "Only release-relative documentation paths changed.",
+    "compressed/width/reverse.md": "Only release-relative documentation paths changed."
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schema": "compressed-footprint-small-census-v1",
+  "max_n": 30,
+  "logical_dimension_selection": null,
+  "marked_intrinsic_only": false,
+  "marked_min_dimension": null,
+  "enumeration_backend": "python_reference_raw",
+  "objective_order": [
+    "n",
+    "N",
+    "w"
+  ],
+  "fixed": [
+    "intrinsic_CNOT_plus_S_output",
+    "exact_d_Z"
+  ],
+  "required_minimum_d_Z": 3,
+  "parent_domain": {
+    "parent_classes": 5,
+    "source_counts_by_length": {
+      "16": 1,
+      "24": 1,
+      "28": 2,
+      "30": 1
+    },
+    "orbit_records_before_length_filter": 32,
+    "orbit_records": 29,
+    "compressed_input_sha256": {
+      "data/protocol_sectors/through48_source_domain.json": "87d2693f62e1b1797653ccc0f1711b5c97bff24da2e959a4bea231d0e1d9c23e",
+      "data/protocol_sectors/through48_pointings.bin.zst": "ea987a7bf5acdd03c8895bc749beeeab41409d31e2e8c7072177e69e42843a5e",
+      "data/spaces/c16/m04/spaces_000000000.utspace.zst": "e1ee4f7e76ad8bc914f1df36b7aee44a574a30f65908a06ee2eef2b89cccddb2",
+      "data/spaces/c24/m06/spaces_000000000.utspace.zst": "046647e9896dbaf2f1b6fd2f098890cea288bc40b38f8e438601953cf224a2ee",
+      "data/spaces/c28/m06/spaces_000000000.utspace.zst": "72176e0f3825a0383d7bc4e73d5deb39843e5856baa18117c8495cacec8915ec",
+      "data/spaces/c28/m07/spaces_000000000.utspace.zst": "419770de081fd6422681ae7899effcf7f4ee15e718b71c35ede00678c28cb8ad",
+      "data/spaces/c30/m08/spaces_000000000.utspace.zst": "92658725b226b9c5a386007fb4271f2d4201b48392d714270ccbe551b2dd4e73"
+    }
+  },
+  "zero_free_pointings": 16,
+  "record_interval": [
+    0,
+    29
+  ],
+  "selected_record_ids": null,
+  "seed_receipt_sha256": null,
+  "feasible_seed": null,
+  "classification_complete_at_cutoff": true,
+  "zero_free_Q3_dimension_histogram": {
+    "0": 5,
+    "1": 9,
+    "2": 2
+  },
+  "counts": {
+    "all_nonzero_isotropic_subspaces": 17,
+    "check_space_width_pruned": 8,
+    "frontier_insertions": 2,
+    "incumbent_pruned": 1,
+    "intrinsic_candidates": 11,
+    "zero_column_pointings_excluded": 13
+  },
+  "published_envelope": null,
+  "intrinsic_candidate_stream_sha256": "76d0849b5af9e0fc67380fc7d6bd450b24e9242045d237ad5632157c5678a7ec",
+  "grouped_summary_sha256": null,
+  "frontier": [
+    {
+      "output_id": "Q1_0000000000000001",
+      "d_Z": 3,
+      "n": 15,
+      "N": 5,
+      "k": 1,
+      "r": 4,
+      "generator_matrix_rows": [
+        "111111100000000",
+        "101010101010101",
+        "011001100110011",
+        "000111100001111",
+        "000000011111111"
+      ],
+      "source": {
+        "c": 16,
+        "m": 4,
+        "index": 0,
+        "case": 1,
+        "origin": 0
+      },
+      "w": 4
+    },
+    {
+      "output_id": "Q2_0000000000000006",
+      "d_Z": 3,
+      "n": 28,
+      "N": 9,
+      "k": 2,
+      "r": 7,
+      "generator_matrix_rows": [
+        "0000000111111100000000000000",
+        "1111111000000000000000000000",
+        "1010101000000010101010000000",
+        "0110011000000001100110000000",
+        "0001111000000000011110000000",
+        "0000000101010100000001010101",
+        "0000000011001100000000110011",
+        "0000000000111100000000001111",
+        "0000000000000011111111111111"
+      ],
+      "source": {
+        "c": 28,
+        "m": 7,
+        "index": 0,
+        "case": 0,
+        "origin": 63
+      },
+      "w": 5
+    }
+  ]
+}

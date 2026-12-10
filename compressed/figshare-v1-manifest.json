@@ -1,0 +1,81 @@
+{
+  "schema": "triorthogonal-release-file-manifest-v1",
+  "algorithm": "sha256",
+  "excluded_files": [
+    "MANIFEST.json"
+  ],
+  "file_count": 14,
+  "payload_bytes": 5140256875,
+  "files": [
+    {
+      "path": "classification_evidence.zip",
+      "bytes": 299571552,
+      "sha256": "025c9264b37741ca60db3cb46d286ac13dcb290f9b943db8e056043abf5ce509"
+    },
+    {
+      "path": "DATA_FORMAT.md",
+      "bytes": 5285,
+      "sha256": "33b9db255de0eb53e06fdad5695216c1250bad1c16ec504fa00399aa9c322c3b"
+    },
+    {
+      "path": "DELIVERY_AUDIT.json",
+      "bytes": 386735,
+      "sha256": "1b01ad18c7dc34d25a72b3f9faf7205128c7f079759f51b8a89866d33d29d78b"
+    },
+    {
+      "path": "delivery_layout.json",
+      "bytes": 1174510,
+      "sha256": "4b6a6aba00fae57e84293cf119293a6c36a10648789af6362cd758b1ba39d5ce"
+    },
+    {
+      "path": "LICENSE_DATA.md",
+      "bytes": 1924,
+      "sha256": "ddfaf5a5a17fc596ee190f63a0acdfd24d48a81b57f24e402204358d0ddc3e64"
+    },
+    {
+      "path": "NOTATION.md",
+      "bytes": 2007,
+      "sha256": "09166353719e9bf0d3efb1b89e482f7567ebaac2de77b4e6ede2a1063ff9bf79"
+    },
+    {
+      "path": "NOTATION_UPDATE.json",
+      "bytes": 538,
+      "sha256": "42d335426fe026f8882f3c7fc8d976cbd62c33880e0aaf570f266849e9efc9f4"
+    },
+    {
+      "path": "ORIGINAL_MANIFEST.json",
+      "bytes": 794637,
+      "sha256": "454a3627871de1deec54177b8e478861028ea6f7a9f0fa6e44bfbcf2a21ce04f"
+    },
+    {
+      "path": "OUTPUT_FACTORISATION.json",
+      "bytes": 2135,
+      "sha256": "a29da1fe14eb8989f88418916a0cc9cee511772ed6e49827a5fa66420fcebb10"
+    },
+    {
+      "path": "pareto_frontier.json",
+      "bytes": 140223,
+      "sha256": "2a6855bc82ff67c5c7f5d9730abf9d32ea1a28ee1f126a627e5d85d0bafa670f"
+    },
+    {
+      "path": "pareto_frontier_before_factorisation.json",
+      "bytes": 84406,
+      "sha256": "83ed854ac51761d5188fbfd03d6fb248b4d39edc717db99d3c910398c011a265"
+    },
+    {
+      "path": "pareto_frontier_before_notation.json",
+      "bytes": 138619,
+      "sha256": "5f60bbd546769a71dbadbe97992b091fabc77b8c20b1697d869dc0c1484d7e95"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6892,
+      "sha256": "ae8c2e86e71a64cf7bae90c190563dcb7ffa189c9a04998c8d82369d4f137682"
+    },
+    {
+      "path": "space_catalogues.zip",
+      "bytes": 4837947412,
+      "sha256": "59bc4b1e5e1d5289d16a78571395e3e7f17a5880027790b88548603d6acafab0"
+    }
+  ]
+}

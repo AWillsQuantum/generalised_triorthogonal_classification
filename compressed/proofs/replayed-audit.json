@@ -1,0 +1,23 @@
+{
+  "schema": "compressed-v2-retained-coverage-replay-v1",
+  "status": "PASS",
+  "complete_retained_coverage_replay": true,
+  "scope": "Replay retained prefix, source receipts and recovery closure in an assembled workspace.\n\nThis checks complete source coverage and retained census composition. It does\nnot claim to repeat every large native enumeration. Original mathematical and\nfinite-census premises remain those of the Figshare v1 release.\n",
+  "maximum_length": 54,
+  "protocols": 120,
+  "outputs": 62,
+  "recovered_packages": 19,
+  "remaining_parents": 0,
+  "asset_sha256": "67d88a5596ccc59a98f6690cfd63b45b481c30cd1774b4a796f2923b1215404e",
+  "replay_source_sha256": "426625538af837db7835b00a39d6c7c85a1444da36c43a2060d16e69adf7bb1d",
+  "assembly_sha256": "b8a2402eaa31438b22905195926848e9126a54347d43373fa61760fb420acf31",
+  "files": {
+    "frontier-through54.json": "15f6b2a81a8928d34c88b9b1cec5d9a210f58061b6897c7864e9fec08b93aafd",
+    "native_originals.json": "ae9a29d871597939226fe22015dd1711070895dddb74ef2e95b7218fa11d89f1",
+    "source_jobs.json": "91c2f6643d3c49f59b88d525f7ea88d7eef3beb9f3cac7052f88362be2eb6e32",
+    "through48.json": "2eaf57e0f41f43ea4b4cf95b32d8e8233341d90c8ccebcf83aad2627ac73ec6b",
+    "through50.json": "54ae50081245c6a7de3ad02a88bab361bc2a86e908e65ad57a6494ab7ddbf0bc",
+    "through54.json": "d729dbae0fdfd8a25ea49a8e0a5c5364f8145ab35e0b6af1246803422b59ae20",
+    "through54_audit.json": "7cbf7ca7e9f114c492831c32d36678408cf5932f1463c468f949db710b732cc9"
+  }
+}

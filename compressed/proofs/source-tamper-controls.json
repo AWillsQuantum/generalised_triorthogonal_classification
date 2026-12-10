@@ -1,0 +1,22 @@
+{
+  "schema": "compressed-v2-source-tamper-controls-v1",
+  "status": "PASS",
+  "source_sha256": "426625538af837db7835b00a39d6c7c85a1444da36c43a2060d16e69adf7bb1d",
+  "tests": [
+    {
+      "case": "source",
+      "rejected_before_publication": true,
+      "expected": "Changed evidence/source member"
+    },
+    {
+      "case": "assembly",
+      "rejected_before_publication": true,
+      "expected": "Incorrect assembly identity"
+    },
+    {
+      "case": "code",
+      "rejected_before_publication": true,
+      "expected": "Changed assembled input"
+    }
+  ]
+}

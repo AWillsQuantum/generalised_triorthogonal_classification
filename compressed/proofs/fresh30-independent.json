@@ -1,0 +1,154 @@
+{
+  "schema": "compressed-footprint-reverse-frontier-v1",
+  "max_n": 30,
+  "candidate_sha256": "76d0849b5af9e0fc67380fc7d6bd450b24e9242045d237ad5632157c5678a7ec",
+  "verify_scope": "All intrinsic candidates emitted by bound source census; original input coverage proved separately",
+  "counts": {
+    "intrinsic_candidates": 11,
+    "check_only_no": 9,
+    "full_width_no": 2
+  },
+  "distinct_check_thresholds": 9,
+  "upper_and_lower_checked": [
+    {
+      "metric": [
+        "Q1_0000000000000001",
+        3,
+        15,
+        5,
+        4
+      ],
+      "negative_states": 1,
+      "negative_hyperplanes": 31,
+      "schedule": {
+        "order_1based": [
+          15,
+          14,
+          12,
+          13,
+          8,
+          9,
+          10,
+          11,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "rows_in_execution_order": [
+          "000000001111111",
+          "111111110000000",
+          "001100110111100",
+          "010101101100110",
+          "000011110001111"
+        ],
+        "live_rows": [
+          1,
+          2,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          2
+        ],
+        "width": 4
+      }
+    },
+    {
+      "metric": [
+        "Q2_0000000000000006",
+        3,
+        28,
+        9,
+        5
+      ],
+      "negative_states": 1,
+      "negative_hyperplanes": 511,
+      "schedule": {
+        "order_1based": [
+          28,
+          27,
+          25,
+          26,
+          22,
+          23,
+          24,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          21,
+          15,
+          20,
+          16,
+          17,
+          18,
+          19,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "rows_in_execution_order": [
+          "0000000111111100000000000000",
+          "0000000000000000000001111111",
+          "0011011011110000000000000000",
+          "0101110110011000000000000000",
+          "1001101101010100000000000000",
+          "0000111000111111111110000000",
+          "0000000000000000011110111100",
+          "0000000000000001110011100110",
+          "0000000000000011001011010101"
+        ],
+        "live_rows": [
+          1,
+          2,
+          3,
+          3,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          3
+        ],
+        "width": 5
+      }
+    }
+  ]
+}

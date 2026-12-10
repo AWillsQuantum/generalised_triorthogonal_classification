@@ -1,0 +1,94 @@
+{
+  "schema": "compressed-v2-release-validation-v1",
+  "status": "PASS",
+  "scope": "Fresh self-contained assembly, retained finite coverage composition, all120 exact witnesses, original projection and fresh small enumeration. No claim of rerunning every large native enumeration.",
+  "python_version": "3.12.13",
+  "system": "Darwin",
+  "machine": "arm64",
+  "asset": {
+    "filename": "compressed-evidence-v1.tar.gz",
+    "bytes": 448146830,
+    "sha256": "67d88a5596ccc59a98f6690cfd63b45b481c30cd1774b4a796f2923b1215404e",
+    "url": "https://github.com/AWillsQuantum/generalised_triorthogonal_classification/releases/download/paper-v2/compressed-evidence-v1.tar.gz"
+  },
+  "asset_members": 4777,
+  "asset_manifest_sha256": "fe3d366d835d6993b68bb2c5112647f545701001bcb5f07601ff58a10c1296f2",
+  "catalogue_sha256": "15f6b2a81a8928d34c88b9b1cec5d9a210f58061b6897c7864e9fec08b93aafd",
+  "protocols": 120,
+  "outputs": 62,
+  "old_projected_points": 74,
+  "retained_native_receipts": 308541,
+  "recovered_packages": 19,
+  "remaining_parents": 0,
+  "exact_ledger_sha256": "d729dbae0fdfd8a25ea49a8e0a5c5364f8145ab35e0b6af1246803422b59ae20",
+  "tests": {
+    "original_delivery_tests": 31,
+    "forward_solver_tests": 4,
+    "reverse_solver_tests": 5,
+    "catalogue_corruptions_rejected": 8,
+    "source_corruptions_rejected": 3,
+    "coverage_census_tests": 6,
+    "coverage_census_tests_skipped_without_optional_kernel": 1,
+    "all120_python_and_native_reverse_decisions": true
+  },
+  "fresh_length30": {
+    "frontier_points": 2,
+    "intrinsic_candidates": 11,
+    "independent_replay": {
+      "intrinsic_candidates": 11,
+      "check_only_no": 9,
+      "full_width_no": 2
+    },
+    "agrees_with_retained_frontier": true
+  },
+  "isolation": {
+    "original_development_code_research_data_read_denied": true,
+    "network_denied": true,
+    "denials_tested": true
+  },
+  "original_v1_reassembly": {
+    "original_files": 4230,
+    "exact_manifest_sha256": "454a3627871de1deec54177b8e478861028ea6f7a9f0fa6e44bfbcf2a21ce04f",
+    "all_exact_bytes": true
+  },
+  "public_references_sha256": {
+    "references.pdf": "01b9e7e342fafc7bbb695bbd22b5fb11043c2798867e2e66be2745740fd101a6",
+    "references.tex": "c42c9cf08286ac8a1dea23ebef2eb106d697c9dee75cd3add62d6193f5636ed4",
+    "compressed-only.pdf": "51e1cafdc8096136a3a542212b44ac4d32ee719043c9cb6d7a3ecbc5eaa926c3",
+    "compressed-only.tex": "68f5e8a18dfa8aee406f7cfa623ca3c175bb6e58edcaf6355e57682bd77f35ad"
+  },
+  "source_sha256": {
+    "compressed/build_asset.py": "923417ee3066300344cb930f9b6f336cfddedaaced61cb4549eea9aff2cc3753",
+    "compressed/code/audit_coverage.py": "426625538af837db7835b00a39d6c7c85a1444da36c43a2060d16e69adf7bb1d",
+    "compressed/code/delivery.py": "5dfee8c3b41f35521ac7a5e3f022773fcbc32c30b6ce97493c2ce73ecb0d584c",
+    "compressed/code/test_release.py": "5f5aa0cc5118244b5e36224f30e53d4835d254aae92955a447cc8f06b556ded2",
+    "compressed/code/verify.py": "276b9be2668320c8db602d034cbb0e39739cb1b7190f1bdcb69a14581e6dc831",
+    "compressed/code/width.py": "345c54fe5588ea284fdc3d8ff127eee66df650b47bbed250a13b2a9c0cdf08d5",
+    "compressed/width/reverse.cpp": "d22a2f84270e3f870d572fda3500bfcd3dea74f7687fcc6a491d8157cdfbf733",
+    "compressed/width/reverse.hpp": "f0c2f881762b0c8c8a713fac3e5a8cb5598ae3ed9bc977c31dbfa25290482fd7",
+    "compressed/width/reverse.replay.py": "06b47df0520ed03c084f8cd580d6c8994b577334ffc988246ea379e06f5aaccb",
+    "compressed/width/test_reverse.py": "54d380aece34654bb6b9820e40ca3208300e6684f5fc0f6e8fcb00aae3cbaeef",
+    "compressed/width/test_reverse_profile.cpp": "93515845c286bdd20effc054bcffc60c6122430ca4cf8673ba46fa475c27bd84",
+    "compressed/width/test_width.py": "d58861c535914d94fff48c16f5239659bd45363cdb9b0ab298a6e74671ee1b66",
+    "compressed/width/width.cpp": "ad49b1e4032e53e012e6ca2344a7476949b3ec65a73e02ec83cae310c69947c2",
+    "compressed/width/width.hpp": "ba4166fda6b16d3b684302dd3166a9dc86347e86dccd7d41bc70792d2da5572d"
+  },
+  "evidence_sha256": {
+    "fresh30-independent.json": "59047dfb428eca767793e3eb75fc75e80eb257217a0f7e0b9039ad3dbf429bc4",
+    "fresh30.json": "69a64ffcd650097156493f430a0ce3eaec829e3fd7f7bcda015b1d2193f5bfa0",
+    "fresh30.jsonl": "76d0849b5af9e0fc67380fc7d6bd450b24e9242045d237ad5632157c5678a7ec",
+    "independent-source-review.json": "b418209898b075299aabc4e724186073ab7820dcd5bb56c369f04509c86e86b1",
+    "replayed-audit.json": "80002e1d50401016897bc1953904eab1d1764f706e7d6ed8dda344a26bb3917b",
+    "replayed-native_originals.json": "ae9a29d871597939226fe22015dd1711070895dddb74ef2e95b7218fa11d89f1",
+    "replayed-source_jobs.json": "91c2f6643d3c49f59b88d525f7ea88d7eef3beb9f3cac7052f88362be2eb6e32",
+    "replayed-through48.json": "2eaf57e0f41f43ea4b4cf95b32d8e8233341d90c8ccebcf83aad2627ac73ec6b",
+    "replayed-through50.json": "54ae50081245c6a7de3ad02a88bab361bc2a86e908e65ad57a6494ab7ddbf0bc",
+    "source-tamper-controls.json": "6746bafee96897c6312a90f885396ece7a8f1462f70fed4049d5cdc291b7f677",
+    "tested-assembly.json": "b8a2402eaa31438b22905195926848e9126a54347d43373fa61760fb420acf31",
+    "tested-checkout-manifest.json": "af3dbb2305bf8f2b41fa6b107a42a97e409c7da1ba4f8cd405986fc81d99b111",
+    "through54_audit.json": "7cbf7ca7e9f114c492831c32d36678408cf5932f1463c468f949db710b732cc9",
+    "through54_witnesses.json": "59598b87cff1f09d0c0fcb0afcf4d331602ba5ac56429809c177429aad5950a2",
+    "v1-roundtrip-integrity.json": "f3d448304c84b8037d1f2bffc7c76c71ce8f56283707d21b18017cabe82b370a",
+    "witness-replay.json": "9efbddf2ebec771ab0d9370136bf631aba8b00b1809274aa22e69fc00b87a5e1"
+  }
+}

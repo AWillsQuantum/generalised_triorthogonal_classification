@@ -1,0 +1,10 @@
+{
+  "schema": "triorthogonal-release-integrity-verification-v1",
+  "status": "pass",
+  "files": 4229,
+  "payload_bytes": 5563116856,
+  "distribution_bytes": 5563911493,
+  "manifest_sha256": "454a3627871de1deec54177b8e478861028ea6f7a9f0fa6e44bfbcf2a21ce04f",
+  "extra_files": 0,
+  "classification_completeness_established": false
+}

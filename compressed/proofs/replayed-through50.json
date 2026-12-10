@@ -1,0 +1,37 @@
+{
+  "schema": "gt50-coverage-audit-v1",
+  "covered_length50_parents": 304611,
+  "cumulative_parents": 336988,
+  "exact_output_distance_sectors": 48,
+  "outputs": 43,
+  "resource_triples": 78,
+  "exact_distance_histogram": {
+    "3": 67,
+    "4": 8,
+    "5": 3
+  },
+  "projected_pairs": 53,
+  "passes": [
+    {
+      "file": "wave-32258093.jsonl.gz",
+      "sha256": "f9b4cfadb430cc8336a31c08d2404344c971073b9206025004291ef3115b3c5a",
+      "newly_closed": 299235,
+      "remaining": 5376
+    },
+    {
+      "file": "native-32261082.jsonl.gz",
+      "sha256": "7ed61d05e0934faa390ab1aeec8ab746aeb63ea51eb992046bb397b605b982db",
+      "newly_closed": 5366,
+      "remaining": 10
+    },
+    {
+      "file": "point-retry50.jsonl.gz",
+      "sha256": "d4e942f7863c12cc2c9d27462a4d49c308a017b6b9a9da5084b44369b9e1d9d1",
+      "newly_closed": 10,
+      "remaining": 0
+    }
+  ],
+  "prefix_sha256": "7e93487bb6f60fd2512230ab01ab9b19296869c8a15c084acca4dba1eb41dcba",
+  "frontier_sha256": "8cacce60f424afbd9103af6017352e2c5514bcb548d09230531f895ec7a0c59c",
+  "witnesses_sha256": "f26e9053a4acde8b86c538f93b8854f0654f36379183fd8a4aaa9cadfbe78755"
+}

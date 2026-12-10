@@ -1,0 +1,29 @@
+{
+  "schema": "compressed-through48-input-audit-v1",
+  "archive_sha256": "fed45e7904e55bbd56417704ba1924a29a4fe2b98215a08d38b9179270b1c23a",
+  "archive_bytes": 743240,
+  "archive_file_count": 434,
+  "verified_complete": true,
+  "original_shards": 190,
+  "replacement_slices": 157,
+  "merged_intervals": 287,
+  "seven_part_dimension_groups": 10,
+  "parent_classes": 32377,
+  "pointing_records": 5299018,
+  "zero_free_pointings": 4573825,
+  "excluded_zero_column_pointings": 725193,
+  "frontier_triples": 74,
+  "exact_output_distance_pairs": 47,
+  "output_classes": 43,
+  "old_pareto_projection": 52,
+  "merged_frontier_sha256": "7e93487bb6f60fd2512230ab01ab9b19296869c8a15c084acca4dba1eb41dcba",
+  "witness_replay_sha256": "d81df7add642df79d25b1a5e6dd393adbd419015e57fc335df96594bb00086ee",
+  "source_runs": {
+    "original": "wave-2d0a6972a81958e0",
+    "replacement": "tail48-b9c726d099d2f575"
+  },
+  "source_jobs": {
+    "original": "prefix-32258207",
+    "replacement": "slice-32259810"
+  }
+}

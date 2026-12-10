@@ -1,0 +1,22 @@
+{
+  "checks": [
+    "Standalone witness verifier binds the advertised finite table and verifies physical parity/rank/distance, exact output coefficients and basis maps, and literal width schedules.",
+    "Delivery binds trusted archive/member and shared-input manifests, uses safe regular relative archive members and checks all exact bytes before completed assembly.",
+    "Retained coverage replay rehashes every supplied source/evidence member and both shared input trees against checkout-owned manifests before importing verifiers.",
+    "The assembly receipt is bound to the exact release asset and checkout manifest. Historical source lookup rejects unsafe paths.",
+    "Recovered ledger and final table are compared exactly; reduced replay mode is explicitly distinguished."
+  ],
+  "limitations": [
+    "Retained finite coverage replay is not a rerun of all original native enumerations.",
+    "No additional graph or native experiment was performed by this source review."
+  ],
+  "reviewer": "independent mathematical/data agent",
+  "schema": "compressed-v2-independent-source-review-v1",
+  "scope": "Read-only mathematical, assembly and retained-proof replay review; actual fresh replay and fault tests remain separate evidence.",
+  "source_sha256": {
+    "compressed/code/audit_coverage.py": "426625538af837db7835b00a39d6c7c85a1444da36c43a2060d16e69adf7bb1d",
+    "compressed/code/delivery.py": "5dfee8c3b41f35521ac7a5e3f022773fcbc32c30b6ce97493c2ce73ecb0d584c",
+    "compressed/code/verify.py": "276b9be2668320c8db602d034cbb0e39739cb1b7190f1bdcb69a14581e6dc831"
+  },
+  "status": "PASS"
+}

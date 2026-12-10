@@ -1,0 +1,9 @@
+{
+  "schema": "compressed-v2-assembled-workspace-v1",
+  "status": "PASS",
+  "asset_sha256": "67d88a5596ccc59a98f6690cfd63b45b481c30cd1774b4a796f2923b1215404e",
+  "asset_manifest_sha256": "fe3d366d835d6993b68bb2c5112647f545701001bcb5f07601ff58a10c1296f2",
+  "checkout_manifest_sha256": "af3dbb2305bf8f2b41fa6b107a42a97e409c7da1ba4f8cd405986fc81d99b111",
+  "figshare_manifest_sha256": "e37eef743a2ebb7ba1d730aca6598df5f1990a8c02a106a35fe9ec9361b9be70",
+  "files": 5175
+}
