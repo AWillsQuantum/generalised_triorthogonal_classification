@@ -87,6 +87,31 @@ class ReleaseTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "original certified"):
                 release.load_manifest(path, release.digest(path))
 
+    def test_download_accepts_only_current_and_original_release_locations(self):
+        manifest = release.load_manifest(HERE / "data-release.json")
+        new = "https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/download/distance-2-v1/"
+        old = "https://github.com/AWillsQuantum/generalised_triorthogonal_classification/releases/download/distance-2-v1/"
+        self.assertEqual(manifest["download_prefix"], new)
+        item = release.asset(manifest, "frontier_table")
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "manifest.json"
+            for prefix in (new, old, new + "../"):
+                with self.subTest(prefix=prefix):
+                    manifest["download_prefix"] = prefix
+                    path.write_text(json.dumps(manifest))
+                    argv = ["release.py", "download", "--data", tmp, "--manifest",
+                            str(path), "--manifest-sha256", release.digest(path)]
+                    with patch.object(sys, "argv", argv), patch.object(
+                            release.urllib.request, "urlopen", side_effect=RuntimeError("network boundary")) as request:
+                        if prefix in (new, old):
+                            with self.assertRaisesRegex(RuntimeError, "network boundary"):
+                                release.main()
+                            self.assertEqual(request.call_args.args[0].full_url, prefix + item["path"])
+                        else:
+                            with self.assertRaisesRegex(ValueError, "Unexpected release download location"):
+                                release.main()
+                            request.assert_not_called()
+
     def test_local_sqlite_index_exact_costs(self):
         with tempfile.TemporaryDirectory() as tmp:
             table = Path(tmp) / "table.csv.gz"

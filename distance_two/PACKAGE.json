@@ -1,14 +1,14 @@
 {
   "files": [
     {
-      "bytes": 995,
+      "bytes": 648,
       "path": "CITATION.cff",
-      "sha256": "6a0c188066261347129f444a14109217900bb67a66cfd0439b4f1c0895abd9a8"
+      "sha256": "91f498b5fcf412cf6ca6d00d856855faa559c1e2f404ac4c482d23cc7d653639"
     },
     {
-      "bytes": 7052,
+      "bytes": 7389,
       "path": "README.md",
-      "sha256": "3c3f8bda87455c91fe95c61296d42743d8705425045e4ebef24a435f0142ecdc"
+      "sha256": "09e5ece47f2b7cd87d7feeea9452bd6874f15dc6420d6ea36983afd85d64b89f"
     },
     {
       "bytes": 4426,
@@ -31,9 +31,9 @@
       "sha256": "9e1ac7cbb3b1b2c51289ddb2d2a54f3ae83b51c56a1d43104c236d10a6d92c17"
     },
     {
-      "bytes": 9123,
+      "bytes": 9121,
       "path": "distance_two/data-release.json",
-      "sha256": "3d26859de136234e593413f1660472295c942461d82ba08cbe0bcffbd4076b9e"
+      "sha256": "daf8611a251b971142f79f2e89bb9fa6546a632385e57596f52954c98674df46"
     },
     {
       "bytes": 4790,
@@ -46,9 +46,9 @@
       "sha256": "9f54e7d002c41d4ded24c7a30d43c9e342c948650ddc876c1fe048fcab46d3f3"
     },
     {
-      "bytes": 12706,
+      "bytes": 12850,
       "path": "distance_two/release.py",
-      "sha256": "79d4f7f10ceca70efad71033ded9898db94ee9e57f3aa3c4af098bb10c8def2f"
+      "sha256": "e7ec89bcd2dcbfc8e08147c03c988f037947d3ecac584fb3694f913c2f0a0883"
     },
     {
       "bytes": 562,
@@ -5436,9 +5436,9 @@
       "sha256": "58c6b6fffaf36faff084f1cc07526aa21a6e52946d9009a94eeeb6960100ff23"
     },
     {
-      "bytes": 9718,
+      "bytes": 11435,
       "path": "distance_two/tests/test_release.py",
-      "sha256": "0be60395252a02a1d9eccaf64ece1cb2d4ec37fb7e70fe585575d1d50f92c4c6"
+      "sha256": "d235a2f260683e56eae98ec9c818241816c9f4b1b72d8193248e5bc47bf77d83"
     },
     {
       "bytes": 4008,

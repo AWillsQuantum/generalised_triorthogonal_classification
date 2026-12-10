@@ -13,7 +13,7 @@
     "output_equivalence": "CNOT and S",
     "pareto_triples": 59345665
   },
-  "download_prefix": "https://github.com/AWillsQuantum/generalised_triorthogonal_classification/releases/download/distance-2-v1/",
+  "download_prefix": "https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/download/distance-2-v1/",
   "files": [
     {
       "bytes": 1596049875,
@@ -241,7 +241,7 @@
   },
   "shared_sources": {
     "release_tag": "paper-v1",
-    "repository": "https://github.com/AWillsQuantum/generalised_triorthogonal_classification",
+    "repository": "https://github.com/AWillsQuantum/magic-state-distillation-classification",
     "selection": "Use the exact shared-source and Figshare input pins in the tracked distance_two source/assembly manifest."
   },
   "total_asset_bytes": 7651572050

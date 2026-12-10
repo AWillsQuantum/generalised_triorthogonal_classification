@@ -21,6 +21,10 @@ HERE = Path(__file__).resolve().parent
 CERTIFICATE_SHA256 = "9f54e7d002c41d4ded24c7a30d43c9e342c948650ddc876c1fe048fcab46d3f3"
 EXPECTED = dict(max_input_length=30, exact_distance=2, objectives=["n", "N", "w"],
                 output_classes=59345523, pareto_triples=59345665)
+DOWNLOAD_PREFIXES = (
+    "https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/download/distance-2-v1/",
+    "https://github.com/AWillsQuantum/generalised_triorthogonal_classification/releases/download/distance-2-v1/",
+)
 
 def digest(path):
     h = hashlib.sha256()
@@ -171,8 +175,7 @@ def main():
                               complete_classification_recomputed=False), indent=2)); return
     if args.command == "download":
         prefix = manifest["download_prefix"]
-        require(prefix == "https://github.com/AWillsQuantum/generalised_triorthogonal_classification/releases/download/distance-2-v1/",
-                "Unexpected release download location")
+        require(prefix in DOWNLOAD_PREFIXES, "Unexpected release download location")
         selected = [x for x in manifest["files"] if args.profile == "all" or args.profile in x["required_for"]]
         require(selected, "No requested release assets")
         for item in selected:

@@ -1,5 +1,5 @@
 cff-version: "1.2.0"
-message: "Please cite this software and the classification paper when using a protocol. AI assistance is acknowledged in README.md."
+message: "Please cite this release when using its software, data or protocols. AI assistance is acknowledged in README.md."
 type: software
 title: "Generalised triorthogonal protocols of distance 2 through length 30"
 version: "distance-2-v1"
@@ -10,16 +10,5 @@ authors:
     family-names: "Jain"
   - given-names: "Shraddha"
     family-names: "Singh"
-repository-code: "https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/distance-2"
-url: "https://github.com/AWillsQuantum/generalised_triorthogonal_classification/releases/tag/distance-2-v1"
-preferred-citation:
-  type: article
-  title: "Classification of Generalised Triorthogonal Codes through Length 54"
-  authors:
-    - given-names: "Adam"
-      family-names: "Wills"
-    - given-names: "Shubham P."
-      family-names: "Jain"
-    - given-names: "Shraddha"
-      family-names: "Singh"
-  url: "https://arxiv.org/abs/2609.30860"
+repository-code: "https://github.com/AWillsQuantum/magic-state-distillation-classification/tree/gt_distance_2"
+url: "https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/tag/distance-2-v1"

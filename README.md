@@ -1,14 +1,14 @@
 # Generalised triorthogonal protocols of distance 2 through length 30
 
-## Choose a branch
+## Classifications
 
-| Branch | Classification | Relationship to the paper |
+| Branch | Scope | Paper or release |
 | --- | --- | --- |
-| [`arxiv-v1`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v1) | Distance at least 3 through length 54, minimising input count and full footprint. | Companion to [arXiv v1](https://arxiv.org/abs/2609.30860v1). The branch adds navigation and a citation note. The `paper-v1` tag preserves the original release. |
-| [`arxiv-v2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v2) | Distance at least 3 through length 54, adding compressed footprint as a Pareto objective. | Code and data for the second revision. See the [arXiv record](https://arxiv.org/abs/2609.30860) for posted versions. |
-| [`distance-2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/distance-2) | Distance 2 through length 30, minimising input count, full footprint and compressed footprint. | Standalone companion classification released in this repository. |
+| [`gt_54_arXiv_v1`](https://github.com/AWillsQuantum/magic-state-distillation-classification/tree/gt_54_arXiv_v1) | Generalised triorthogonal protocols through length 54 at distance at least 3, minimising input count and full footprint. | Companion to [Classification of Generalised Triorthogonal Codes through Length 54, arXiv v1](https://arxiv.org/abs/2609.30860v1). [Code and data release](https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/tag/paper-v1) |
+| [`gt_54_arXiv_v2`](https://github.com/AWillsQuantum/magic-state-distillation-classification/tree/gt_54_arXiv_v2) | The same classification with compressed footprint added as a Pareto objective. | Companion to the second revision of the [same paper](https://arxiv.org/abs/2609.30860). [Code and data release](https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/tag/paper-v2) |
+| [`gt_distance_2`](https://github.com/AWillsQuantum/magic-state-distillation-classification/tree/gt_distance_2) | Generalised triorthogonal protocols at distance 2 through length 30, minimising input count, full footprint and compressed footprint. | Standalone classification with no associated paper at present. [Software and data release](https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/tag/distance-2-v1) |
 
-**Using a protocol from this repository?** Please cite Adam Wills, Shubham P. Jain and Shraddha Singh, [*Classification of Generalised Triorthogonal Codes through Length 54*](https://arxiv.org/abs/2609.30860).
+Please cite the [distance-2 software and data release](https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/tag/distance-2-v1) when using a protocol from this classification.
 
 This branch contains the standalone **distance-two** classification. At fixed nonzero intrinsic output up to CNOT and S, it minimises input T count `n`, full footprint `N`, and compressed footprint `w`. The certified frontier has **59,345,665 Pareto triples for 59,345,523 output classes**. Every one of the 156,633 previously certified through-29 rows is retained with its original output ID and costs.
 
@@ -22,7 +22,7 @@ Developed by Adam Wills with substantial assistance from ChatGPT (OpenAI) in
 implementation, testing and computational analysis. Adam Wills directed the
 research and takes responsibility for the released results.
 
-Please use [CITATION.cff](CITATION.cff) for software citation and the protocol citation above when using a protocol. The inherited v1 implementation and theory remain available as shared foundations; the branch-specific interface is in `distance_two/`.
+[CITATION.cff](CITATION.cff) records the citation for this software release. The inherited v1 implementation and theory remain available as shared foundations; the branch-specific interface is in `distance_two/`.
 
 ## Try the small self-contained example
 
@@ -38,7 +38,7 @@ The sample consists of twelve unchanged rows from the certified frontier. The in
 
 ## Use the full table
 
-The [distance-2-v1 release](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/releases/tag/distance-2-v1) supplies the data assets described by [the pinned data manifest](distance_two/data-release.json). Download the files required for the `table` profile into a separate directory, without renaming them. The table is the original certified gzip CSV, with eight columns:
+The [distance-2-v1 release](https://github.com/AWillsQuantum/magic-state-distillation-classification/releases/tag/distance-2-v1) supplies the data assets described by [the pinned data manifest](distance_two/data-release.json). Download the files required for the `table` profile into a separate directory, without renaming them. The table is the original certified gzip CSV, with eight columns:
 
 ```text
 output_id,intrinsic_k,d_Z,n,N,w,r,k

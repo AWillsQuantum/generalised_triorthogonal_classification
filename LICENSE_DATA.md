@@ -31,7 +31,7 @@ Attribution information:
   classification data and evidence*.
 - Dataset DOI: [10.6084/m9.figshare.33717319](https://doi.org/10.6084/m9.figshare.33717319).
 - Companion repository:
-  [generalised_triorthogonal_classification](https://github.com/AWillsQuantum/generalised_triorthogonal_classification).
+  [Magic State Distillation Classification](https://github.com/AWillsQuantum/magic-state-distillation-classification).
 
 The licence permits reuse and adaptation subject to its terms, including
 appropriate attribution, a licence link and an indication of changes. This
