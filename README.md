@@ -1,5 +1,15 @@
 # Generalised triorthogonal protocols through length 54
 
+## Choose a branch
+
+| Branch | Classification | Relationship to the paper |
+| --- | --- | --- |
+| [`arxiv-v1`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v1) | Exact distance at least 3 through length 54, minimising input count and full footprint. | Companion to [arXiv v1](https://arxiv.org/abs/2609.30860v1). The branch adds navigation and a citation note. The `paper-v1` tag preserves the original release. |
+| [`arxiv-v2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/arxiv-v2) | Exact distance at least 3 through length 54, adding compressed footprint as a Pareto objective. | Code and data for the second revision. See the [arXiv record](https://arxiv.org/abs/2609.30860) for posted versions. |
+| [`distance-2`](https://github.com/AWillsQuantum/generalised_triorthogonal_classification/tree/distance-2) | Exact distance 2 through length 30, minimising input count, full footprint and compressed footprint. | Standalone companion classification released in this repository. |
+
+**Using a protocol from this repository?** Please cite Adam Wills, Shubham P. Jain and Shraddha Singh, [*Classification of Generalised Triorthogonal Codes through Length 54*](https://arxiv.org/abs/2609.30860).
+
 Current resource notation is `N = k + r`: `N` matrix rows, `k` logical rows,
 and `r` stabiliser rows. See [NOTATION.md](NOTATION.md) for the exact mapping
 to preserved historical evidence and legacy interfaces. Current public
