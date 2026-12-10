@@ -1,9 +1,62 @@
 {
+  "canonical72_reconstruction": {
+    "bytes": 7587290232,
+    "elapsed_seconds": 18.813,
+    "records": 105379031,
+    "scope": "Exact complete original ordered physical-corpus bytes restored from released transport with a freshly compiled shuffle library",
+    "sha256": "1d49ede9bfe76b8431fcabf73d80f57d6868dc45cc809c2cdf4c1b7f17d31a34",
+    "status": "PASS"
+  },
   "data_manifest_sha256": "3d26859de136234e593413f1660472295c942461d82ba08cbe0bcffbd4076b9e",
   "deterministic_q11_export": {
-    "expected_sha256": "951d49daa6b4d33cefdbace67f41ab03bffa041c7038413af9cca76cc4188198",
-    "not_included_in_this_PASS": true,
-    "status": "RUNNING_SEPARATELY"
+    "complete_classification_recomputed": false,
+    "elapsed_seconds": 645.713,
+    "entry_point": "verification/unit_native_output/export_multiplatform_frontier_v2.py",
+    "exporter_sha256": "77eb22f61bef15c3577bbcaf90f21e1800f0e5c4df4d8e9440ebd4c13fa7461b",
+    "matches_original_compressed_bytes": true,
+    "new_fallback_classes": 115,
+    "output_bytes": 6659189373,
+    "output_sha256": "951d49daa6b4d33cefdbace67f41ab03bffa041c7038413af9cca76cc4188198",
+    "prior_classes_retained": 44707,
+    "rows": 52721578,
+    "source": "Only the assembled public source and data packages",
+    "status": "PASS"
+  },
+  "fresh_native_d2_build": {
+    "elapsed_seconds": 7.63,
+    "guarded_bliss": true,
+    "raw_control": {
+      "k": [
+        1,
+        2,
+        3
+      ],
+      "n": 8,
+      "nonzero_projective_representatives_at_k3": 1,
+      "r": 1,
+      "weighted_nonzero_at_k3": 30,
+      "weighted_subspaces": [
+        63,
+        315,
+        135
+      ]
+    },
+    "raw_worker": true,
+    "scope": "Fresh portable build and small exact controls; not a new full enumeration",
+    "status": "PASS",
+    "tensor_control": {
+      "canonicalization": "lexicographic",
+      "intrinsic_k": 3,
+      "logical_rows": [
+        240,
+        204,
+        170
+      ],
+      "output_words": [
+        64
+      ]
+    },
+    "tensor_worker": true
   },
   "fresh_native_shared_build": {
     "original_receipt_identity_reused": false,
@@ -31,6 +84,7 @@
     "csv_sha256": "f40841972b1ca04413358fd7686f8debd68f2efcc627278be02c7ce98efbce68",
     "database_bytes": 5627990016,
     "elapsed_seconds": 210.897,
+    "original_sample_cost_query_comparisons": 12,
     "output_classes": 59345523,
     "rows": 59345665,
     "schema": "d2-public-local-table-index-v1",
