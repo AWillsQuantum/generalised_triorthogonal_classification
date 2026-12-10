@@ -12,7 +12,9 @@ This repository collects classifications of magic state distillation protocols. 
 
 ## Citing a classification
 
-If you use a protocol from this repository, please cite Adam Wills, Shubham P. Jain and Shraddha Singh, [*Classification of Generalised Triorthogonal Codes through Length 54*](https://arxiv.org/abs/2609.30860).
+If you use a protocol from this repository, the preferred citation is Adam Wills, Shubham P. Jain and Shraddha Singh, [*Classification of Generalised Triorthogonal Codes through Length 54* (arXiv:2609.30860)](https://arxiv.org/abs/2609.30860).
+
+The paper covers the length-54 classification at distance at least 3. It does not contain the standalone distance-2 results.
 
 ## Authorship and AI assistance for the length-54 classification
 
